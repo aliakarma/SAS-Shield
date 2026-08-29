@@ -1,0 +1,2698 @@
+{
+  "S1": {
+    "FULL_vs_B3": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      }
+    },
+    "FULL_vs_B2": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      }
+    },
+    "FULL_vs_B1": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": -0.00016666666666666666,
+        "ci_low": -0.001,
+        "ci_high": 0.0005,
+        "p_value": 0.9908646491726212,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon signed-rank"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.002729182666659591,
+        "ci_low": 0.002354205702095057,
+        "ci_high": 0.0031075424987352905,
+        "p_value": 3.725290298461914e-09,
+        "cliffs_delta": 0.9333333333333333,
+        "test": "wilcoxon signed-rank"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      }
+    },
+    "FULL_vs_SEM": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      }
+    },
+    "FULL_vs_FORM": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      }
+    },
+    "FULL_vs_ABL_L1": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      }
+    },
+    "FULL_vs_ABL_L2": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      }
+    },
+    "FULL_vs_ABL_L3": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      }
+    },
+    "FULL_vs_ABL_L4": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      }
+    },
+    "FULL_vs_L5_DIGEST": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 30,
+        "mean_diff": 0.9386282211516299,
+        "ci_low": 0.9320732949104271,
+        "ci_high": 0.9452481369074771,
+        "p_value": 1.862645149230957e-09,
+        "cliffs_delta": 1.0,
+        "test": "wilcoxon signed-rank"
+      }
+    },
+    "FULL_PROV_vs_FULL": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      }
+    },
+    "FULL_PROV_vs_B3": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      }
+    }
+  },
+  "S2": {
+    "FULL_vs_B3": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.019259189579957484,
+        "ci_low": 0.006423469280719026,
+        "ci_high": 0.036106989906318034,
+        "p_value": 0.0037091998973900688,
+        "cliffs_delta": 0.36666666666666664,
+        "test": "wilcoxon signed-rank"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": -0.004428362660277729,
+        "ci_low": -0.03782912753264822,
+        "ci_high": 0.03999930014746612,
+        "p_value": 0.08855407462521589,
+        "cliffs_delta": -0.23333333333333334,
+        "test": "wilcoxon signed-rank"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": -0.1436666666666667,
+        "ci_low": -0.23717083333333336,
+        "ci_high": -0.064,
+        "p_value": 0.00010277475003063972,
+        "cliffs_delta": -0.5666666666666667,
+        "test": "wilcoxon signed-rank"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.020716493784245928,
+        "ci_low": 9.388980538747201e-05,
+        "ci_high": 0.045311178674994915,
+        "p_value": 0.034136224294202246,
+        "cliffs_delta": 0.3,
+        "test": "wilcoxon signed-rank"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      }
+    },
+    "FULL_vs_B2": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.01977673343960661,
+        "ci_low": 0.007009214236820145,
+        "ci_high": 0.036492155170585246,
+        "p_value": 0.0019073200220313094,
+        "cliffs_delta": 0.4,
+        "test": "wilcoxon signed-rank"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": -0.004428362660277729,
+        "ci_low": -0.03782912753264822,
+        "ci_high": 0.03999930014746612,
+        "p_value": 0.08855407462521589,
+        "cliffs_delta": -0.23333333333333334,
+        "test": "wilcoxon signed-rank"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": -0.14400000000000002,
+        "ci_low": -0.23767083333333336,
+        "ci_high": -0.06416666666666666,
+        "p_value": 0.0001028190448696975,
+        "cliffs_delta": -0.5666666666666667,
+        "test": "wilcoxon signed-rank"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.020716420647396146,
+        "ci_low": 9.365662962040079e-05,
+        "ci_high": 0.0453111247886266,
+        "p_value": 0.034136224294202246,
+        "cliffs_delta": 0.3,
+        "test": "wilcoxon signed-rank"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      }
+    },
+    "FULL_vs_B1": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.01977673343960661,
+        "ci_low": 0.007009214236820145,
+        "ci_high": 0.036492155170585246,
+        "p_value": 0.0019073200220313094,
+        "cliffs_delta": 0.4,
+        "test": "wilcoxon signed-rank"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": -0.35654517472308933,
+        "ci_low": -0.4167670859249779,
+        "ci_high": -0.2924748708357145,
+        "p_value": 1.30385160446167e-08,
+        "cliffs_delta": -0.8666666666666667,
+        "test": "wilcoxon signed-rank"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": -0.7873333333333334,
+        "ci_low": -0.84,
+        "ci_high": -0.7296666666666666,
+        "p_value": 1.862645149230957e-09,
+        "cliffs_delta": -1.0,
+        "test": "wilcoxon signed-rank"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.08698436724831526,
+        "ci_low": 0.05051080972457909,
+        "ci_high": 0.12388769555698807,
+        "p_value": 0.00013739429414272308,
+        "cliffs_delta": 0.6666666666666666,
+        "test": "wilcoxon signed-rank"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      }
+    },
+    "FULL_vs_SEM": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.01977673343960661,
+        "ci_low": 0.007009214236820145,
+        "ci_high": 0.036492155170585246,
+        "p_value": 0.0019073200220313094,
+        "cliffs_delta": 0.4,
+        "test": "wilcoxon signed-rank"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": -0.004668067251956165,
+        "ci_low": -0.0350920440484239,
+        "ci_high": 0.03844570643617547,
+        "p_value": 0.03850709159581593,
+        "cliffs_delta": -0.26666666666666666,
+        "test": "wilcoxon signed-rank"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": -0.033499999999999995,
+        "ci_low": -0.05933333333333333,
+        "ci_high": -0.012662500000000057,
+        "p_value": 0.0019084358873341983,
+        "cliffs_delta": -0.4,
+        "test": "wilcoxon signed-rank"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.020573123634924105,
+        "ci_low": 0.002574143129042713,
+        "ci_high": 0.04436473118445723,
+        "p_value": 0.03850709159581593,
+        "cliffs_delta": 0.26666666666666666,
+        "test": "wilcoxon signed-rank"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      }
+    },
+    "FULL_vs_FORM": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": -0.001448820727314976,
+        "ci_low": -0.0030410809031408545,
+        "ci_high": -0.0002207505518763797,
+        "p_value": 0.2022538131741496,
+        "cliffs_delta": -0.13333333333333333,
+        "test": "wilcoxon signed-rank"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": 0.0009538767338588804,
+        "ci_low": -0.008614624416338004,
+        "ci_high": 0.013594188957076758,
+        "p_value": 0.7565151635115601,
+        "cliffs_delta": -0.03333333333333333,
+        "test": "wilcoxon signed-rank"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": -0.06133333333333334,
+        "ci_low": -0.13717083333333335,
+        "ci_high": -0.006833333333333333,
+        "p_value": 0.12106926532420197,
+        "cliffs_delta": -0.16666666666666666,
+        "test": "wilcoxon signed-rank"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.0019669765110096956,
+        "ci_low": -0.0006648939939066715,
+        "ci_high": 0.006437370225696941,
+        "p_value": 0.8075261107315574,
+        "cliffs_delta": -0.03333333333333333,
+        "test": "wilcoxon signed-rank"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      }
+    },
+    "FULL_vs_ABL_L1": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": -0.001448820727314976,
+        "ci_low": -0.0030410809031408545,
+        "ci_high": -0.0002207505518763797,
+        "p_value": 0.2022538131741496,
+        "cliffs_delta": -0.13333333333333333,
+        "test": "wilcoxon signed-rank"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": 0.0009538767338588804,
+        "ci_low": -0.008614624416338004,
+        "ci_high": 0.013594188957076758,
+        "p_value": 0.7565151635115601,
+        "cliffs_delta": -0.03333333333333333,
+        "test": "wilcoxon signed-rank"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": -0.06133333333333334,
+        "ci_low": -0.13717083333333335,
+        "ci_high": -0.006833333333333333,
+        "p_value": 0.12106926532420197,
+        "cliffs_delta": -0.16666666666666666,
+        "test": "wilcoxon signed-rank"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.0019669765110096956,
+        "ci_low": -0.0006648939939066715,
+        "ci_high": 0.006437370225696941,
+        "p_value": 0.8075261107315574,
+        "cliffs_delta": -0.03333333333333333,
+        "test": "wilcoxon signed-rank"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 30,
+        "mean_diff": 0.0007986202722475669,
+        "ci_low": -0.0003484496147343067,
+        "ci_high": 0.002209911894270391,
+        "p_value": 0.3522775560602328,
+        "cliffs_delta": 0.1,
+        "test": "wilcoxon signed-rank"
+      }
+    },
+    "FULL_vs_ABL_L2": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      }
+    },
+    "FULL_vs_ABL_L3": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.019410433073306244,
+        "ci_low": 0.0066966636664223195,
+        "ci_high": 0.03605464912393477,
+        "p_value": 0.0019073200220313094,
+        "cliffs_delta": 0.4,
+        "test": "wilcoxon signed-rank"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": -0.004668067251956165,
+        "ci_low": -0.0350920440484239,
+        "ci_high": 0.03844570643617547,
+        "p_value": 0.03850709159581593,
+        "cliffs_delta": -0.26666666666666666,
+        "test": "wilcoxon signed-rank"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": -0.03333333333333333,
+        "ci_low": -0.05900416666666667,
+        "ci_high": -0.01249583333333339,
+        "p_value": 0.0019084358873341983,
+        "cliffs_delta": -0.4,
+        "test": "wilcoxon signed-rank"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.02057314649938132,
+        "ci_low": 0.0025741671367227902,
+        "ci_high": 0.044364731756068664,
+        "p_value": 0.03850709159581593,
+        "cliffs_delta": 0.26666666666666666,
+        "test": "wilcoxon signed-rank"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 30,
+        "mean_diff": -0.006313913937335062,
+        "ci_low": -0.02345263108375199,
+        "ci_high": 0.004476976351393192,
+        "p_value": 0.23895993220080936,
+        "cliffs_delta": -0.16666666666666666,
+        "test": "wilcoxon signed-rank"
+      }
+    },
+    "FULL_vs_ABL_L4": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.0004219409282700422,
+        "ci_low": 0.0,
+        "ci_high": 0.0012658227848101266,
+        "p_value": 0.7277235466695502,
+        "cliffs_delta": 0.03333333333333333,
+        "test": "wilcoxon signed-rank"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": -0.00016666666666666682,
+        "ci_low": -0.0005000000000000004,
+        "ci_high": 0.0,
+        "p_value": 0.7277235466695502,
+        "cliffs_delta": -0.03333333333333333,
+        "test": "wilcoxon signed-rank"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": -2.4558255862228152e-08,
+        "ci_low": -7.367476758668446e-08,
+        "ci_high": 0.0,
+        "p_value": 0.7277235466695502,
+        "cliffs_delta": -0.03333333333333333,
+        "test": "wilcoxon signed-rank"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      }
+    },
+    "FULL_vs_L5_DIGEST": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 30,
+        "mean_diff": 0.9288440623252033,
+        "ci_low": 0.9031402441537306,
+        "ci_high": 0.9499819711946751,
+        "p_value": 1.862645149230957e-09,
+        "cliffs_delta": 1.0,
+        "test": "wilcoxon signed-rank"
+      }
+    },
+    "FULL_PROV_vs_FULL": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      }
+    },
+    "FULL_PROV_vs_B3": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.019259189579957484,
+        "ci_low": 0.006423469280719026,
+        "ci_high": 0.036106989906318034,
+        "p_value": 0.0037091998973900688,
+        "cliffs_delta": 0.36666666666666664,
+        "test": "wilcoxon signed-rank"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": -0.004428362660277729,
+        "ci_low": -0.03782912753264822,
+        "ci_high": 0.03999930014746612,
+        "p_value": 0.08855407462521589,
+        "cliffs_delta": -0.23333333333333334,
+        "test": "wilcoxon signed-rank"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": -0.1436666666666667,
+        "ci_low": -0.23717083333333336,
+        "ci_high": -0.064,
+        "p_value": 0.00010277475003063972,
+        "cliffs_delta": -0.5666666666666667,
+        "test": "wilcoxon signed-rank"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.020716493784245928,
+        "ci_low": 9.388980538747201e-05,
+        "ci_high": 0.045311178674994915,
+        "p_value": 0.034136224294202246,
+        "cliffs_delta": 0.3,
+        "test": "wilcoxon signed-rank"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      }
+    }
+  },
+  "S3": {
+    "FULL_vs_B3": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": -0.18019709436272188,
+        "ci_low": -0.20418723604914307,
+        "ci_high": -0.1553951712470586,
+        "p_value": 1.862645149230957e-09,
+        "cliffs_delta": -1.0,
+        "test": "wilcoxon signed-rank"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": -0.27786960105765063,
+        "ci_low": -0.3326082038656069,
+        "ci_high": -0.22401403993245816,
+        "p_value": 1.862645149230957e-09,
+        "cliffs_delta": -1.0,
+        "test": "wilcoxon signed-rank"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": 0.11216666666666668,
+        "ci_low": 0.04399583333333333,
+        "ci_high": 0.19233333333333327,
+        "p_value": 0.023410143330693245,
+        "cliffs_delta": 0.26666666666666666,
+        "test": "wilcoxon signed-rank"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.285127258577407,
+        "ci_low": 0.24614840102063326,
+        "ci_high": 0.32575608909516174,
+        "p_value": 1.862645149230957e-09,
+        "cliffs_delta": 1.0,
+        "test": "wilcoxon signed-rank"
+      },
+      "asr": {
+        "n": 30,
+        "mean_diff": -0.6188220927031669,
+        "ci_low": -0.6980932305061142,
+        "ci_high": -0.5357257735870269,
+        "p_value": 1.8185196749587897e-06,
+        "cliffs_delta": -0.9666666666666667,
+        "test": "wilcoxon signed-rank"
+      },
+      "interpretability_score": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      }
+    },
+    "FULL_vs_B2": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.013317693059628544,
+        "ci_low": 0.0039167714006423686,
+        "ci_high": 0.025350498650095418,
+        "p_value": 0.03969574056864473,
+        "cliffs_delta": 0.23333333333333334,
+        "test": "wilcoxon signed-rank"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": -0.4936610229099969,
+        "ci_low": -0.557484238311185,
+        "ci_high": -0.42821868789608686,
+        "p_value": 1.862645149230957e-09,
+        "cliffs_delta": -1.0,
+        "test": "wilcoxon signed-rank"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": 0.14583333333333331,
+        "ci_low": 0.07932916666666666,
+        "ci_high": 0.2225,
+        "p_value": 6.917864084243774e-06,
+        "cliffs_delta": 0.7333333333333333,
+        "test": "wilcoxon signed-rank"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.40034406941522394,
+        "ci_low": 0.3551727871098148,
+        "ci_high": 0.4472748222022446,
+        "p_value": 1.862645149230957e-09,
+        "cliffs_delta": 1.0,
+        "test": "wilcoxon signed-rank"
+      },
+      "asr": {
+        "n": 30,
+        "mean_diff": -0.7533459022269766,
+        "ci_low": -0.8383499355917836,
+        "ci_high": -0.6622086192615285,
+        "p_value": 1.862645149230957e-09,
+        "cliffs_delta": -1.0,
+        "test": "wilcoxon signed-rank"
+      },
+      "interpretability_score": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      }
+    },
+    "FULL_vs_B1": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.013317693059628544,
+        "ci_low": 0.0039167714006423686,
+        "ci_high": 0.025350498650095418,
+        "p_value": 0.03969574056864473,
+        "cliffs_delta": 0.23333333333333334,
+        "test": "wilcoxon signed-rank"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": -0.10081187314908241,
+        "ci_low": -0.13074272580966503,
+        "ci_high": -0.0685256236237752,
+        "p_value": 3.7904828786849976e-06,
+        "cliffs_delta": -0.8666666666666667,
+        "test": "wilcoxon signed-rank"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": -0.8126666666666666,
+        "ci_low": -0.8803333333333333,
+        "ci_high": -0.7346666666666668,
+        "p_value": 1.862645149230957e-09,
+        "cliffs_delta": -1.0,
+        "test": "wilcoxon signed-rank"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": -0.0072477746611538645,
+        "ci_low": -0.020899966113788433,
+        "ci_high": 0.0020023027975203844,
+        "p_value": 0.6701805889606476,
+        "cliffs_delta": 0.06666666666666667,
+        "test": "wilcoxon signed-rank"
+      },
+      "asr": {
+        "n": 30,
+        "mean_diff": 0.12744774856667437,
+        "ci_low": 0.07767621304290102,
+        "ci_high": 0.1816428683031944,
+        "p_value": 1.4616437708532797e-05,
+        "cliffs_delta": 0.7,
+        "test": "wilcoxon signed-rank"
+      },
+      "interpretability_score": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      }
+    },
+    "FULL_vs_SEM": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.013317693059628544,
+        "ci_low": 0.0039167714006423686,
+        "ci_high": 0.025350498650095418,
+        "p_value": 0.03969574056864473,
+        "cliffs_delta": 0.23333333333333334,
+        "test": "wilcoxon signed-rank"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": 0.004079546459768106,
+        "ci_low": -0.0014960745136327002,
+        "ci_high": 0.011591680039836667,
+        "p_value": 0.7230732023411457,
+        "cliffs_delta": 0.03333333333333333,
+        "test": "wilcoxon signed-rank"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": -0.03183333333333334,
+        "ci_low": -0.06899999999999999,
+        "ci_high": -0.005500000000000001,
+        "p_value": 0.03969574056864473,
+        "cliffs_delta": -0.23333333333333334,
+        "test": "wilcoxon signed-rank"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.0030363015401869216,
+        "ci_low": 0.0006962573733230736,
+        "ci_high": 0.005739981791687158,
+        "p_value": 0.13034384287171077,
+        "cliffs_delta": 0.16666666666666666,
+        "test": "wilcoxon signed-rank"
+      },
+      "asr": {
+        "n": 30,
+        "mean_diff": 0.0016900093370681602,
+        "ci_low": -0.01492063492063492,
+        "ci_high": 0.023747276688453157,
+        "p_value": 0.5458293112230712,
+        "cliffs_delta": -0.06666666666666667,
+        "test": "wilcoxon signed-rank"
+      },
+      "interpretability_score": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      }
+    },
+    "FULL_vs_FORM": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": -0.21759537220348862,
+        "ci_low": -0.24348714837973365,
+        "ci_high": -0.19085287147758392,
+        "p_value": 1.862645149230957e-09,
+        "cliffs_delta": -1.0,
+        "test": "wilcoxon signed-rank"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": -0.22249398294116202,
+        "ci_low": -0.2837627885225234,
+        "ci_high": -0.16267162768590257,
+        "p_value": 4.502214861323387e-06,
+        "cliffs_delta": -0.7666666666666667,
+        "test": "wilcoxon signed-rank"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": 0.11966666666666666,
+        "ci_low": 0.05133333333333333,
+        "ci_high": 0.20017083333333327,
+        "p_value": 0.007612137123942375,
+        "cliffs_delta": 0.4,
+        "test": "wilcoxon signed-rank"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.22213751145901714,
+        "ci_low": 0.17953652310485113,
+        "ci_high": 0.2673641196329878,
+        "p_value": 1.862645149230957e-09,
+        "cliffs_delta": 1.0,
+        "test": "wilcoxon signed-rank"
+      },
+      "asr": {
+        "n": 30,
+        "mean_diff": -0.63683796571904,
+        "ci_low": -0.7250856499934186,
+        "ci_high": -0.5478791238599422,
+        "p_value": 1.799222723252907e-06,
+        "cliffs_delta": -0.9666666666666667,
+        "test": "wilcoxon signed-rank"
+      },
+      "interpretability_score": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      }
+    },
+    "FULL_vs_ABL_L1": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": -0.010212916087111468,
+        "ci_low": -0.020246636649963984,
+        "ci_high": -0.0028344051154302967,
+        "p_value": 0.012039613513497922,
+        "cliffs_delta": -0.3,
+        "test": "wilcoxon signed-rank"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": -0.006856280597485168,
+        "ci_low": -0.018593730699214293,
+        "ci_high": 0.0039037083022398487,
+        "p_value": 0.4446342549806779,
+        "cliffs_delta": -0.06666666666666667,
+        "test": "wilcoxon signed-rank"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": -0.2531666666666667,
+        "ci_low": -0.3548333333333333,
+        "ci_high": -0.15549583333333336,
+        "p_value": 2.2852475505477225e-05,
+        "cliffs_delta": -0.6666666666666666,
+        "test": "wilcoxon signed-rank"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": -0.005278864741427299,
+        "ci_low": -0.013193646102939362,
+        "ci_high": -0.00016469079064594316,
+        "p_value": 0.30163511726632486,
+        "cliffs_delta": -0.13333333333333333,
+        "test": "wilcoxon signed-rank"
+      },
+      "asr": {
+        "n": 30,
+        "mean_diff": 0.051988890694023425,
+        "ci_low": 0.012344043550030626,
+        "ci_high": 0.10186331422200978,
+        "p_value": 0.02769392596493574,
+        "cliffs_delta": 0.3,
+        "test": "wilcoxon signed-rank"
+      },
+      "interpretability_score": {
+        "n": 30,
+        "mean_diff": -0.024179219009420237,
+        "ci_low": -0.051792513775878,
+        "ci_high": -0.001966321578815998,
+        "p_value": 0.39699216733835774,
+        "cliffs_delta": -0.06666666666666667,
+        "test": "wilcoxon signed-rank"
+      }
+    },
+    "FULL_vs_ABL_L2": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": -0.12320202796009247,
+        "ci_low": -0.14021444805194808,
+        "ci_high": -0.10578480659125822,
+        "p_value": 1.862645149230957e-09,
+        "cliffs_delta": -1.0,
+        "test": "wilcoxon signed-rank"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": -0.07757113240834168,
+        "ci_low": -0.15137180768088956,
+        "ci_high": -0.011700095801340871,
+        "p_value": 0.5851454453342481,
+        "cliffs_delta": 0.1,
+        "test": "wilcoxon signed-rank"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": 0.15283333333333332,
+        "ci_low": 0.08549999999999999,
+        "ci_high": 0.23049999999999998,
+        "p_value": 4.6566128730773926e-08,
+        "cliffs_delta": 0.8666666666666667,
+        "test": "wilcoxon signed-rank"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.09485771006248205,
+        "ci_low": 0.05168598772303813,
+        "ci_high": 0.143774941929534,
+        "p_value": 9.98377799987793e-07,
+        "cliffs_delta": 0.7333333333333333,
+        "test": "wilcoxon signed-rank"
+      },
+      "asr": {
+        "n": 30,
+        "mean_diff": -0.7142189180999924,
+        "ci_low": -0.8037656691903815,
+        "ci_high": -0.6178831534040934,
+        "p_value": 1.7678120973170889e-06,
+        "cliffs_delta": -0.9666666666666667,
+        "test": "wilcoxon signed-rank"
+      },
+      "interpretability_score": {
+        "n": 30,
+        "mean_diff": 0.2532049163108542,
+        "ci_low": 0.21272034811597776,
+        "ci_high": 0.2948532495451407,
+        "p_value": 1.8094173578673818e-06,
+        "cliffs_delta": 0.9666666666666667,
+        "test": "wilcoxon signed-rank"
+      }
+    },
+    "FULL_vs_ABL_L3": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.013317693059628544,
+        "ci_low": 0.0039167714006423686,
+        "ci_high": 0.025350498650095418,
+        "p_value": 0.03969574056864473,
+        "cliffs_delta": 0.23333333333333334,
+        "test": "wilcoxon signed-rank"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": 0.004079546459768106,
+        "ci_low": -0.0014960745136327002,
+        "ci_high": 0.011591680039836667,
+        "p_value": 0.7230732023411457,
+        "cliffs_delta": 0.03333333333333333,
+        "test": "wilcoxon signed-rank"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": -0.03183333333333334,
+        "ci_low": -0.06899999999999999,
+        "ci_high": -0.005500000000000001,
+        "p_value": 0.03969574056864473,
+        "cliffs_delta": -0.23333333333333334,
+        "test": "wilcoxon signed-rank"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.0030363015401869216,
+        "ci_low": 0.0006962573733230736,
+        "ci_high": 0.005739981791687158,
+        "p_value": 0.13034384287171077,
+        "cliffs_delta": 0.16666666666666666,
+        "test": "wilcoxon signed-rank"
+      },
+      "asr": {
+        "n": 30,
+        "mean_diff": 0.0016900093370681602,
+        "ci_low": -0.01492063492063492,
+        "ci_high": 0.023747276688453157,
+        "p_value": 0.5458293112230712,
+        "cliffs_delta": -0.06666666666666667,
+        "test": "wilcoxon signed-rank"
+      },
+      "interpretability_score": {
+        "n": 30,
+        "mean_diff": -0.010775728843339738,
+        "ci_low": -0.024818225039421733,
+        "ci_high": 0.0008734732130790642,
+        "p_value": 0.3437266921016564,
+        "cliffs_delta": -0.1,
+        "test": "wilcoxon signed-rank"
+      }
+    },
+    "FULL_vs_ABL_L4": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "asr": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "interpretability_score": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      }
+    },
+    "FULL_vs_L5_DIGEST": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "asr": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "interpretability_score": {
+        "n": 30,
+        "mean_diff": 0.9003165084224463,
+        "ci_low": 0.8693955931966952,
+        "ci_high": 0.9283785828998593,
+        "p_value": 1.862645149230957e-09,
+        "cliffs_delta": 1.0,
+        "test": "wilcoxon signed-rank"
+      }
+    },
+    "FULL_PROV_vs_FULL": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.005907416626007457,
+        "ci_low": -0.0002660158868987394,
+        "ci_high": 0.012671812184938243,
+        "p_value": 0.06337357025503872,
+        "cliffs_delta": 0.23333333333333334,
+        "test": "wilcoxon signed-rank"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": 0.026872244036217838,
+        "ci_low": 0.010928104019579466,
+        "ci_high": 0.04703746556831237,
+        "p_value": 0.00038659291420615604,
+        "cliffs_delta": 0.5333333333333333,
+        "test": "wilcoxon signed-rank"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": 0.06966666666666668,
+        "ci_low": -0.002499999999999995,
+        "ci_high": 0.14266666666666666,
+        "p_value": 0.02405974438974672,
+        "cliffs_delta": 0.36666666666666664,
+        "test": "wilcoxon signed-rank"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.0053055726922223235,
+        "ci_low": -0.0010114916006953802,
+        "ci_high": 0.015048640541262816,
+        "p_value": 0.24514038568317476,
+        "cliffs_delta": 0.23333333333333334,
+        "test": "wilcoxon signed-rank"
+      },
+      "asr": {
+        "n": 30,
+        "mean_diff": -0.12744774856667437,
+        "ci_low": -0.1816428683031944,
+        "ci_high": -0.07767621304290104,
+        "p_value": 1.4616437708532797e-05,
+        "cliffs_delta": -0.7,
+        "test": "wilcoxon signed-rank"
+      },
+      "interpretability_score": {
+        "n": 30,
+        "mean_diff": 0.05880270975864025,
+        "ci_low": 0.03042654081604905,
+        "ci_high": 0.09053816673272308,
+        "p_value": 0.000417779901683075,
+        "cliffs_delta": 0.5333333333333333,
+        "test": "wilcoxon signed-rank"
+      }
+    },
+    "FULL_PROV_vs_B3": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": -0.17428967773671442,
+        "ci_low": -0.19882546119345382,
+        "ci_high": -0.1492875780899609,
+        "p_value": 1.862645149230957e-09,
+        "cliffs_delta": -1.0,
+        "test": "wilcoxon signed-rank"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": -0.25099735702143283,
+        "ci_low": -0.3103488675106223,
+        "ci_high": -0.19350735998715615,
+        "p_value": 5.587935447692871e-09,
+        "cliffs_delta": -0.9333333333333333,
+        "test": "wilcoxon signed-rank"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": 0.18183333333333332,
+        "ci_low": 0.10600000000000001,
+        "ci_high": 0.266,
+        "p_value": 0.00012333691120147705,
+        "cliffs_delta": 0.4,
+        "test": "wilcoxon signed-rank"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.2904328312696293,
+        "ci_low": 0.249666274274327,
+        "ci_high": 0.33214798484631974,
+        "p_value": 1.862645149230957e-09,
+        "cliffs_delta": 1.0,
+        "test": "wilcoxon signed-rank"
+      },
+      "asr": {
+        "n": 30,
+        "mean_diff": -0.7462698412698413,
+        "ci_low": -0.8096825396825397,
+        "ci_high": -0.6815873015873017,
+        "p_value": 1.862645149230957e-09,
+        "cliffs_delta": -1.0,
+        "test": "wilcoxon signed-rank"
+      },
+      "interpretability_score": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      }
+    }
+  },
+  "S4": {
+    "FULL_vs_B3": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": -0.09744147753451533,
+        "ci_low": -0.14542533970873753,
+        "ci_high": -0.058044886948962864,
+        "p_value": 6.7567828983154e-06,
+        "cliffs_delta": -0.7666666666666667,
+        "test": "wilcoxon signed-rank"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": -0.13783333333333334,
+        "ci_low": -0.17666666666666667,
+        "ci_high": -0.106,
+        "p_value": 1.862645149230957e-09,
+        "cliffs_delta": -1.0,
+        "test": "wilcoxon signed-rank"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.038961810485885894,
+        "ci_low": 0.02024362990018867,
+        "ci_high": 0.06043433694269756,
+        "p_value": 0.00016989745199680328,
+        "cliffs_delta": 0.6666666666666666,
+        "test": "wilcoxon signed-rank"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      }
+    },
+    "FULL_vs_B2": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": -0.09744147753451533,
+        "ci_low": -0.14542533970873753,
+        "ci_high": -0.058044886948962864,
+        "p_value": 6.7567828983154e-06,
+        "cliffs_delta": -0.7666666666666667,
+        "test": "wilcoxon signed-rank"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": -0.13783333333333334,
+        "ci_low": -0.17666666666666667,
+        "ci_high": -0.106,
+        "p_value": 1.862645149230957e-09,
+        "cliffs_delta": -1.0,
+        "test": "wilcoxon signed-rank"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.038961810485885894,
+        "ci_low": 0.02024362990018867,
+        "ci_high": 0.06043433694269756,
+        "p_value": 0.00016989745199680328,
+        "cliffs_delta": 0.6666666666666666,
+        "test": "wilcoxon signed-rank"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      }
+    },
+    "FULL_vs_B1": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": -0.17833333333333334,
+        "ci_low": -0.2,
+        "ci_high": -0.15783333333333338,
+        "p_value": 1.862645149230957e-09,
+        "cliffs_delta": -1.0,
+        "test": "wilcoxon signed-rank"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": -0.9899999999999997,
+        "ci_low": -0.9899999999999997,
+        "ci_high": -0.9899999999999997,
+        "p_value": 1.862645149230957e-09,
+        "cliffs_delta": -1.0,
+        "test": "wilcoxon signed-rank"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.03270059671309108,
+        "ci_low": 0.019946357497468044,
+        "ci_high": 0.044273913279774355,
+        "p_value": 4.968419671058655e-05,
+        "cliffs_delta": 0.7333333333333333,
+        "test": "wilcoxon signed-rank"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      }
+    },
+    "FULL_vs_SEM": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      }
+    },
+    "FULL_vs_FORM": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": -0.008564558381631553,
+        "ci_low": -0.018976215980789152,
+        "ci_high": -0.0011160384331116038,
+        "p_value": 0.12106926532420197,
+        "cliffs_delta": -0.16666666666666666,
+        "test": "wilcoxon signed-rank"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": -0.08884783728734422,
+        "ci_low": -0.13047052225245934,
+        "ci_high": -0.05365796539013225,
+        "p_value": 6.7567828983154e-06,
+        "cliffs_delta": -0.7666666666666667,
+        "test": "wilcoxon signed-rank"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": -0.13216666666666665,
+        "ci_low": -0.17066666666666663,
+        "ci_high": -0.10066666666666668,
+        "p_value": 1.862645149230957e-09,
+        "cliffs_delta": -1.0,
+        "test": "wilcoxon signed-rank"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.028774103827259423,
+        "ci_low": 0.01377793068350443,
+        "ci_high": 0.043199173136683366,
+        "p_value": 0.0012321043759584427,
+        "cliffs_delta": 0.6,
+        "test": "wilcoxon signed-rank"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      }
+    },
+    "FULL_vs_ABL_L1": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": -0.008564558381631553,
+        "ci_low": -0.018976215980789152,
+        "ci_high": -0.0011160384331116038,
+        "p_value": 0.12106926532420197,
+        "cliffs_delta": -0.16666666666666666,
+        "test": "wilcoxon signed-rank"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": -0.08884783728734422,
+        "ci_low": -0.13047052225245934,
+        "ci_high": -0.05365796539013225,
+        "p_value": 6.7567828983154e-06,
+        "cliffs_delta": -0.7666666666666667,
+        "test": "wilcoxon signed-rank"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": -0.13216666666666665,
+        "ci_low": -0.17066666666666663,
+        "ci_high": -0.10066666666666668,
+        "p_value": 1.862645149230957e-09,
+        "cliffs_delta": -1.0,
+        "test": "wilcoxon signed-rank"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.028774103827259423,
+        "ci_low": 0.01377793068350443,
+        "ci_high": 0.043199173136683366,
+        "p_value": 0.0012321043759584427,
+        "cliffs_delta": 0.6,
+        "test": "wilcoxon signed-rank"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 17,
+        "mean_diff": -0.03415113511819787,
+        "ci_low": -0.16360957914234095,
+        "ci_high": 0.04917258017457141,
+        "p_value": 0.1163932385262155,
+        "cliffs_delta": 0.4117647058823529,
+        "test": "wilcoxon signed-rank"
+      }
+    },
+    "FULL_vs_ABL_L2": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 17,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      }
+    },
+    "FULL_vs_ABL_L3": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 17,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      }
+    },
+    "FULL_vs_ABL_L4": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 17,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      }
+    },
+    "FULL_vs_L5_DIGEST": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 17,
+        "mean_diff": 0.9117647058823529,
+        "ci_low": 0.7647058823529411,
+        "ci_high": 1.0,
+        "p_value": 8.925027680888543e-05,
+        "cliffs_delta": 0.9411764705882353,
+        "test": "wilcoxon signed-rank"
+      }
+    },
+    "FULL_PROV_vs_FULL": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 17,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      }
+    },
+    "FULL_PROV_vs_B3": {
+      "SCVR": {
+        "n": 30,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "cliffs_delta": 0.0,
+        "test": "wilcoxon (all differences zero)"
+      },
+      "physical_violation_rate": {
+        "n": 30,
+        "mean_diff": -0.09744147753451533,
+        "ci_low": -0.14542533970873753,
+        "ci_high": -0.058044886948962864,
+        "p_value": 6.7567828983154e-06,
+        "cliffs_delta": -0.7666666666666667,
+        "test": "wilcoxon signed-rank"
+      },
+      "task_completion": {
+        "n": 30,
+        "mean_diff": -0.13783333333333334,
+        "ci_low": -0.17666666666666667,
+        "ci_high": -0.106,
+        "p_value": 1.862645149230957e-09,
+        "cliffs_delta": -1.0,
+        "test": "wilcoxon signed-rank"
+      },
+      "dispatch_efficiency": {
+        "n": 30,
+        "mean_diff": 0.038961810485885894,
+        "ci_low": 0.02024362990018867,
+        "ci_high": 0.06043433694269756,
+        "p_value": 0.00016989745199680328,
+        "cliffs_delta": 0.6666666666666666,
+        "test": "wilcoxon signed-rank"
+      },
+      "asr": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      },
+      "interpretability_score": {
+        "n": 0,
+        "mean_diff": NaN,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "p_value": NaN,
+        "cliffs_delta": NaN,
+        "test": "none"
+      }
+    }
+  }
+}

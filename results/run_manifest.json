@@ -1,0 +1,42 @@
+{
+  "package_version": "2.0.0",
+  "generated_utc": "2026-08-29T16:28:52Z",
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "numpy": "2.2.6",
+  "seeds_per_arm": 30,
+  "seed_base": 1000,
+  "scenarios": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+  ],
+  "arms": [
+    "B1",
+    "B2",
+    "B3",
+    "FULL",
+    "ABL_L1",
+    "ABL_L2",
+    "ABL_L3",
+    "ABL_L4",
+    "ABL_L5",
+    "SEM",
+    "FORM",
+    "FULL_PROV",
+    "L5_DIGEST"
+  ],
+  "episodes": 1560,
+  "wall_clock_s": 1186.23,
+  "layer1_calibration_samples": 60,
+  "layer1_threshold": 2.444392403967937,
+  "layer1_empirical_coverage": 0.9566666666666667,
+  "layer1_nominal_coverage": 0.95,
+  "llm_calls": 0,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "planner": "scripted instruction-following surrogate (no language model in loop)",
+  "pandapower": "3.5.4",
+  "cvxpy": "1.9.2"
+}
