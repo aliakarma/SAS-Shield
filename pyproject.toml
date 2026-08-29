@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=61.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sas-shield"
+version = "2.0.0"
+description = "Safety Assurance Stack (SAS) reference implementation for agentic AI in safety-critical infrastructure"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Ali Akarma", email = "aliakarma974@gmail.com" }
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = [
+    "numpy>=1.22.0",
+    "pandas>=1.4.0",
+    "scipy>=1.8.0",
+    "pandapower>=2.13.0",
+    "cvxpy>=1.3.0",
+    "cryptography>=41.0.0",
+    "pyyaml>=6.0",
+]
+
+# The conformal predictor is implemented directly rather than through a library, so
+# mapie is not a dependency; it was pinned by an earlier version and never imported.
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "jupyter>=1.0.0",
+    "matplotlib>=3.5.0",
+]
+llm = [
+    "openai>=1.0.0",
+]
+rails = [
+    "nemoguardrails>=0.9.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["sas_shield*"]

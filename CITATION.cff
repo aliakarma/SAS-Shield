@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this replication package or the accompanying manuscript, please cite them as below."
+title: "SAS-Shield: replication package for Verification, Safety, and Governance of Agentic AI Systems in Safety-Critical Infrastructure"
+abstract: >-
+  Implementation of the Safety Assurance Stack and of the evaluation protocol
+  specified in the accompanying manuscript, together with the systematic review
+  dataset of 95 primary studies and 12 grey-literature instruments. The planner used
+  for every reported result is a deterministic instruction-following surrogate, not a
+  language model; no committed result involves a model call.
+authors:
+  - family-names: Akarma
+    given-names: Ali
+    email: aliakarma974@gmail.com
+version: 2.0.0
+date-released: 2026-08-29
+license: MIT
+keywords:
+  - agentic AI
+  - safety-critical infrastructure
+  - runtime assurance
+  - conformal prediction
+  - control barrier functions
+  - model checking
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Akarma
+      given-names: Ali
+  title: "Verification, Safety, and Governance of Agentic AI Systems in Safety-Critical Infrastructure"
+  journal: "Autonomous Agents and Multi-Agent Systems"
+  year: 2026
+  status: "under-review"
