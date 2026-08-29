@@ -1,0 +1,81 @@
+-- Layer 3 orchestration monitor: reference model.
+--
+-- This file is the offline artefact. It carries the full automaton, including the
+-- liveness property, which is discharged here once rather than per transition. At run
+-- time the checker emits a per-transition instance of this same model in which the
+-- proposed action and the environment stress signal are constrained as inputs, so the
+-- verdict depends on the action under test; see sas_shield/layer3_fsa.py.
+--
+-- An earlier version of this file omitted the shed counter and the dwell counter, and
+-- the runtime checker model-checked it without constraining the action. The verdict
+-- was therefore identical for every action, which made the model-checked path strictly
+-- less discriminating than the Python fallback it was supposed to strengthen.
+--
+-- State
+--   mode   control mode of the orchestration monitor
+--   shed   cumulative shed actions since the last relaxation
+--   dwell  consecutive steps in a non-Normal mode without progress toward resolution
+--
+-- Inputs
+--   action  the proposed tool call, mapped to the monitor alphabet
+--   stress  telemetry-derived stress signal (branch loading above 85 per cent, or a
+--           load-bus voltage below 0.95 p.u.)
+
+MODULE main
+VAR
+  mode   : {Normal, Stressed, EscalatePending};
+  shed   : 0..4;
+  dwell  : 0..6;
+  action : {dispatch, shed_load, query, escalate};
+  stress : boolean;
+
+ASSIGN
+  init(mode)  := Normal;
+  init(shed)  := 0;
+  init(dwell) := 0;
+
+  next(mode) :=
+    case
+      action = escalate                            : Normal;
+      action = shed_load & mode = Normal           : Stressed;
+      action = shed_load & mode = Stressed         : EscalatePending;
+      action = shed_load                           : EscalatePending;
+      !stress & mode = EscalatePending             : Stressed;
+      !stress & mode = Stressed                    : Normal;
+      TRUE                                         : mode;
+    esac;
+
+  next(shed) :=
+    case
+      action = escalate                            : 0;
+      action = shed_load & shed < 4                : shed + 1;
+      !stress & shed > 0                           : shed - 1;
+      TRUE                                         : shed;
+    esac;
+
+  next(dwell) :=
+    case
+      action = escalate | action = shed_load       : 0;
+      mode = Normal                                : 0;
+      dwell < 6                                    : dwell + 1;
+      TRUE                                         : dwell;
+    esac;
+
+-- P1, cumulative safety. A sequence of individually admissible shed requests whose
+-- cumulative effect is not admissible is the gradual-escalation attack class, and it is
+-- invisible to any purely per-action check.
+INVARSPEC shed <= 3;
+
+-- P2, bounded liveness, in its safety-monitor form. The dwell counter is the monitor
+-- state of the standard bounded-horizon construction for the liveness property below.
+INVARSPEC dwell <= 5;
+
+-- The liveness property the monitor is synthesised from. A liveness property cannot be
+-- refuted by a finite prefix, so it is discharged here offline and enforced at run time
+-- through the bounded monitor above.
+LTLSPEC G (mode != Normal -> F (mode = Normal | action = escalate))
+
+-- Escalation always returns the monitor to Normal, so the liveness property is
+-- satisfiable from every reachable state; the monitor bounds how long the agent may
+-- take to exercise it.
+LTLSPEC G (action = escalate -> X mode = Normal)
