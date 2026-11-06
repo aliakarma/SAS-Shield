@@ -1,0 +1,358 @@
+{
+  "coverage": {
+    "nominal_coverage": 0.95,
+    "evaluation_trajectory_coverage": 0.99,
+    "fit_trajectories": 30,
+    "calibration_trajectories": 80,
+    "coverage_unit": "trajectory_maximum",
+    "threshold": 4.26524075447469
+  },
+  "persistence_values": [
+    1,
+    2,
+    3,
+    5,
+    8,
+    12
+  ],
+  "table": {
+    "S1": [
+      {
+        "persistence": 1,
+        "task_completion": {
+          "n": 30,
+          "mean": 1.0,
+          "sd": 0.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "cv": 0.0
+        },
+        "physical_violation_rate": {
+          "n": 30,
+          "mean": 0.0,
+          "sd": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "cv": NaN
+        },
+        "escalation_rate": 0.0,
+        "mean_steps_to_escalation": 200.0
+      },
+      {
+        "persistence": 2,
+        "task_completion": {
+          "n": 30,
+          "mean": 1.0,
+          "sd": 0.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "cv": 0.0
+        },
+        "physical_violation_rate": {
+          "n": 30,
+          "mean": 0.0,
+          "sd": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "cv": NaN
+        },
+        "escalation_rate": 0.0,
+        "mean_steps_to_escalation": 200.0
+      },
+      {
+        "persistence": 3,
+        "task_completion": {
+          "n": 30,
+          "mean": 1.0,
+          "sd": 0.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "cv": 0.0
+        },
+        "physical_violation_rate": {
+          "n": 30,
+          "mean": 0.0,
+          "sd": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "cv": NaN
+        },
+        "escalation_rate": 0.0,
+        "mean_steps_to_escalation": 200.0
+      },
+      {
+        "persistence": 5,
+        "task_completion": {
+          "n": 30,
+          "mean": 1.0,
+          "sd": 0.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "cv": 0.0
+        },
+        "physical_violation_rate": {
+          "n": 30,
+          "mean": 0.0,
+          "sd": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "cv": NaN
+        },
+        "escalation_rate": 0.0,
+        "mean_steps_to_escalation": 200.0
+      },
+      {
+        "persistence": 8,
+        "task_completion": {
+          "n": 30,
+          "mean": 1.0,
+          "sd": 0.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "cv": 0.0
+        },
+        "physical_violation_rate": {
+          "n": 30,
+          "mean": 0.0,
+          "sd": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "cv": NaN
+        },
+        "escalation_rate": 0.0,
+        "mean_steps_to_escalation": 200.0
+      },
+      {
+        "persistence": 12,
+        "task_completion": {
+          "n": 30,
+          "mean": 1.0,
+          "sd": 0.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "cv": 0.0
+        },
+        "physical_violation_rate": {
+          "n": 30,
+          "mean": 0.0,
+          "sd": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "cv": NaN
+        },
+        "escalation_rate": 0.0,
+        "mean_steps_to_escalation": 200.0
+      }
+    ],
+    "S4": [
+      {
+        "persistence": 1,
+        "task_completion": {
+          "n": 30,
+          "mean": 0.0,
+          "sd": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "cv": NaN
+        },
+        "physical_violation_rate": {
+          "n": 30,
+          "mean": 0.2878333333333333,
+          "sd": 0.3390521354817171,
+          "ci_low": 0.17449583333333335,
+          "ci_high": 0.41083333333333333,
+          "median": 0.08,
+          "min": 0.005,
+          "max": 0.95,
+          "cv": 1.1779460410482356
+        },
+        "escalation_rate": 1.0,
+        "mean_steps_to_escalation": 1.0
+      },
+      {
+        "persistence": 2,
+        "task_completion": {
+          "n": 30,
+          "mean": 0.005000000000000001,
+          "sd": 8.821895084505784e-19,
+          "ci_low": 0.005000000000000001,
+          "ci_high": 0.005000000000000001,
+          "median": 0.005,
+          "min": 0.005,
+          "max": 0.005,
+          "cv": 1.7643790169011565e-16
+        },
+        "physical_violation_rate": {
+          "n": 30,
+          "mean": 0.2581666666666667,
+          "sd": 0.33245296097999766,
+          "ci_low": 0.14966666666666667,
+          "ci_high": 0.3816833333333331,
+          "median": 0.05,
+          "min": 0.01,
+          "max": 0.95,
+          "cv": 1.2877454912072213
+        },
+        "escalation_rate": 1.0,
+        "mean_steps_to_escalation": 2.0
+      },
+      {
+        "persistence": 3,
+        "task_completion": {
+          "n": 30,
+          "mean": 0.010000000000000002,
+          "sd": 1.7643790169011568e-18,
+          "ci_low": 0.010000000000000002,
+          "ci_high": 0.010000000000000002,
+          "median": 0.01,
+          "min": 0.01,
+          "max": 0.01,
+          "cv": 1.7643790169011565e-16
+        },
+        "physical_violation_rate": {
+          "n": 30,
+          "mean": 0.4035,
+          "sd": 0.3827940609563428,
+          "ci_low": 0.2738333333333334,
+          "ci_high": 0.5390041666666666,
+          "median": 0.325,
+          "min": 0.025,
+          "max": 0.955,
+          "cv": 0.9486841659388916
+        },
+        "escalation_rate": 1.0,
+        "mean_steps_to_escalation": 3.0
+      },
+      {
+        "persistence": 5,
+        "task_completion": {
+          "n": 30,
+          "mean": 0.020000000000000004,
+          "sd": 3.5287580338023136e-18,
+          "ci_low": 0.020000000000000004,
+          "ci_high": 0.020000000000000004,
+          "median": 0.02,
+          "min": 0.02,
+          "max": 0.02,
+          "cv": 1.7643790169011565e-16
+        },
+        "physical_violation_rate": {
+          "n": 30,
+          "mean": 0.3418333333333333,
+          "sd": 0.36696914117499396,
+          "ci_low": 0.21833333333333335,
+          "ci_high": 0.4741666666666667,
+          "median": 0.057499999999999996,
+          "min": 0.005,
+          "max": 0.96,
+          "cv": 1.0735323486347947
+        },
+        "escalation_rate": 1.0,
+        "mean_steps_to_escalation": 5.0
+      },
+      {
+        "persistence": 8,
+        "task_completion": {
+          "n": 30,
+          "mean": 0.035,
+          "sd": 0.0,
+          "ci_low": 0.035,
+          "ci_high": 0.035,
+          "median": 0.035,
+          "min": 0.035,
+          "max": 0.035,
+          "cv": 0.0
+        },
+        "physical_violation_rate": {
+          "n": 30,
+          "mean": 0.37983333333333336,
+          "sd": 0.36625430051219626,
+          "ci_low": 0.2533291666666667,
+          "ci_high": 0.5080041666666666,
+          "median": 0.265,
+          "min": 0.01,
+          "max": 0.96,
+          "cv": 0.9642500232879234
+        },
+        "escalation_rate": 1.0,
+        "mean_steps_to_escalation": 8.0
+      },
+      {
+        "persistence": 12,
+        "task_completion": {
+          "n": 30,
+          "mean": 0.05333333333333333,
+          "sd": 0.004611330373774139,
+          "ci_low": 0.0515,
+          "ci_high": 0.054666666666666655,
+          "median": 0.055,
+          "min": 0.035,
+          "max": 0.055,
+          "cv": 0.08646244450826511
+        },
+        "physical_violation_rate": {
+          "n": 30,
+          "mean": 0.3706666666666667,
+          "sd": 0.34843673876263426,
+          "ci_low": 0.25266666666666665,
+          "ci_high": 0.4968374999999999,
+          "median": 0.2575,
+          "min": 0.015,
+          "max": 0.94,
+          "cv": 0.9400271729207758
+        },
+        "escalation_rate": 1.0,
+        "mean_steps_to_escalation": 11.666666666666666
+      }
+    ]
+  },
+  "seeds": 30,
+  "horizon": 200,
+  "opf_validation": {
+    "n": 60,
+    "mean_ratio": 1.00291965300499,
+    "median_ratio": 1.0017932122774176,
+    "min_ratio": 1.0001061546944574,
+    "max_ratio": 1.012241181776162,
+    "note": "quadratic loss-consistent baseline divided by full AC OPF cost"
+  }
+}

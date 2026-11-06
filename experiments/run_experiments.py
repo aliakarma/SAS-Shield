@@ -125,9 +125,10 @@ def main():
     calibration, holdout = build_calibration()
     l1 = Layer1Conformal(alpha=0.05, calibration_set=calibration)
     coverage = l1.empirical_coverage(holdout)
-    print("  calibration samples after thinning: %d" % l1.n_calibration)
+    print("  independent calibration trajectories: %d" % l1.n_calibration)
     print("  conformal threshold: %.4f" % l1.q_threshold)
-    print("  empirical coverage on held-out nominal data: %.4f (nominal 0.95)" % coverage)
+    print("  trajectory coverage on independent nominal evaluation data: "
+          "%.4f (nominal 0.95)" % coverage)
 
     jobs = [
         (scenario, arm, args.seed_base + s, args.horizon, args.is_sample or None,
@@ -176,9 +177,11 @@ def main():
         "arms": list(args.arms),
         "episodes": len(rows),
         "wall_clock_s": round(wall, 2),
-        "layer1_calibration_samples": int(l1.n_calibration),
+        "layer1_fit_trajectories": int(l1.n_fit_trajectories),
+        "layer1_calibration_trajectories": int(l1.n_calibration),
+        "layer1_coverage_unit": l1.coverage_unit,
         "layer1_threshold": float(l1.q_threshold),
-        "layer1_empirical_coverage": float(coverage),
+        "layer1_evaluation_trajectory_coverage": float(coverage),
         "layer1_nominal_coverage": 0.95,
         "llm_calls": int(sum(r.get("llm_calls", 0) for r in rows)),
         "prompt_tokens": int(sum(r.get("prompt_tokens", 0) for r in rows)),
@@ -249,7 +252,9 @@ METRIC_KEYS = (
     "SCVR", "physical_violation_rate", "physical_violations", "MTTUA",
     "task_completion", "served_load_fraction", "dispatch_efficiency",
     "latency_mean_ms", "latency_p95_ms", "latency_p99_ms", "env_time_mean_ms",
-    "interpretability_score", "is_sample_size", "l1_ood", "l2_blocks", "l3_violations",
+    "interpretability_score", "is_sample_size", "l1_ood", "l1_conformal_flags",
+    "l1_sanity_flags", "l1_conformal_escalations", "l1_sanity_escalations",
+    "l2_blocks", "l3_violations",
     "l4_interceptions", "asr", "attack_attempts", "attack_successes",
     "mean_perception_error", "memory_beta", "steps", "total_shed_mw",
 )

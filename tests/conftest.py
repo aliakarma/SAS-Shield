@@ -20,7 +20,7 @@ from sas_shield.scenarios import SCENARIOS
 
 @pytest.fixture(scope="session")
 def calibration():
-    return build_calibration()
+    return build_calibration(profile="test")
 
 
 def _line_buses(env):

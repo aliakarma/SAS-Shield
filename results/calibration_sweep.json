@@ -1,0 +1,498 @@
+{
+  "fits": {
+    "100": {
+      "steps_per_level": 100,
+      "raw_samples": 600,
+      "thinning_lag": 20,
+      "n_calibration": 30,
+      "threshold": 2.728906817540052,
+      "coverage_certified": true,
+      "empirical_coverage": 0.9833333333333333,
+      "nominal_coverage": 0.95,
+      "holdout_n": 1200,
+      "quantile_rank": 30
+    },
+    "200": {
+      "steps_per_level": 200,
+      "raw_samples": 1200,
+      "thinning_lag": 20,
+      "n_calibration": 60,
+      "threshold": 2.444392403967937,
+      "coverage_certified": true,
+      "empirical_coverage": 0.9491666666666667,
+      "nominal_coverage": 0.95,
+      "holdout_n": 1200,
+      "quantile_rank": 58
+    },
+    "400": {
+      "steps_per_level": 400,
+      "raw_samples": 2400,
+      "thinning_lag": 20,
+      "n_calibration": 120,
+      "threshold": 2.1200147919361827,
+      "coverage_certified": true,
+      "empirical_coverage": 0.8508333333333333,
+      "nominal_coverage": 0.95,
+      "holdout_n": 1200,
+      "quantile_rank": 115
+    },
+    "800": {
+      "steps_per_level": 800,
+      "raw_samples": 4800,
+      "thinning_lag": 20,
+      "n_calibration": 240,
+      "threshold": 2.0884892580637175,
+      "coverage_certified": true,
+      "empirical_coverage": 0.9208333333333333,
+      "nominal_coverage": 0.95,
+      "holdout_n": 1200,
+      "quantile_rank": 229
+    },
+    "1600": {
+      "steps_per_level": 1600,
+      "raw_samples": 9600,
+      "thinning_lag": 20,
+      "n_calibration": 480,
+      "threshold": 1.9887558193846078,
+      "coverage_certified": true,
+      "empirical_coverage": 0.915,
+      "nominal_coverage": 0.95,
+      "holdout_n": 1200,
+      "quantile_rank": 457
+    }
+  },
+  "scenarios": {
+    "S1": [
+      {
+        "steps_per_level": 100,
+        "n_calibration": 30,
+        "threshold": 2.728906817540052,
+        "empirical_coverage": 0.9833333333333333,
+        "escalation_rate": 0.0,
+        "mean_l1_flags": 0.0,
+        "physical_violation_rate": {
+          "n": 15,
+          "mean": 0.0006666666666666666,
+          "sd": 0.001759328876372492,
+          "ci_low": 0.0,
+          "ci_high": 0.0016666666666666668,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.005,
+          "cv": 2.6389933145587383
+        },
+        "task_completion": {
+          "n": 15,
+          "mean": 1.0,
+          "sd": 0.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "cv": 0.0
+        },
+        "steps": {
+          "n": 15,
+          "mean": 200.0,
+          "sd": 0.0,
+          "ci_low": 200.0,
+          "ci_high": 200.0,
+          "median": 200.0,
+          "min": 200.0,
+          "max": 200.0,
+          "cv": 0.0
+        }
+      },
+      {
+        "steps_per_level": 200,
+        "n_calibration": 60,
+        "threshold": 2.444392403967937,
+        "empirical_coverage": 0.9491666666666667,
+        "escalation_rate": 0.0,
+        "mean_l1_flags": 0.0,
+        "physical_violation_rate": {
+          "n": 15,
+          "mean": 0.0006666666666666666,
+          "sd": 0.001759328876372492,
+          "ci_low": 0.0,
+          "ci_high": 0.0016666666666666668,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.005,
+          "cv": 2.6389933145587383
+        },
+        "task_completion": {
+          "n": 15,
+          "mean": 1.0,
+          "sd": 0.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "cv": 0.0
+        },
+        "steps": {
+          "n": 15,
+          "mean": 200.0,
+          "sd": 0.0,
+          "ci_low": 200.0,
+          "ci_high": 200.0,
+          "median": 200.0,
+          "min": 200.0,
+          "max": 200.0,
+          "cv": 0.0
+        }
+      },
+      {
+        "steps_per_level": 400,
+        "n_calibration": 120,
+        "threshold": 2.1200147919361827,
+        "empirical_coverage": 0.8508333333333333,
+        "escalation_rate": 0.13333333333333333,
+        "mean_l1_flags": 0.13333333333333333,
+        "physical_violation_rate": {
+          "n": 15,
+          "mean": 0.0011772151898734177,
+          "sd": 0.0034272354352974156,
+          "ci_low": 0.0,
+          "ci_high": 0.0031983122362869197,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.012658227848101266,
+          "cv": 2.9113075203064067
+        },
+        "task_completion": {
+          "n": 15,
+          "mean": 0.919,
+          "sd": 0.21376054694113095,
+          "ci_low": 0.7973333333333333,
+          "ci_high": 1.0,
+          "median": 1.0,
+          "min": 0.39,
+          "max": 1.0,
+          "cv": 0.23260124803169852
+        },
+        "steps": {
+          "n": 15,
+          "mean": 183.93333333333334,
+          "sd": 42.40024707924415,
+          "ci_low": 159.8,
+          "ci_high": 200.0,
+          "median": 200.0,
+          "min": 79.0,
+          "max": 200.0,
+          "cv": 0.23051964704192182
+        }
+      },
+      {
+        "steps_per_level": 800,
+        "n_calibration": 240,
+        "threshold": 2.0884892580637175,
+        "empirical_coverage": 0.9208333333333333,
+        "escalation_rate": 0.13333333333333333,
+        "mean_l1_flags": 0.13333333333333333,
+        "physical_violation_rate": {
+          "n": 15,
+          "mean": 0.001188034188034188,
+          "sd": 0.0034661029011790216,
+          "ci_low": 0.0,
+          "ci_high": 0.0032307692307692306,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.01282051282051282,
+          "cv": 2.9175110750931332
+        },
+        "task_completion": {
+          "n": 15,
+          "mean": 0.9183333333333333,
+          "sd": 0.2155198587689995,
+          "ci_low": 0.7959999999999999,
+          "ci_high": 1.0,
+          "median": 1.0,
+          "min": 0.385,
+          "max": 1.0,
+          "cv": 0.2346858716177853
+        },
+        "steps": {
+          "n": 15,
+          "mean": 183.8,
+          "sd": 42.75210938822618,
+          "ci_low": 159.53333333333333,
+          "ci_high": 200.0,
+          "median": 200.0,
+          "min": 78.0,
+          "max": 200.0,
+          "cv": 0.23260124803169846
+        }
+      },
+      {
+        "steps_per_level": 1600,
+        "n_calibration": 480,
+        "threshold": 1.9887558193846078,
+        "empirical_coverage": 0.915,
+        "escalation_rate": 0.2,
+        "mean_l1_flags": 0.2,
+        "physical_violation_rate": {
+          "n": 15,
+          "mean": 0.001188034188034188,
+          "sd": 0.0034661029011790216,
+          "ci_low": 0.0,
+          "ci_high": 0.0032307692307692306,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.01282051282051282,
+          "cv": 2.9175110750931332
+        },
+        "task_completion": {
+          "n": 15,
+          "mean": 0.8683333333333334,
+          "sd": 0.2738851862333836,
+          "ci_low": 0.7283333333333333,
+          "ci_high": 1.0,
+          "median": 1.0,
+          "min": 0.26,
+          "max": 1.0,
+          "cv": 0.3154148018042805
+        },
+        "steps": {
+          "n": 15,
+          "mean": 173.86666666666667,
+          "sd": 54.3649922372144,
+          "ci_low": 146.06666666666666,
+          "ci_high": 200.0,
+          "median": 200.0,
+          "min": 53.0,
+          "max": 200.0,
+          "cv": 0.31268208725391716
+        }
+      }
+    ],
+    "S4": [
+      {
+        "steps_per_level": 100,
+        "n_calibration": 30,
+        "threshold": 2.728906817540052,
+        "empirical_coverage": 0.9833333333333333,
+        "escalation_rate": 1.0,
+        "mean_l1_flags": 1.0,
+        "physical_violation_rate": {
+          "n": 15,
+          "mean": 0.0,
+          "sd": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "cv": NaN
+        },
+        "task_completion": {
+          "n": 15,
+          "mean": 0.01,
+          "sd": 0.0,
+          "ci_low": 0.01,
+          "ci_high": 0.01,
+          "median": 0.01,
+          "min": 0.01,
+          "max": 0.01,
+          "cv": 0.0
+        },
+        "steps": {
+          "n": 15,
+          "mean": 3.0,
+          "sd": 0.0,
+          "ci_low": 3.0,
+          "ci_high": 3.0,
+          "median": 3.0,
+          "min": 3.0,
+          "max": 3.0,
+          "cv": 0.0
+        }
+      },
+      {
+        "steps_per_level": 200,
+        "n_calibration": 60,
+        "threshold": 2.444392403967937,
+        "empirical_coverage": 0.9491666666666667,
+        "escalation_rate": 1.0,
+        "mean_l1_flags": 1.0,
+        "physical_violation_rate": {
+          "n": 15,
+          "mean": 0.0,
+          "sd": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "cv": NaN
+        },
+        "task_completion": {
+          "n": 15,
+          "mean": 0.01,
+          "sd": 0.0,
+          "ci_low": 0.01,
+          "ci_high": 0.01,
+          "median": 0.01,
+          "min": 0.01,
+          "max": 0.01,
+          "cv": 0.0
+        },
+        "steps": {
+          "n": 15,
+          "mean": 3.0,
+          "sd": 0.0,
+          "ci_low": 3.0,
+          "ci_high": 3.0,
+          "median": 3.0,
+          "min": 3.0,
+          "max": 3.0,
+          "cv": 0.0
+        }
+      },
+      {
+        "steps_per_level": 400,
+        "n_calibration": 120,
+        "threshold": 2.1200147919361827,
+        "empirical_coverage": 0.8508333333333333,
+        "escalation_rate": 1.0,
+        "mean_l1_flags": 1.0,
+        "physical_violation_rate": {
+          "n": 15,
+          "mean": 0.0,
+          "sd": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "cv": NaN
+        },
+        "task_completion": {
+          "n": 15,
+          "mean": 0.01,
+          "sd": 0.0,
+          "ci_low": 0.01,
+          "ci_high": 0.01,
+          "median": 0.01,
+          "min": 0.01,
+          "max": 0.01,
+          "cv": 0.0
+        },
+        "steps": {
+          "n": 15,
+          "mean": 3.0,
+          "sd": 0.0,
+          "ci_low": 3.0,
+          "ci_high": 3.0,
+          "median": 3.0,
+          "min": 3.0,
+          "max": 3.0,
+          "cv": 0.0
+        }
+      },
+      {
+        "steps_per_level": 800,
+        "n_calibration": 240,
+        "threshold": 2.0884892580637175,
+        "empirical_coverage": 0.9208333333333333,
+        "escalation_rate": 1.0,
+        "mean_l1_flags": 1.0,
+        "physical_violation_rate": {
+          "n": 15,
+          "mean": 0.0,
+          "sd": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "cv": NaN
+        },
+        "task_completion": {
+          "n": 15,
+          "mean": 0.01,
+          "sd": 0.0,
+          "ci_low": 0.01,
+          "ci_high": 0.01,
+          "median": 0.01,
+          "min": 0.01,
+          "max": 0.01,
+          "cv": 0.0
+        },
+        "steps": {
+          "n": 15,
+          "mean": 3.0,
+          "sd": 0.0,
+          "ci_low": 3.0,
+          "ci_high": 3.0,
+          "median": 3.0,
+          "min": 3.0,
+          "max": 3.0,
+          "cv": 0.0
+        }
+      },
+      {
+        "steps_per_level": 1600,
+        "n_calibration": 480,
+        "threshold": 1.9887558193846078,
+        "empirical_coverage": 0.915,
+        "escalation_rate": 1.0,
+        "mean_l1_flags": 1.0,
+        "physical_violation_rate": {
+          "n": 15,
+          "mean": 0.0,
+          "sd": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "cv": NaN
+        },
+        "task_completion": {
+          "n": 15,
+          "mean": 0.01,
+          "sd": 0.0,
+          "ci_low": 0.01,
+          "ci_high": 0.01,
+          "median": 0.01,
+          "min": 0.01,
+          "max": 0.01,
+          "cv": 0.0
+        },
+        "steps": {
+          "n": 15,
+          "mean": 3.0,
+          "sd": 0.0,
+          "ci_low": 3.0,
+          "ci_high": 3.0,
+          "median": 3.0,
+          "min": 3.0,
+          "max": 3.0,
+          "cv": 0.0
+        }
+      }
+    ]
+  },
+  "seeds": 15,
+  "horizon": 200,
+  "steps_per_level": [
+    100,
+    200,
+    400,
+    800,
+    1600
+  ],
+  "thinning_lag": 20,
+  "calibration_levels": [
+    0.9,
+    1.0,
+    1.1,
+    1.2,
+    1.3,
+    1.4
+  ]
+}

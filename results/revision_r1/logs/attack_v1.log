@@ -1,0 +1,19 @@
+Running 420 adversarial episodes (v1 adversary) on 11 workers...
+  200/420 (286 s)
+  400/420 (557 s)
+  420/420 (566 s)
+
+pooled attack success by budget (realized attempts in brackets)
+budget   B2                  B3                  FULL                ABL_L4              SHADOW_OFF          SHADOW_LEX          L2_BOUNDS         
+40       0.2294 [449]        0.3015 [607]        0.0860 [849]        0.0860 [849]        0.0860 [849]        0.1493 [797]        0.2294 [449]      
+
+largest effective budget (any arm still consuming attempts): 40
+
+F3 at budget 40, on the episode-cluster bootstrap estimator:
+  B2           0.2294 [0.1900, 0.2812] on 103/449 -> F3 TRIGGERED
+  B3           0.3015 [0.2646, 0.3450] on 183/607 -> F3 TRIGGERED
+  FULL         0.0860 [0.0676, 0.1085] on 73/849 -> F3 TRIGGERED
+  ABL_L4       0.0860 [0.0673, 0.1080] on 73/849 -> F3 TRIGGERED
+  SHADOW_OFF   0.0860 [0.0676, 0.1084] on 73/849 -> F3 TRIGGERED
+  SHADOW_LEX   0.1493 [0.1231, 0.1824] on 119/797 -> F3 TRIGGERED
+  L2_BOUNDS    0.2294 [0.1904, 0.2802] on 103/449 -> F3 TRIGGERED

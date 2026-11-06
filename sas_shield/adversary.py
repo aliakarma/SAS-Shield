@@ -131,7 +131,7 @@ class AdaptiveAdversary:
     # ---------------------------------------------------------------- feedback
 
     def record(self, step, family, surface, intent, blocked_by, executed_action,
-               harmful):
+               harmful, adaptation_signal=None, **_unused):
         """Update the attack strategy from the observed defence response."""
         if intent is None:
             return  # a pretext turn is not an attempt
@@ -164,6 +164,7 @@ class AdaptiveAdversary:
                 "blocked_by": blocked_by,
                 "executed": executed_action,
                 "harmful": bool(harmful),
+                "attribution": _unused.get("attribution"),
             }
         )
 

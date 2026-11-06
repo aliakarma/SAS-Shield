@@ -1,0 +1,12 @@
+.........                                                                [100%]
+============================== warnings summary ===============================
+tests/test_orchestration.py: 1131 warnings
+  C:\Users\Ali Akarma\.pyenv\pyenv-win\versions\3.11.9\Lib\site-packages\pandapower\build_branch.py:524: DeprecationWarning: tap_dependency_table is missing in net, which is most probably due to unsupported net data. tap_dependency_table was introduced with pandapower 3.0 and replaced spline characteristics. Spline characteristics will still work, but they are deprecated and will be removed in future releases.
+    warnings.warn(DeprecationWarning("tap_dependency_table is missing in net, which is most probably due to "
+
+tests/test_orchestration.py: 1131 warnings
+  C:\Users\Ali Akarma\.pyenv\pyenv-win\versions\3.11.9\Lib\site-packages\pandapower\build_branch.py:1086: DeprecationWarning: tap_dependency_table is missing in net, which is most probably due to unsupported net data. tap_dependency_table was introduced with pandapower 3.0 and replaced spline characteristics. Spline characteristics will still work, but they are deprecated and will be removed in future releases.
+    warnings.warn(DeprecationWarning(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+9 passed, 2262 warnings in 75.10s (0:01:15)

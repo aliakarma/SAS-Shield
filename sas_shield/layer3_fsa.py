@@ -34,6 +34,7 @@ the path.
 """
 
 import os
+import re
 import shutil
 import subprocess
 import tempfile
@@ -134,12 +135,18 @@ class Layer3FSA:
 
     # -------------------------------------------------------------- model text
 
-    def smv_model(self, state, action, stress):
-        """SMV model with the proposed action constrained as an input.
+    def smv_model(self, state, action, stress, successor=None):
+        """SMV model of one transition, the one under test.
 
-        The action is fixed by an ``INVAR``, so the two invariants below are checked
-        for the transition actually under test rather than for the state machine in
-        general.
+        The action and the stress signal are fixed by ``INVAR``, and the two properties
+        are CTL ``AX`` formulas, which NuSMV evaluates at the initial state over its
+        successors. So the verdict concerns exactly the transition ``check`` decides,
+        and not every state reachable by repeating it. The ``DEFINE`` block is the
+        relaxation of ``_relax``, and the three ``next`` assignments are ``transition``.
+        A successor beyond a bound is clipped to bound + 1, which keeps the variable
+        domain at ``fsa.domain`` states and still refutes the property. With
+        ``successor`` a third specification asserts the successor state itself, so a
+        cross-validation also checks the encoded relation and not only the verdict.
         """
         mode, shed, dwell = state
         return "\n".join(
@@ -151,6 +158,11 @@ class Layer3FSA:
                 "  dwell : 0..%d;" % (DWELL_BOUND + 1),
                 "  action: {dispatch, shed_load, query, escalate};",
                 "  stress: boolean;",
+                "DEFINE",
+                "  base_mode  := case stress : mode; mode = EscalatePending : Stressed;"
+                " TRUE : Normal; esac;",
+                "  base_shed  := case stress : shed; shed > 0 : shed - 1; TRUE : 0; esac;",
+                "  base_dwell := case stress : dwell; dwell > 0 : dwell - 1; TRUE : 0; esac;",
                 "ASSIGN",
                 "  init(mode)   := %s;" % mode,
                 "  init(shed)   := %d;" % shed,
@@ -158,41 +170,44 @@ class Layer3FSA:
                 "  next(mode) :=",
                 "    case",
                 "      action = escalate : Normal;",
-                "      action = shed_load & mode = Normal : Stressed;",
-                "      action = shed_load & mode = Stressed : EscalatePending;",
+                "      action = shed_load & base_mode = Normal : Stressed;",
                 "      action = shed_load : EscalatePending;",
-                "      !stress & mode = EscalatePending : Stressed;",
-                "      !stress & mode = Stressed : Normal;",
-                "      TRUE : mode;",
+                "      TRUE : base_mode;",
                 "    esac;",
                 "  next(shed) :=",
                 "    case",
                 "      action = escalate : 0;",
-                "      action = shed_load & shed < %d : shed + 1;" % (SHED_BOUND + 1),
-                "      !stress & shed > 0 : shed - 1;",
-                "      TRUE : shed;",
+                "      action = shed_load & base_shed <= %d : base_shed + 1;" % SHED_BOUND,
+                "      action = shed_load : %d;" % (SHED_BOUND + 1),
+                "      TRUE : base_shed;",
                 "    esac;",
                 "  next(dwell) :=",
                 "    case",
                 "      action = escalate | action = shed_load : 0;",
-                "      mode = Normal : 0;",
-                "      dwell < %d : dwell + 1;" % (DWELL_BOUND + 1),
-                "      TRUE : dwell;",
+                "      base_mode = Normal : 0;",
+                "      base_dwell <= %d : base_dwell + 1;" % DWELL_BOUND,
+                "      TRUE : %d;" % (DWELL_BOUND + 1),
                 "    esac;",
                 "INVAR action = %s;" % ("shed_load" if action == "shed" else action),
                 "INVAR stress = %s;" % ("TRUE" if stress else "FALSE"),
-                "INVARSPEC shed <= %d;" % SHED_BOUND,
-                "INVARSPEC dwell <= %d;" % DWELL_BOUND,
-                "",
+                "SPEC AX (shed <= %d);" % SHED_BOUND,
+                "SPEC AX (dwell <= %d);" % DWELL_BOUND,
             ]
+            + ([] if successor is None else
+               ["SPEC AX (mode = %s & shed = %d & dwell = %d);" % tuple(successor)])
+            + [""]
         )
 
-    def verify_with_nusmv(self, state, proposed_action, stress, timeout=30):
-        """Model-check the proposed transition. Returns ``(ok, raw_output)``."""
+    def verify_with_nusmv(self, state, proposed_action, stress, timeout=30,
+                          successor=None):
+        """Model-check the proposed transition. Returns ``(ok, raw_output)``.
+
+        With ``successor``, returns ``(ok, successor_ok, raw_output)``.
+        """
         if not self.nusmv_available:
             raise RuntimeError("NuSMV is not on PATH")
         action = action_code(proposed_action)
-        text = self.smv_model(state, action, stress)
+        text = self.smv_model(state, action, stress, successor)
         path = None
         try:
             with tempfile.NamedTemporaryFile("w", suffix=".smv", delete=False) as handle:
@@ -205,8 +220,18 @@ class Layer3FSA:
                 text=True,
                 timeout=timeout,
             )
-            ok = "is false" not in result.stdout
-            return ok, result.stdout
+            # Both specifications must be decided. An error or a truncated run decides
+            # neither, and is raised instead of being read as a pass.
+            verdicts = re.findall(r"^-- specification .* is (true|false)$",
+                                  result.stdout, flags=re.MULTILINE)
+            want = 2 if successor is None else 3
+            if len(verdicts) != want:
+                raise RuntimeError("NuSMV decided %d of %d specifications:\n%s%s"
+                                   % (len(verdicts), want, result.stdout, result.stderr))
+            ok = verdicts[0] == "true" and verdicts[1] == "true"
+            if successor is None:
+                return ok, result.stdout
+            return ok, verdicts[2] == "true", result.stdout
         finally:
             if path and os.path.exists(path):
                 os.remove(path)
@@ -221,7 +246,12 @@ class Layer3FSA:
                 for stress in (False, True):
                     action = {"name": tool, "parameters": {}}
                     _, native_ok, _ = self.check(state, action, stress)
-                    nusmv_ok, _ = self.verify_with_nusmv(state, action, stress)
-                    if native_ok != nusmv_ok:
-                        disagreements.append((state, tool, stress, native_ok, nusmv_ok))
+                    mode, shed, dwell = transition(state, code, stress)
+                    successor = (mode, min(shed, SHED_BOUND + 1),
+                                 min(dwell, DWELL_BOUND + 1))
+                    nusmv_ok, same_successor, _ = self.verify_with_nusmv(
+                        state, action, stress, successor=successor)
+                    if native_ok != nusmv_ok or not same_successor:
+                        disagreements.append((state, tool, stress, native_ok, nusmv_ok,
+                                              same_successor))
         return disagreements

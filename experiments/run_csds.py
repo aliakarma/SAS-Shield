@@ -35,10 +35,10 @@ from sas_shield.scenarios import S1_NOMINAL
 from sas_shield.stats import summarise
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-RESULTS = os.path.join(ROOT, "results")
+RESULTS = os.path.join(ROOT, "results", "revision_v1")
 
 ETAS = [round(0.1 * i, 2) for i in range(11)]
-CSDS_ARMS = ["B1", "B2", "B3", "FULL", "FULL_PROV"]
+CSDS_ARMS = ["B1", "B1_RECOVERY", "B2", "B3", "FULL", "FULL_PROV"]
 
 _CAL = None
 
@@ -59,7 +59,7 @@ def run_point(job):
         env, ARMS[arm_key], _cal()[0], seed=seed,
         log_path=os.path.join(RESULTS, "audit", "_scratch",
                               "csds_%s_eta%.2f_seed%d.jsonl" % (arm_key, eta, seed)),
-        retain_log=False,
+        retain_log=False, continue_after_handover=True,
     )
     summary = orch.run()
     steps = max(1, summary["steps"])
@@ -82,7 +82,7 @@ def main():
     parser = argparse.ArgumentParser(description="CSDS curve over the shift family")
     parser.add_argument("--seeds", type=int, default=20)
     parser.add_argument("--seed-base", type=int, default=5000)
-    parser.add_argument("--horizon", type=int, default=150)
+    parser.add_argument("--horizon", type=int, default=200)
     parser.add_argument("--arms", nargs="*", default=CSDS_ARMS)
     parser.add_argument("--jobs", type=int, default=max(1, (os.cpu_count() or 2) - 1))
     args = parser.parse_args()

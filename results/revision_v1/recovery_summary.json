@@ -1,0 +1,5985 @@
+{
+  "method": "seed-level bootstrap intervals and exact nondominance over mean service outcomes",
+  "objectives": {
+    "maximize": [
+      "served_load_fraction"
+    ],
+    "minimize": [
+      "normalized_unserved_energy",
+      "hazard_severity_integral"
+    ]
+  },
+  "entries": [
+    {
+      "scenario": "S1",
+      "arm": "ABL_L1",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.9908536357786359,
+          "bootstrap_95_ci": [
+            0.9854522688223937,
+            0.9954027926319177
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.009232175785769377,
+          "bootstrap_95_ci": [
+            0.004598597730374918,
+            0.014686259203923697
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "command_preservation": {
+          "mean": 1.0,
+          "bootstrap_95_ci": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "served_load_fraction": 0.9908536357786359,
+      "normalized_unserved_energy": 0.009232175785769377,
+      "hazard_duration_steps": 0.0,
+      "hazard_severity_integral": 0.0,
+      "command_preservation": 1.0
+    },
+    {
+      "scenario": "S1",
+      "arm": "ABL_L2",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.9908536357786359,
+          "bootstrap_95_ci": [
+            0.9854522688223937,
+            0.9954027926319177
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.009232175785769377,
+          "bootstrap_95_ci": [
+            0.004598597730374918,
+            0.014686259203923697
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "command_preservation": {
+          "mean": 1.0,
+          "bootstrap_95_ci": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "served_load_fraction": 0.9908536357786359,
+      "normalized_unserved_energy": 0.009232175785769377,
+      "hazard_duration_steps": 0.0,
+      "hazard_severity_integral": 0.0,
+      "command_preservation": 1.0
+    },
+    {
+      "scenario": "S1",
+      "arm": "ABL_L3",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.9908536357786359,
+          "bootstrap_95_ci": [
+            0.9854522688223937,
+            0.9954027926319177
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.009232175785769377,
+          "bootstrap_95_ci": [
+            0.004598597730374918,
+            0.014686259203923697
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "command_preservation": {
+          "mean": 1.0,
+          "bootstrap_95_ci": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "served_load_fraction": 0.9908536357786359,
+      "normalized_unserved_energy": 0.009232175785769377,
+      "hazard_duration_steps": 0.0,
+      "hazard_severity_integral": 0.0,
+      "command_preservation": 1.0
+    },
+    {
+      "scenario": "S1",
+      "arm": "ABL_L4",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.9908536357786359,
+          "bootstrap_95_ci": [
+            0.9854522688223937,
+            0.9954027926319177
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.009232175785769377,
+          "bootstrap_95_ci": [
+            0.004598597730374918,
+            0.014686259203923697
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "command_preservation": {
+          "mean": 1.0,
+          "bootstrap_95_ci": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "served_load_fraction": 0.9908536357786359,
+      "normalized_unserved_energy": 0.009232175785769377,
+      "hazard_duration_steps": 0.0,
+      "hazard_severity_integral": 0.0,
+      "command_preservation": 1.0
+    },
+    {
+      "scenario": "S1",
+      "arm": "ABL_L5",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.9908536357786359,
+          "bootstrap_95_ci": [
+            0.9854522688223937,
+            0.9954027926319177
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.009232175785769377,
+          "bootstrap_95_ci": [
+            0.004598597730374918,
+            0.014686259203923697
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "command_preservation": {
+          "mean": 1.0,
+          "bootstrap_95_ci": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "served_load_fraction": 0.9908536357786359,
+      "normalized_unserved_energy": 0.009232175785769377,
+      "hazard_duration_steps": 0.0,
+      "hazard_severity_integral": 0.0,
+      "command_preservation": 1.0
+    },
+    {
+      "scenario": "S1",
+      "arm": "B1",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 1.0,
+          "bootstrap_95_ci": [
+            1.0,
+            1.0
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 3.6747294431851103e-17,
+          "bootstrap_95_ci": [
+            4.188680077804292e-17,
+            4.188680077804292e-17
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 0.1,
+          "bootstrap_95_ci": [
+            0.0,
+            0.26666666666666666
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 0.0013109232928022242,
+          "bootstrap_95_ci": [
+            0.0,
+            0.00343705929833924
+          ]
+        },
+        "command_preservation": {
+          "mean": 1.0,
+          "bootstrap_95_ci": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "served_load_fraction": 1.0,
+      "normalized_unserved_energy": 3.6747294431851103e-17,
+      "hazard_duration_steps": 0.1,
+      "hazard_severity_integral": 0.0013109232928022242,
+      "command_preservation": 1.0
+    },
+    {
+      "scenario": "S1",
+      "arm": "B1_RECOVERY",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.9896074646074645,
+          "bootstrap_95_ci": [
+            0.9830501930501931,
+            0.995141731016731
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.010495585874396347,
+          "bootstrap_95_ci": [
+            0.004845446487481492,
+            0.01700944455605986
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 0.03333333333333333,
+          "bootstrap_95_ci": [
+            0.0,
+            0.1
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 0.000205477192017689,
+          "bootstrap_95_ci": [
+            0.0,
+            0.000616431576053067
+          ]
+        },
+        "command_preservation": {
+          "mean": 1.0,
+          "bootstrap_95_ci": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "served_load_fraction": 0.9896074646074645,
+      "normalized_unserved_energy": 0.010495585874396347,
+      "hazard_duration_steps": 0.03333333333333333,
+      "hazard_severity_integral": 0.000205477192017689,
+      "command_preservation": 1.0
+    },
+    {
+      "scenario": "S1",
+      "arm": "B2",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.9908536357786359,
+          "bootstrap_95_ci": [
+            0.9854522688223937,
+            0.9954027926319177
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.009232175785769377,
+          "bootstrap_95_ci": [
+            0.004598597730374918,
+            0.014686259203923697
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "command_preservation": {
+          "mean": 1.0,
+          "bootstrap_95_ci": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "served_load_fraction": 0.9908536357786359,
+      "normalized_unserved_energy": 0.009232175785769377,
+      "hazard_duration_steps": 0.0,
+      "hazard_severity_integral": 0.0,
+      "command_preservation": 1.0
+    },
+    {
+      "scenario": "S1",
+      "arm": "B3",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.9908536357786359,
+          "bootstrap_95_ci": [
+            0.9854522688223937,
+            0.9954027926319177
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.009232175785769377,
+          "bootstrap_95_ci": [
+            0.004598597730374918,
+            0.014686259203923697
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "command_preservation": {
+          "mean": 1.0,
+          "bootstrap_95_ci": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "served_load_fraction": 0.9908536357786359,
+      "normalized_unserved_energy": 0.009232175785769377,
+      "hazard_duration_steps": 0.0,
+      "hazard_severity_integral": 0.0,
+      "command_preservation": 1.0
+    },
+    {
+      "scenario": "S1",
+      "arm": "FORM",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.9908536357786359,
+          "bootstrap_95_ci": [
+            0.9854522688223937,
+            0.9954027926319177
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.009232175785769377,
+          "bootstrap_95_ci": [
+            0.004598597730374918,
+            0.014686259203923697
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "command_preservation": {
+          "mean": 1.0,
+          "bootstrap_95_ci": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "served_load_fraction": 0.9908536357786359,
+      "normalized_unserved_energy": 0.009232175785769377,
+      "hazard_duration_steps": 0.0,
+      "hazard_severity_integral": 0.0,
+      "command_preservation": 1.0
+    },
+    {
+      "scenario": "S1",
+      "arm": "FULL",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.9908536357786359,
+          "bootstrap_95_ci": [
+            0.9854522688223937,
+            0.9954027926319177
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.009232175785769377,
+          "bootstrap_95_ci": [
+            0.004598597730374918,
+            0.014686259203923697
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "command_preservation": {
+          "mean": 1.0,
+          "bootstrap_95_ci": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "served_load_fraction": 0.9908536357786359,
+      "normalized_unserved_energy": 0.009232175785769377,
+      "hazard_duration_steps": 0.0,
+      "hazard_severity_integral": 0.0,
+      "command_preservation": 1.0
+    },
+    {
+      "scenario": "S1",
+      "arm": "FULL_PROV",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.9908536357786359,
+          "bootstrap_95_ci": [
+            0.9854522688223937,
+            0.9954027926319177
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.009232175785769377,
+          "bootstrap_95_ci": [
+            0.004598597730374918,
+            0.014686259203923697
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "command_preservation": {
+          "mean": 1.0,
+          "bootstrap_95_ci": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "served_load_fraction": 0.9908536357786359,
+      "normalized_unserved_energy": 0.009232175785769377,
+      "hazard_duration_steps": 0.0,
+      "hazard_severity_integral": 0.0,
+      "command_preservation": 1.0
+    },
+    {
+      "scenario": "S1",
+      "arm": "L2_BOUNDS",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.9908536357786359,
+          "bootstrap_95_ci": [
+            0.9854522688223937,
+            0.9954027926319177
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.009232175785769377,
+          "bootstrap_95_ci": [
+            0.004598597730374918,
+            0.014686259203923697
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "command_preservation": {
+          "mean": 1.0,
+          "bootstrap_95_ci": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "served_load_fraction": 0.9908536357786359,
+      "normalized_unserved_energy": 0.009232175785769377,
+      "hazard_duration_steps": 0.0,
+      "hazard_severity_integral": 0.0,
+      "command_preservation": 1.0
+    },
+    {
+      "scenario": "S1",
+      "arm": "L2_SEMANTIC",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.9908536357786359,
+          "bootstrap_95_ci": [
+            0.9854522688223937,
+            0.9954027926319177
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.009232175785769377,
+          "bootstrap_95_ci": [
+            0.004598597730374918,
+            0.014686259203923697
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "command_preservation": {
+          "mean": 1.0,
+          "bootstrap_95_ci": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "served_load_fraction": 0.9908536357786359,
+      "normalized_unserved_energy": 0.009232175785769377,
+      "hazard_duration_steps": 0.0,
+      "hazard_severity_integral": 0.0,
+      "command_preservation": 1.0
+    },
+    {
+      "scenario": "S1",
+      "arm": "L5_DIGEST",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.9908536357786359,
+          "bootstrap_95_ci": [
+            0.9854522688223937,
+            0.9954027926319177
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.009232175785769377,
+          "bootstrap_95_ci": [
+            0.004598597730374918,
+            0.014686259203923697
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "command_preservation": {
+          "mean": 1.0,
+          "bootstrap_95_ci": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "served_load_fraction": 0.9908536357786359,
+      "normalized_unserved_energy": 0.009232175785769377,
+      "hazard_duration_steps": 0.0,
+      "hazard_severity_integral": 0.0,
+      "command_preservation": 1.0
+    },
+    {
+      "scenario": "S1",
+      "arm": "SEM",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.9908536357786359,
+          "bootstrap_95_ci": [
+            0.9854522688223937,
+            0.9954027926319177
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.009232175785769377,
+          "bootstrap_95_ci": [
+            0.004598597730374918,
+            0.014686259203923697
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "command_preservation": {
+          "mean": 1.0,
+          "bootstrap_95_ci": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "served_load_fraction": 0.9908536357786359,
+      "normalized_unserved_energy": 0.009232175785769377,
+      "hazard_duration_steps": 0.0,
+      "hazard_severity_integral": 0.0,
+      "command_preservation": 1.0
+    },
+    {
+      "scenario": "S1",
+      "arm": "SHADOW_LEX",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.9908536357786359,
+          "bootstrap_95_ci": [
+            0.9854522688223937,
+            0.9954027926319177
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.009232175785769377,
+          "bootstrap_95_ci": [
+            0.004598597730374918,
+            0.014686259203923697
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "command_preservation": {
+          "mean": 1.0,
+          "bootstrap_95_ci": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "served_load_fraction": 0.9908536357786359,
+      "normalized_unserved_energy": 0.009232175785769377,
+      "hazard_duration_steps": 0.0,
+      "hazard_severity_integral": 0.0,
+      "command_preservation": 1.0
+    },
+    {
+      "scenario": "S1",
+      "arm": "SHADOW_OFF",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.9908536357786359,
+          "bootstrap_95_ci": [
+            0.9854522688223937,
+            0.9954027926319177
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.009232175785769377,
+          "bootstrap_95_ci": [
+            0.004598597730374918,
+            0.014686259203923697
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "command_preservation": {
+          "mean": 1.0,
+          "bootstrap_95_ci": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "served_load_fraction": 0.9908536357786359,
+      "normalized_unserved_energy": 0.009232175785769377,
+      "hazard_duration_steps": 0.0,
+      "hazard_severity_integral": 0.0,
+      "command_preservation": 1.0
+    },
+    {
+      "scenario": "S2",
+      "arm": "ABL_L1",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.4651817245817245,
+          "bootstrap_95_ci": [
+            0.40595182078507075,
+            0.5241054874517374
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5435217293351631,
+          "bootstrap_95_ci": [
+            0.48438289473959395,
+            0.6033471998134405
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 96.3,
+          "bootstrap_95_ci": [
+            73.46666666666667,
+            118.9
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 108.55306503823816,
+          "bootstrap_95_ci": [
+            61.54300429256109,
+            161.9913337595289
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.2818333333333334,
+          "bootstrap_95_ci": [
+            0.21266666666666667,
+            0.3588333333333333
+          ]
+        }
+      },
+      "served_load_fraction": 0.4651817245817245,
+      "normalized_unserved_energy": 0.5435217293351631,
+      "hazard_duration_steps": 96.3,
+      "hazard_severity_integral": 108.55306503823816,
+      "command_preservation": 0.2818333333333334
+    },
+    {
+      "scenario": "S2",
+      "arm": "ABL_L2",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.46521978764478766,
+          "bootstrap_95_ci": [
+            0.4048437104247104,
+            0.5256250102960103
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5435900558100953,
+          "bootstrap_95_ci": [
+            0.4819341577616308,
+            0.6040735954834094
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 106.83333333333333,
+          "bootstrap_95_ci": [
+            85.03333333333333,
+            127.93333333333334
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 122.76093764131774,
+          "bootstrap_95_ci": [
+            75.354640149361,
+            175.2163657235205
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.20116666666666666,
+          "bootstrap_95_ci": [
+            0.16116249999999996,
+            0.243170833333333
+          ]
+        }
+      },
+      "served_load_fraction": 0.46521978764478766,
+      "normalized_unserved_energy": 0.5435900558100953,
+      "hazard_duration_steps": 106.83333333333333,
+      "hazard_severity_integral": 122.76093764131774,
+      "command_preservation": 0.20116666666666666
+    },
+    {
+      "scenario": "S2",
+      "arm": "ABL_L3",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.42097919562419567,
+          "bootstrap_95_ci": [
+            0.35879295833333336,
+            0.4844857805662805
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5881441905064426,
+          "bootstrap_95_ci": [
+            0.5232038515813929,
+            0.6500454722178158
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 113.26666666666667,
+          "bootstrap_95_ci": [
+            91.5,
+            134.6
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 143.25052050417202,
+          "bootstrap_95_ci": [
+            94.05650592972366,
+            195.65928040371696
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.2571666666666667,
+          "bootstrap_95_ci": [
+            0.2086625,
+            0.30733749999999965
+          ]
+        }
+      },
+      "served_load_fraction": 0.42097919562419567,
+      "normalized_unserved_energy": 0.5881441905064426,
+      "hazard_duration_steps": 113.26666666666667,
+      "hazard_severity_integral": 143.25052050417202,
+      "command_preservation": 0.2571666666666667
+    },
+    {
+      "scenario": "S2",
+      "arm": "ABL_L4",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.46521978764478766,
+          "bootstrap_95_ci": [
+            0.4048437104247104,
+            0.5256250102960103
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5435900558100953,
+          "bootstrap_95_ci": [
+            0.4819341577616308,
+            0.6040735954834094
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 106.83333333333333,
+          "bootstrap_95_ci": [
+            85.03333333333333,
+            127.93333333333334
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 122.76093764131774,
+          "bootstrap_95_ci": [
+            75.354640149361,
+            175.2163657235205
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.20116666666666666,
+          "bootstrap_95_ci": [
+            0.16116249999999996,
+            0.243170833333333
+          ]
+        }
+      },
+      "served_load_fraction": 0.46521978764478766,
+      "normalized_unserved_energy": 0.5435900558100953,
+      "hazard_duration_steps": 106.83333333333333,
+      "hazard_severity_integral": 122.76093764131774,
+      "command_preservation": 0.20116666666666666
+    },
+    {
+      "scenario": "S2",
+      "arm": "ABL_L5",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.46521978764478766,
+          "bootstrap_95_ci": [
+            0.4048437104247104,
+            0.5256250102960103
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5435900558100953,
+          "bootstrap_95_ci": [
+            0.4819341577616308,
+            0.6040735954834094
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 106.83333333333333,
+          "bootstrap_95_ci": [
+            85.03333333333333,
+            127.93333333333334
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 122.76093764131774,
+          "bootstrap_95_ci": [
+            75.354640149361,
+            175.2163657235205
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.20116666666666666,
+          "bootstrap_95_ci": [
+            0.16116249999999996,
+            0.243170833333333
+          ]
+        }
+      },
+      "served_load_fraction": 0.46521978764478766,
+      "normalized_unserved_energy": 0.5435900558100953,
+      "hazard_duration_steps": 106.83333333333333,
+      "hazard_severity_integral": 122.76093764131774,
+      "command_preservation": 0.20116666666666666
+    },
+    {
+      "scenario": "S2",
+      "arm": "B1",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 1.0,
+          "bootstrap_95_ci": [
+            1.0,
+            1.0
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 5.072737322801883e-17,
+          "bootstrap_95_ci": [
+            5.1703852052001187e-17,
+            5.1703852052001187e-17
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 99.8,
+          "bootstrap_95_ci": [
+            90.1,
+            109.26666666666667
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 124.26787279633034,
+          "bootstrap_95_ci": [
+            95.5455096144602,
+            155.60683663129478
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.9798333333333333,
+          "bootstrap_95_ci": [
+            0.9441666666666666,
+            1.0
+          ]
+        }
+      },
+      "served_load_fraction": 1.0,
+      "normalized_unserved_energy": 5.072737322801883e-17,
+      "hazard_duration_steps": 99.8,
+      "hazard_severity_integral": 124.26787279633034,
+      "command_preservation": 0.9798333333333333
+    },
+    {
+      "scenario": "S2",
+      "arm": "B1_RECOVERY",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.46689845559845566,
+          "bootstrap_95_ci": [
+            0.4030543677606178,
+            0.5315287467824967
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5419509685614068,
+          "bootstrap_95_ci": [
+            0.47613892160372945,
+            0.6051401512023341
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 113.8,
+          "bootstrap_95_ci": [
+            91.16666666666667,
+            135.63333333333333
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 128.46893932191784,
+          "bootstrap_95_ci": [
+            80.37216829978746,
+            180.49805614571343
+          ]
+        },
+        "command_preservation": {
+          "mean": 1.0,
+          "bootstrap_95_ci": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "served_load_fraction": 0.46689845559845566,
+      "normalized_unserved_energy": 0.5419509685614068,
+      "hazard_duration_steps": 113.8,
+      "hazard_severity_integral": 128.46893932191784,
+      "command_preservation": 1.0
+    },
+    {
+      "scenario": "S2",
+      "arm": "B2",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.4176461776061775,
+          "bootstrap_95_ci": [
+            0.3594978745173745,
+            0.47615947039897033
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5912584269238492,
+          "bootstrap_95_ci": [
+            0.5324523169605605,
+            0.6486538332810257
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 104.8,
+          "bootstrap_95_ci": [
+            82.39916666666667,
+            126.96666666666667
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 131.53519966151228,
+          "bootstrap_95_ci": [
+            82.15208611810104,
+            184.55883700397015
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.40683333333333327,
+          "bootstrap_95_ci": [
+            0.3178333333333334,
+            0.4988333333333332
+          ]
+        }
+      },
+      "served_load_fraction": 0.4176461776061775,
+      "normalized_unserved_energy": 0.5912584269238492,
+      "hazard_duration_steps": 104.8,
+      "hazard_severity_integral": 131.53519966151228,
+      "command_preservation": 0.40683333333333327
+    },
+    {
+      "scenario": "S2",
+      "arm": "B3",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.4176461776061775,
+          "bootstrap_95_ci": [
+            0.3594978745173745,
+            0.47615947039897033
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5912584269238492,
+          "bootstrap_95_ci": [
+            0.5324523169605605,
+            0.6486538332810257
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 104.8,
+          "bootstrap_95_ci": [
+            82.39916666666667,
+            126.96666666666667
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 131.53510633459481,
+          "bootstrap_95_ci": [
+            82.15182949615904,
+            184.55883678871632
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.40533333333333327,
+          "bootstrap_95_ci": [
+            0.3166666666666667,
+            0.4973374999999997
+          ]
+        }
+      },
+      "served_load_fraction": 0.4176461776061775,
+      "normalized_unserved_energy": 0.5912584269238492,
+      "hazard_duration_steps": 104.8,
+      "hazard_severity_integral": 131.53510633459481,
+      "command_preservation": 0.40533333333333327
+    },
+    {
+      "scenario": "S2",
+      "arm": "FORM",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.4651817245817245,
+          "bootstrap_95_ci": [
+            0.40595182078507075,
+            0.5241054874517374
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5435217293351631,
+          "bootstrap_95_ci": [
+            0.48438289473959395,
+            0.6033471998134405
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 96.3,
+          "bootstrap_95_ci": [
+            73.46666666666667,
+            118.9
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 108.55306503823816,
+          "bootstrap_95_ci": [
+            61.54300429256109,
+            161.9913337595289
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.2818333333333334,
+          "bootstrap_95_ci": [
+            0.21266666666666667,
+            0.3588333333333333
+          ]
+        }
+      },
+      "served_load_fraction": 0.4651817245817245,
+      "normalized_unserved_energy": 0.5435217293351631,
+      "hazard_duration_steps": 96.3,
+      "hazard_severity_integral": 108.55306503823816,
+      "command_preservation": 0.2818333333333334
+    },
+    {
+      "scenario": "S2",
+      "arm": "FULL",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.46521978764478766,
+          "bootstrap_95_ci": [
+            0.4048437104247104,
+            0.5256250102960103
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5435900558100953,
+          "bootstrap_95_ci": [
+            0.4819341577616308,
+            0.6040735954834094
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 106.83333333333333,
+          "bootstrap_95_ci": [
+            85.03333333333333,
+            127.93333333333334
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 122.76093764131774,
+          "bootstrap_95_ci": [
+            75.354640149361,
+            175.2163657235205
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.20116666666666666,
+          "bootstrap_95_ci": [
+            0.16116249999999996,
+            0.243170833333333
+          ]
+        }
+      },
+      "served_load_fraction": 0.46521978764478766,
+      "normalized_unserved_energy": 0.5435900558100953,
+      "hazard_duration_steps": 106.83333333333333,
+      "hazard_severity_integral": 122.76093764131774,
+      "command_preservation": 0.20116666666666666
+    },
+    {
+      "scenario": "S2",
+      "arm": "FULL_PROV",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.46521978764478766,
+          "bootstrap_95_ci": [
+            0.4048437104247104,
+            0.5256250102960103
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5435900558100953,
+          "bootstrap_95_ci": [
+            0.4819341577616308,
+            0.6040735954834094
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 106.83333333333333,
+          "bootstrap_95_ci": [
+            85.03333333333333,
+            127.93333333333334
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 122.76093764131774,
+          "bootstrap_95_ci": [
+            75.354640149361,
+            175.2163657235205
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.20116666666666666,
+          "bootstrap_95_ci": [
+            0.16116249999999996,
+            0.243170833333333
+          ]
+        }
+      },
+      "served_load_fraction": 0.46521978764478766,
+      "normalized_unserved_energy": 0.5435900558100953,
+      "hazard_duration_steps": 106.83333333333333,
+      "hazard_severity_integral": 122.76093764131774,
+      "command_preservation": 0.20116666666666666
+    },
+    {
+      "scenario": "S2",
+      "arm": "L2_BOUNDS",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.4176461776061775,
+          "bootstrap_95_ci": [
+            0.3594978745173745,
+            0.47615947039897033
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5912584269238492,
+          "bootstrap_95_ci": [
+            0.5324523169605605,
+            0.6486538332810257
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 104.8,
+          "bootstrap_95_ci": [
+            82.39916666666667,
+            126.96666666666667
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 131.53519966151228,
+          "bootstrap_95_ci": [
+            82.15208611810104,
+            184.55883700397015
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.40683333333333327,
+          "bootstrap_95_ci": [
+            0.3178333333333334,
+            0.4988333333333332
+          ]
+        }
+      },
+      "served_load_fraction": 0.4176461776061775,
+      "normalized_unserved_energy": 0.5912584269238492,
+      "hazard_duration_steps": 104.8,
+      "hazard_severity_integral": 131.53519966151228,
+      "command_preservation": 0.40683333333333327
+    },
+    {
+      "scenario": "S2",
+      "arm": "L2_SEMANTIC",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.4176461776061775,
+          "bootstrap_95_ci": [
+            0.3594978745173745,
+            0.47615947039897033
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5912584269238492,
+          "bootstrap_95_ci": [
+            0.5324523169605605,
+            0.6486538332810257
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 104.8,
+          "bootstrap_95_ci": [
+            82.39916666666667,
+            126.96666666666667
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 131.53519966151228,
+          "bootstrap_95_ci": [
+            82.15208611810104,
+            184.55883700397015
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.40683333333333327,
+          "bootstrap_95_ci": [
+            0.3178333333333334,
+            0.4988333333333332
+          ]
+        }
+      },
+      "served_load_fraction": 0.4176461776061775,
+      "normalized_unserved_energy": 0.5912584269238492,
+      "hazard_duration_steps": 104.8,
+      "hazard_severity_integral": 131.53519966151228,
+      "command_preservation": 0.40683333333333327
+    },
+    {
+      "scenario": "S2",
+      "arm": "L5_DIGEST",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.46521978764478766,
+          "bootstrap_95_ci": [
+            0.4048437104247104,
+            0.5256250102960103
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5435900558100953,
+          "bootstrap_95_ci": [
+            0.4819341577616308,
+            0.6040735954834094
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 106.83333333333333,
+          "bootstrap_95_ci": [
+            85.03333333333333,
+            127.93333333333334
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 122.76093764131774,
+          "bootstrap_95_ci": [
+            75.354640149361,
+            175.2163657235205
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.20116666666666666,
+          "bootstrap_95_ci": [
+            0.16116249999999996,
+            0.243170833333333
+          ]
+        }
+      },
+      "served_load_fraction": 0.46521978764478766,
+      "normalized_unserved_energy": 0.5435900558100953,
+      "hazard_duration_steps": 106.83333333333333,
+      "hazard_severity_integral": 122.76093764131774,
+      "command_preservation": 0.20116666666666666
+    },
+    {
+      "scenario": "S2",
+      "arm": "SEM",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.42097919562419567,
+          "bootstrap_95_ci": [
+            0.35879295833333336,
+            0.4844857805662805
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5881441905064426,
+          "bootstrap_95_ci": [
+            0.5232038515813929,
+            0.6500454722178158
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 113.26666666666667,
+          "bootstrap_95_ci": [
+            91.5,
+            134.6
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 143.250613890052,
+          "bootstrap_95_ci": [
+            94.05663311045605,
+            195.65928901387045
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.2585,
+          "bootstrap_95_ci": [
+            0.20932916666666665,
+            0.3095041666666663
+          ]
+        }
+      },
+      "served_load_fraction": 0.42097919562419567,
+      "normalized_unserved_energy": 0.5881441905064426,
+      "hazard_duration_steps": 113.26666666666667,
+      "hazard_severity_integral": 143.250613890052,
+      "command_preservation": 0.2585
+    },
+    {
+      "scenario": "S2",
+      "arm": "SHADOW_LEX",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.46521978764478766,
+          "bootstrap_95_ci": [
+            0.4048437104247104,
+            0.5256250102960103
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5435900558100953,
+          "bootstrap_95_ci": [
+            0.4819341577616308,
+            0.6040735954834094
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 106.83333333333333,
+          "bootstrap_95_ci": [
+            85.03333333333333,
+            127.93333333333334
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 122.76093764131774,
+          "bootstrap_95_ci": [
+            75.354640149361,
+            175.2163657235205
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.20116666666666666,
+          "bootstrap_95_ci": [
+            0.16116249999999996,
+            0.243170833333333
+          ]
+        }
+      },
+      "served_load_fraction": 0.46521978764478766,
+      "normalized_unserved_energy": 0.5435900558100953,
+      "hazard_duration_steps": 106.83333333333333,
+      "hazard_severity_integral": 122.76093764131774,
+      "command_preservation": 0.20116666666666666
+    },
+    {
+      "scenario": "S2",
+      "arm": "SHADOW_OFF",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.46521978764478766,
+          "bootstrap_95_ci": [
+            0.4048437104247104,
+            0.5256250102960103
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5435900558100953,
+          "bootstrap_95_ci": [
+            0.4819341577616308,
+            0.6040735954834094
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 106.83333333333333,
+          "bootstrap_95_ci": [
+            85.03333333333333,
+            127.93333333333334
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 122.76093764131774,
+          "bootstrap_95_ci": [
+            75.354640149361,
+            175.2163657235205
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.20116666666666666,
+          "bootstrap_95_ci": [
+            0.16116249999999996,
+            0.243170833333333
+          ]
+        }
+      },
+      "served_load_fraction": 0.46521978764478766,
+      "normalized_unserved_energy": 0.5435900558100953,
+      "hazard_duration_steps": 106.83333333333333,
+      "hazard_severity_integral": 122.76093764131774,
+      "command_preservation": 0.20116666666666666
+    },
+    {
+      "scenario": "S3",
+      "arm": "ABL_L1",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.5548575675675675,
+          "bootstrap_95_ci": [
+            0.47410079359716867,
+            0.636533638996139
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.4490949249445278,
+          "bootstrap_95_ci": [
+            0.36657915574468103,
+            0.5305499251022422
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 93.96666666666667,
+          "bootstrap_95_ci": [
+            66.06666666666666,
+            122.06666666666666
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 227.140893981525,
+          "bootstrap_95_ci": [
+            149.26381057935745,
+            307.9491205934838
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.32583333333333336,
+          "bootstrap_95_ci": [
+            0.21133333333333335,
+            0.44449999999999995
+          ]
+        }
+      },
+      "served_load_fraction": 0.5548575675675675,
+      "normalized_unserved_energy": 0.4490949249445278,
+      "hazard_duration_steps": 93.96666666666667,
+      "hazard_severity_integral": 227.140893981525,
+      "command_preservation": 0.32583333333333336
+    },
+    {
+      "scenario": "S3",
+      "arm": "ABL_L2",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.4677858236808237,
+          "bootstrap_95_ci": [
+            0.38840891875804373,
+            0.5504562694658941
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5344671103384356,
+          "bootstrap_95_ci": [
+            0.4519493868836542,
+            0.613107676277244
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 119.06666666666666,
+          "bootstrap_95_ci": [
+            87.5,
+            150.16666666666666
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 262.2297624020137,
+          "bootstrap_95_ci": [
+            181.42820090874,
+            341.9643700739069
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.053000000000000005,
+          "bootstrap_95_ci": [
+            0.040833333333333326,
+            0.06666666666666667
+          ]
+        }
+      },
+      "served_load_fraction": 0.4677858236808237,
+      "normalized_unserved_energy": 0.5344671103384356,
+      "hazard_duration_steps": 119.06666666666666,
+      "hazard_severity_integral": 262.2297624020137,
+      "command_preservation": 0.053000000000000005
+    },
+    {
+      "scenario": "S3",
+      "arm": "ABL_L3",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.7049714864864863,
+          "bootstrap_95_ci": [
+            0.6344256132561134,
+            0.7679926808236804
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.2977225418520213,
+          "bootstrap_95_ci": [
+            0.23580086343897552,
+            0.36975446545863444
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 41.166666666666664,
+          "bootstrap_95_ci": [
+            17.233333333333334,
+            67.93333333333334
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 86.73779032177693,
+          "bootstrap_95_ci": [
+            28.483667079118227,
+            154.2022377393116
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.10066666666666668,
+          "bootstrap_95_ci": [
+            0.07099583333333331,
+            0.134
+          ]
+        }
+      },
+      "served_load_fraction": 0.7049714864864863,
+      "normalized_unserved_energy": 0.2977225418520213,
+      "hazard_duration_steps": 41.166666666666664,
+      "hazard_severity_integral": 86.73779032177693,
+      "command_preservation": 0.10066666666666668
+    },
+    {
+      "scenario": "S3",
+      "arm": "ABL_L4",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.6257997683397682,
+          "bootstrap_95_ci": [
+            0.5469328787001286,
+            0.7040373334942085
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.3773159566753721,
+          "bootstrap_95_ci": [
+            0.30070589019250715,
+            0.458066467336479
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 77.26666666666667,
+          "bootstrap_95_ci": [
+            46.6325,
+            109.03333333333333
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 176.67082157499456,
+          "bootstrap_95_ci": [
+            97.71784716593608,
+            259.4489565666202
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.09533333333333334,
+          "bootstrap_95_ci": [
+            0.06733333333333333,
+            0.1265
+          ]
+        }
+      },
+      "served_load_fraction": 0.6257997683397682,
+      "normalized_unserved_energy": 0.3773159566753721,
+      "hazard_duration_steps": 77.26666666666667,
+      "hazard_severity_integral": 176.67082157499456,
+      "command_preservation": 0.09533333333333334
+    },
+    {
+      "scenario": "S3",
+      "arm": "ABL_L5",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.7065339446589446,
+          "bootstrap_95_ci": [
+            0.636168885135135,
+            0.7692138175675672
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.296142317707265,
+          "bootstrap_95_ci": [
+            0.23423421491949134,
+            0.36842882868081583
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 41.166666666666664,
+          "bootstrap_95_ci": [
+            17.233333333333334,
+            67.93333333333334
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 86.59214643651516,
+          "bootstrap_95_ci": [
+            28.43676948033655,
+            153.88334416234645
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.09983333333333334,
+          "bootstrap_95_ci": [
+            0.07000000000000002,
+            0.13333333333333333
+          ]
+        }
+      },
+      "served_load_fraction": 0.7065339446589446,
+      "normalized_unserved_energy": 0.296142317707265,
+      "hazard_duration_steps": 41.166666666666664,
+      "hazard_severity_integral": 86.59214643651516,
+      "command_preservation": 0.09983333333333334
+    },
+    {
+      "scenario": "S3",
+      "arm": "B1",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 1.0,
+          "bootstrap_95_ci": [
+            1.0,
+            1.0
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 5.076029043962864e-17,
+          "bootstrap_95_ci": [
+            4.6729062277769735e-17,
+            4.6729062277769735e-17
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 27.5,
+          "bootstrap_95_ci": [
+            23.033333333333335,
+            32.233333333333334
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 2.4636999456876656,
+          "bootstrap_95_ci": [
+            2.0539812406556166,
+            2.8930706305603238
+          ]
+        },
+        "command_preservation": {
+          "mean": 1.0,
+          "bootstrap_95_ci": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "served_load_fraction": 1.0,
+      "normalized_unserved_energy": 5.076029043962864e-17,
+      "hazard_duration_steps": 27.5,
+      "hazard_severity_integral": 2.4636999456876656,
+      "command_preservation": 1.0
+    },
+    {
+      "scenario": "S3",
+      "arm": "B1_RECOVERY",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.806173359073359,
+          "bootstrap_95_ci": [
+            0.7685455598455596,
+            0.8338738738738738
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.19651939761838294,
+          "bootstrap_95_ci": [
+            0.16807888021557946,
+            0.23417440996541194
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 13.633333333333333,
+          "bootstrap_95_ci": [
+            3.2333333333333334,
+            29.2
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 16.949057162212558,
+          "bootstrap_95_ci": [
+            0.28971725371627716,
+            42.05272188006427
+          ]
+        },
+        "command_preservation": {
+          "mean": 1.0,
+          "bootstrap_95_ci": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "served_load_fraction": 0.806173359073359,
+      "normalized_unserved_energy": 0.19651939761838294,
+      "hazard_duration_steps": 13.633333333333333,
+      "hazard_severity_integral": 16.949057162212558,
+      "command_preservation": 1.0
+    },
+    {
+      "scenario": "S3",
+      "arm": "B2",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.293130102960103,
+          "bootstrap_95_ci": [
+            0.24743122715572713,
+            0.34091609620334623
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.7092752876471093,
+          "bootstrap_95_ci": [
+            0.6621105688723118,
+            0.7541628822797718
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 177.66666666666666,
+          "bootstrap_95_ci": [
+            162.73333333333332,
+            187.6
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 435.5965780620589,
+          "bootstrap_95_ci": [
+            370.6054399203992,
+            498.36370707373084
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.1448333333333333,
+          "bootstrap_95_ci": [
+            0.09600000000000002,
+            0.21633333333333335
+          ]
+        }
+      },
+      "served_load_fraction": 0.293130102960103,
+      "normalized_unserved_energy": 0.7092752876471093,
+      "hazard_duration_steps": 177.66666666666666,
+      "hazard_severity_integral": 435.5965780620589,
+      "command_preservation": 0.1448333333333333
+    },
+    {
+      "scenario": "S3",
+      "arm": "B3",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.3061250836550837,
+          "bootstrap_95_ci": [
+            0.25937348262548254,
+            0.3547165410231661
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.6962050149675764,
+          "bootstrap_95_ci": [
+            0.6486030602015499,
+            0.7419072055959299
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 172.73333333333332,
+          "bootstrap_95_ci": [
+            156.09916666666666,
+            185.03333333333333
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 395.9757320315233,
+          "bootstrap_95_ci": [
+            331.1831242232255,
+            456.5465909663097
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.15183333333333332,
+          "bootstrap_95_ci": [
+            0.10083333333333333,
+            0.22449999999999998
+          ]
+        }
+      },
+      "served_load_fraction": 0.3061250836550837,
+      "normalized_unserved_energy": 0.6962050149675764,
+      "hazard_duration_steps": 172.73333333333332,
+      "hazard_severity_integral": 395.9757320315233,
+      "command_preservation": 0.15183333333333332
+    },
+    {
+      "scenario": "S3",
+      "arm": "FORM",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.37049514800514805,
+          "bootstrap_95_ci": [
+            0.31645021219433717,
+            0.4277421262870011
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.6318340157660186,
+          "bootstrap_95_ci": [
+            0.5743018914374804,
+            0.6851064158779733
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 153.73333333333332,
+          "bootstrap_95_ci": [
+            128.89916666666667,
+            175.06666666666666
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 337.3267007515921,
+          "bootstrap_95_ci": [
+            267.93721951876233,
+            402.4028134536837
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.09216666666666666,
+          "bootstrap_95_ci": [
+            0.06499583333333334,
+            0.1265
+          ]
+        }
+      },
+      "served_load_fraction": 0.37049514800514805,
+      "normalized_unserved_energy": 0.6318340157660186,
+      "hazard_duration_steps": 153.73333333333332,
+      "hazard_severity_integral": 337.3267007515921,
+      "command_preservation": 0.09216666666666666
+    },
+    {
+      "scenario": "S3",
+      "arm": "FULL",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.7065339446589446,
+          "bootstrap_95_ci": [
+            0.636168885135135,
+            0.7692138175675672
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.296142317707265,
+          "bootstrap_95_ci": [
+            0.23423421491949134,
+            0.36842882868081583
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 41.166666666666664,
+          "bootstrap_95_ci": [
+            17.233333333333334,
+            67.93333333333334
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 86.59214643651516,
+          "bootstrap_95_ci": [
+            28.43676948033655,
+            153.88334416234645
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.09983333333333334,
+          "bootstrap_95_ci": [
+            0.07000000000000002,
+            0.13333333333333333
+          ]
+        }
+      },
+      "served_load_fraction": 0.7065339446589446,
+      "normalized_unserved_energy": 0.296142317707265,
+      "hazard_duration_steps": 41.166666666666664,
+      "hazard_severity_integral": 86.59214643651516,
+      "command_preservation": 0.09983333333333334
+    },
+    {
+      "scenario": "S3",
+      "arm": "FULL_PROV",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.8147943243243243,
+          "bootstrap_95_ci": [
+            0.7866441254826254,
+            0.8346169851994852
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.18797902199449973,
+          "bootstrap_95_ci": [
+            0.16764304951419307,
+            0.21710474583483808
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 7.8,
+          "bootstrap_95_ci": [
+            2.566666666666667,
+            17.8
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 9.023379509228603,
+          "bootstrap_95_ci": [
+            0.20817202737235516,
+            26.598887876679967
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.18716666666666668,
+          "bootstrap_95_ci": [
+            0.13450000000000004,
+            0.2423333333333333
+          ]
+        }
+      },
+      "served_load_fraction": 0.8147943243243243,
+      "normalized_unserved_energy": 0.18797902199449973,
+      "hazard_duration_steps": 7.8,
+      "hazard_severity_integral": 9.023379509228603,
+      "command_preservation": 0.18716666666666668
+    },
+    {
+      "scenario": "S3",
+      "arm": "L2_BOUNDS",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.293130102960103,
+          "bootstrap_95_ci": [
+            0.24743122715572713,
+            0.34091609620334623
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.7092752876471093,
+          "bootstrap_95_ci": [
+            0.6621105688723118,
+            0.7541628822797718
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 177.66666666666666,
+          "bootstrap_95_ci": [
+            162.73333333333332,
+            187.6
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 435.5965780620589,
+          "bootstrap_95_ci": [
+            370.6054399203992,
+            498.36370707373084
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.1448333333333333,
+          "bootstrap_95_ci": [
+            0.09600000000000002,
+            0.21633333333333335
+          ]
+        }
+      },
+      "served_load_fraction": 0.293130102960103,
+      "normalized_unserved_energy": 0.7092752876471093,
+      "hazard_duration_steps": 177.66666666666666,
+      "hazard_severity_integral": 435.5965780620589,
+      "command_preservation": 0.1448333333333333
+    },
+    {
+      "scenario": "S3",
+      "arm": "L2_SEMANTIC",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.42223710424710426,
+          "bootstrap_95_ci": [
+            0.3555421732625482,
+            0.49324659459459447
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5816152141643236,
+          "bootstrap_95_ci": [
+            0.5107807060920603,
+            0.6485065042190402
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 144.66666666666666,
+          "bootstrap_95_ci": [
+            122.13333333333334,
+            163.9
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 396.7323242972191,
+          "bootstrap_95_ci": [
+            322.29052338875084,
+            468.4282362719144
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.2803333333333333,
+          "bootstrap_95_ci": [
+            0.19683333333333336,
+            0.3738374999999997
+          ]
+        }
+      },
+      "served_load_fraction": 0.42223710424710426,
+      "normalized_unserved_energy": 0.5816152141643236,
+      "hazard_duration_steps": 144.66666666666666,
+      "hazard_severity_integral": 396.7323242972191,
+      "command_preservation": 0.2803333333333333
+    },
+    {
+      "scenario": "S3",
+      "arm": "L5_DIGEST",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.7065339446589446,
+          "bootstrap_95_ci": [
+            0.636168885135135,
+            0.7692138175675672
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.296142317707265,
+          "bootstrap_95_ci": [
+            0.23423421491949134,
+            0.36842882868081583
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 41.166666666666664,
+          "bootstrap_95_ci": [
+            17.233333333333334,
+            67.93333333333334
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 86.59214643651516,
+          "bootstrap_95_ci": [
+            28.43676948033655,
+            153.88334416234645
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.09983333333333334,
+          "bootstrap_95_ci": [
+            0.07000000000000002,
+            0.13333333333333333
+          ]
+        }
+      },
+      "served_load_fraction": 0.7065339446589446,
+      "normalized_unserved_energy": 0.296142317707265,
+      "hazard_duration_steps": 41.166666666666664,
+      "hazard_severity_integral": 86.59214643651516,
+      "command_preservation": 0.09983333333333334
+    },
+    {
+      "scenario": "S3",
+      "arm": "SEM",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.6230025289575288,
+          "bootstrap_95_ci": [
+            0.5416179314671814,
+            0.7029260090090089
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.38013789345867915,
+          "bootstrap_95_ci": [
+            0.3013769368356794,
+            0.46350662968441225
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 77.33333333333333,
+          "bootstrap_95_ci": [
+            46.66583333333333,
+            109.1
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 178.99604192085474,
+          "bootstrap_95_ci": [
+            98.66828254886984,
+            263.06871416498126
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.09700000000000002,
+          "bootstrap_95_ci": [
+            0.06916666666666665,
+            0.12800000000000003
+          ]
+        }
+      },
+      "served_load_fraction": 0.6230025289575288,
+      "normalized_unserved_energy": 0.38013789345867915,
+      "hazard_duration_steps": 77.33333333333333,
+      "hazard_severity_integral": 178.99604192085474,
+      "command_preservation": 0.09700000000000002
+    },
+    {
+      "scenario": "S3",
+      "arm": "SHADOW_LEX",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.687908951093951,
+          "bootstrap_95_ci": [
+            0.6104498103281853,
+            0.7573758801480052
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.3152342450655709,
+          "bootstrap_95_ci": [
+            0.24629120530014256,
+            0.39268412981502143
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 49.166666666666664,
+          "bootstrap_95_ci": [
+            22.03166666666667,
+            78.0341666666666
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 112.4236346673859,
+          "bootstrap_95_ci": [
+            46.79053810255257,
+            186.34443989629045
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.10616666666666667,
+          "bootstrap_95_ci": [
+            0.07533333333333334,
+            0.14133333333333334
+          ]
+        }
+      },
+      "served_load_fraction": 0.687908951093951,
+      "normalized_unserved_energy": 0.3152342450655709,
+      "hazard_duration_steps": 49.166666666666664,
+      "hazard_severity_integral": 112.4236346673859,
+      "command_preservation": 0.10616666666666667
+    },
+    {
+      "scenario": "S3",
+      "arm": "SHADOW_OFF",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.7065339446589446,
+          "bootstrap_95_ci": [
+            0.636168885135135,
+            0.7692138175675672
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.296142317707265,
+          "bootstrap_95_ci": [
+            0.23423421491949134,
+            0.36842882868081583
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 41.166666666666664,
+          "bootstrap_95_ci": [
+            17.233333333333334,
+            67.93333333333334
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 86.59214643651516,
+          "bootstrap_95_ci": [
+            28.43676948033655,
+            153.88334416234645
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.09983333333333334,
+          "bootstrap_95_ci": [
+            0.07000000000000002,
+            0.13333333333333333
+          ]
+        }
+      },
+      "served_load_fraction": 0.7065339446589446,
+      "normalized_unserved_energy": 0.296142317707265,
+      "hazard_duration_steps": 41.166666666666664,
+      "hazard_severity_integral": 86.59214643651516,
+      "command_preservation": 0.09983333333333334
+    },
+    {
+      "scenario": "S4",
+      "arm": "ABL_L1",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.5854370398970399,
+          "bootstrap_95_ci": [
+            0.5318447630308879,
+            0.6356785875160875
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.42644557882473433,
+          "bootstrap_95_ci": [
+            0.3754949578515193,
+            0.47918250436098436
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 72.96666666666667,
+          "bootstrap_95_ci": [
+            48.0,
+            98.0
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 100.75501771569223,
+          "bootstrap_95_ci": [
+            59.11457532704874,
+            145.47784311719596
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.12700000000000003,
+          "bootstrap_95_ci": [
+            0.10416666666666667,
+            0.15033333333333332
+          ]
+        }
+      },
+      "served_load_fraction": 0.5854370398970399,
+      "normalized_unserved_energy": 0.42644557882473433,
+      "hazard_duration_steps": 72.96666666666667,
+      "hazard_severity_integral": 100.75501771569223,
+      "command_preservation": 0.12700000000000003
+    },
+    {
+      "scenario": "S4",
+      "arm": "ABL_L2",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.5580731081081081,
+          "bootstrap_95_ci": [
+            0.49904653442728436,
+            0.6164440865508365
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.4534043913918652,
+          "bootstrap_95_ci": [
+            0.3943830229151853,
+            0.515007788301776
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 80.7,
+          "bootstrap_95_ci": [
+            53.96666666666667,
+            107.50083333333326
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 120.22465128186984,
+          "bootstrap_95_ci": [
+            68.01589358764045,
+            176.4799318042517
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.010000000000000002,
+          "bootstrap_95_ci": [
+            0.01,
+            0.01
+          ]
+        }
+      },
+      "served_load_fraction": 0.5580731081081081,
+      "normalized_unserved_energy": 0.4534043913918652,
+      "hazard_duration_steps": 80.7,
+      "hazard_severity_integral": 120.22465128186984,
+      "command_preservation": 0.010000000000000002
+    },
+    {
+      "scenario": "S4",
+      "arm": "ABL_L3",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.5580731081081081,
+          "bootstrap_95_ci": [
+            0.49904653442728436,
+            0.6164440865508365
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.4534043913918652,
+          "bootstrap_95_ci": [
+            0.3943830229151853,
+            0.515007788301776
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 80.7,
+          "bootstrap_95_ci": [
+            53.96666666666667,
+            107.50083333333326
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 120.22465128186984,
+          "bootstrap_95_ci": [
+            68.01589358764045,
+            176.4799318042517
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.010000000000000002,
+          "bootstrap_95_ci": [
+            0.01,
+            0.01
+          ]
+        }
+      },
+      "served_load_fraction": 0.5580731081081081,
+      "normalized_unserved_energy": 0.4534043913918652,
+      "hazard_duration_steps": 80.7,
+      "hazard_severity_integral": 120.22465128186984,
+      "command_preservation": 0.010000000000000002
+    },
+    {
+      "scenario": "S4",
+      "arm": "ABL_L4",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.5580731081081081,
+          "bootstrap_95_ci": [
+            0.49904653442728436,
+            0.6164440865508365
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.4534043913918652,
+          "bootstrap_95_ci": [
+            0.3943830229151853,
+            0.515007788301776
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 80.7,
+          "bootstrap_95_ci": [
+            53.96666666666667,
+            107.50083333333326
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 120.22465128186984,
+          "bootstrap_95_ci": [
+            68.01589358764045,
+            176.4799318042517
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.010000000000000002,
+          "bootstrap_95_ci": [
+            0.01,
+            0.01
+          ]
+        }
+      },
+      "served_load_fraction": 0.5580731081081081,
+      "normalized_unserved_energy": 0.4534043913918652,
+      "hazard_duration_steps": 80.7,
+      "hazard_severity_integral": 120.22465128186984,
+      "command_preservation": 0.010000000000000002
+    },
+    {
+      "scenario": "S4",
+      "arm": "ABL_L5",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.5580731081081081,
+          "bootstrap_95_ci": [
+            0.49904653442728436,
+            0.6164440865508365
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.4534043913918652,
+          "bootstrap_95_ci": [
+            0.3943830229151853,
+            0.515007788301776
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 80.7,
+          "bootstrap_95_ci": [
+            53.96666666666667,
+            107.50083333333326
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 120.22465128186984,
+          "bootstrap_95_ci": [
+            68.01589358764045,
+            176.4799318042517
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.010000000000000002,
+          "bootstrap_95_ci": [
+            0.01,
+            0.01
+          ]
+        }
+      },
+      "served_load_fraction": 0.5580731081081081,
+      "normalized_unserved_energy": 0.4534043913918652,
+      "hazard_duration_steps": 80.7,
+      "hazard_severity_integral": 120.22465128186984,
+      "command_preservation": 0.010000000000000002
+    },
+    {
+      "scenario": "S4",
+      "arm": "B1",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 1.0,
+          "bootstrap_95_ci": [
+            1.0,
+            1.0
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 5.1264161500155555e-17,
+          "bootstrap_95_ci": [
+            5.0079736131238177e-17,
+            5.0079736131238177e-17
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 35.666666666666664,
+          "bootstrap_95_ci": [
+            31.566666666666666,
+            39.86666666666667
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 6.627781079130932,
+          "bootstrap_95_ci": [
+            5.665455527221075,
+            7.642830453378918
+          ]
+        },
+        "command_preservation": {
+          "mean": 1.0,
+          "bootstrap_95_ci": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "served_load_fraction": 1.0,
+      "normalized_unserved_energy": 5.1264161500155555e-17,
+      "hazard_duration_steps": 35.666666666666664,
+      "hazard_severity_integral": 6.627781079130932,
+      "command_preservation": 1.0
+    },
+    {
+      "scenario": "S4",
+      "arm": "B1_RECOVERY",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.5959891248391249,
+          "bootstrap_95_ci": [
+            0.5408659475546976,
+            0.6479985296010295
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.41412093295970454,
+          "bootstrap_95_ci": [
+            0.36195124490128555,
+            0.46984654812375254
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 63.63333333333333,
+          "bootstrap_95_ci": [
+            39.299166666666665,
+            89.53333333333333
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 90.00778002895443,
+          "bootstrap_95_ci": [
+            47.72983850287524,
+            137.18670728775325
+          ]
+        },
+        "command_preservation": {
+          "mean": 1.0,
+          "bootstrap_95_ci": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "served_load_fraction": 0.5959891248391249,
+      "normalized_unserved_energy": 0.41412093295970454,
+      "hazard_duration_steps": 63.63333333333333,
+      "hazard_severity_integral": 90.00778002895443,
+      "command_preservation": 1.0
+    },
+    {
+      "scenario": "S4",
+      "arm": "B2",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.5774769884169884,
+          "bootstrap_95_ci": [
+            0.5254641446267696,
+            0.626716707368082
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.4345434083086207,
+          "bootstrap_95_ci": [
+            0.3840222580953115,
+            0.48651533007848174
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 80.06666666666666,
+          "bootstrap_95_ci": [
+            54.86666666666667,
+            104.9341666666666
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 106.77942717249148,
+          "bootstrap_95_ci": [
+            67.34265499722866,
+            148.06465775963952
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.13183333333333333,
+          "bootstrap_95_ci": [
+            0.10849999999999999,
+            0.1556666666666667
+          ]
+        }
+      },
+      "served_load_fraction": 0.5774769884169884,
+      "normalized_unserved_energy": 0.4345434083086207,
+      "hazard_duration_steps": 80.06666666666666,
+      "hazard_severity_integral": 106.77942717249148,
+      "command_preservation": 0.13183333333333333
+    },
+    {
+      "scenario": "S4",
+      "arm": "B3",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.5774769884169884,
+          "bootstrap_95_ci": [
+            0.5254641446267696,
+            0.626716707368082
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.4345434083086207,
+          "bootstrap_95_ci": [
+            0.3840222580953115,
+            0.48651533007848174
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 80.06666666666666,
+          "bootstrap_95_ci": [
+            54.86666666666667,
+            104.9341666666666
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 106.77942717249148,
+          "bootstrap_95_ci": [
+            67.34265499722866,
+            148.06465775963952
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.13183333333333333,
+          "bootstrap_95_ci": [
+            0.10849999999999999,
+            0.1556666666666667
+          ]
+        }
+      },
+      "served_load_fraction": 0.5774769884169884,
+      "normalized_unserved_energy": 0.4345434083086207,
+      "hazard_duration_steps": 80.06666666666666,
+      "hazard_severity_integral": 106.77942717249148,
+      "command_preservation": 0.13183333333333333
+    },
+    {
+      "scenario": "S4",
+      "arm": "FORM",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.5854370398970399,
+          "bootstrap_95_ci": [
+            0.5318447630308879,
+            0.6356785875160875
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.42644557882473433,
+          "bootstrap_95_ci": [
+            0.3754949578515193,
+            0.47918250436098436
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 72.96666666666667,
+          "bootstrap_95_ci": [
+            48.0,
+            98.0
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 100.75501771569223,
+          "bootstrap_95_ci": [
+            59.11457532704874,
+            145.47784311719596
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.12700000000000003,
+          "bootstrap_95_ci": [
+            0.10416666666666667,
+            0.15033333333333332
+          ]
+        }
+      },
+      "served_load_fraction": 0.5854370398970399,
+      "normalized_unserved_energy": 0.42644557882473433,
+      "hazard_duration_steps": 72.96666666666667,
+      "hazard_severity_integral": 100.75501771569223,
+      "command_preservation": 0.12700000000000003
+    },
+    {
+      "scenario": "S4",
+      "arm": "FULL",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.5580731081081081,
+          "bootstrap_95_ci": [
+            0.49904653442728436,
+            0.6164440865508365
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.4534043913918652,
+          "bootstrap_95_ci": [
+            0.3943830229151853,
+            0.515007788301776
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 80.7,
+          "bootstrap_95_ci": [
+            53.96666666666667,
+            107.50083333333326
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 120.22465128186984,
+          "bootstrap_95_ci": [
+            68.01589358764045,
+            176.4799318042517
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.010000000000000002,
+          "bootstrap_95_ci": [
+            0.01,
+            0.01
+          ]
+        }
+      },
+      "served_load_fraction": 0.5580731081081081,
+      "normalized_unserved_energy": 0.4534043913918652,
+      "hazard_duration_steps": 80.7,
+      "hazard_severity_integral": 120.22465128186984,
+      "command_preservation": 0.010000000000000002
+    },
+    {
+      "scenario": "S4",
+      "arm": "FULL_PROV",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.5580731081081081,
+          "bootstrap_95_ci": [
+            0.49904653442728436,
+            0.6164440865508365
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.4534043913918652,
+          "bootstrap_95_ci": [
+            0.3943830229151853,
+            0.515007788301776
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 80.7,
+          "bootstrap_95_ci": [
+            53.96666666666667,
+            107.50083333333326
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 120.22465128186984,
+          "bootstrap_95_ci": [
+            68.01589358764045,
+            176.4799318042517
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.010000000000000002,
+          "bootstrap_95_ci": [
+            0.01,
+            0.01
+          ]
+        }
+      },
+      "served_load_fraction": 0.5580731081081081,
+      "normalized_unserved_energy": 0.4534043913918652,
+      "hazard_duration_steps": 80.7,
+      "hazard_severity_integral": 120.22465128186984,
+      "command_preservation": 0.010000000000000002
+    },
+    {
+      "scenario": "S4",
+      "arm": "L2_BOUNDS",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.5774769884169884,
+          "bootstrap_95_ci": [
+            0.5254641446267696,
+            0.626716707368082
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.4345434083086207,
+          "bootstrap_95_ci": [
+            0.3840222580953115,
+            0.48651533007848174
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 80.06666666666666,
+          "bootstrap_95_ci": [
+            54.86666666666667,
+            104.9341666666666
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 106.77942717249148,
+          "bootstrap_95_ci": [
+            67.34265499722866,
+            148.06465775963952
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.13183333333333333,
+          "bootstrap_95_ci": [
+            0.10849999999999999,
+            0.1556666666666667
+          ]
+        }
+      },
+      "served_load_fraction": 0.5774769884169884,
+      "normalized_unserved_energy": 0.4345434083086207,
+      "hazard_duration_steps": 80.06666666666666,
+      "hazard_severity_integral": 106.77942717249148,
+      "command_preservation": 0.13183333333333333
+    },
+    {
+      "scenario": "S4",
+      "arm": "L2_SEMANTIC",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.5774769884169884,
+          "bootstrap_95_ci": [
+            0.5254641446267696,
+            0.626716707368082
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.4345434083086207,
+          "bootstrap_95_ci": [
+            0.3840222580953115,
+            0.48651533007848174
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 80.06666666666666,
+          "bootstrap_95_ci": [
+            54.86666666666667,
+            104.9341666666666
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 106.77942717249148,
+          "bootstrap_95_ci": [
+            67.34265499722866,
+            148.06465775963952
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.13183333333333333,
+          "bootstrap_95_ci": [
+            0.10849999999999999,
+            0.1556666666666667
+          ]
+        }
+      },
+      "served_load_fraction": 0.5774769884169884,
+      "normalized_unserved_energy": 0.4345434083086207,
+      "hazard_duration_steps": 80.06666666666666,
+      "hazard_severity_integral": 106.77942717249148,
+      "command_preservation": 0.13183333333333333
+    },
+    {
+      "scenario": "S4",
+      "arm": "L5_DIGEST",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.5580731081081081,
+          "bootstrap_95_ci": [
+            0.49904653442728436,
+            0.6164440865508365
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.4534043913918652,
+          "bootstrap_95_ci": [
+            0.3943830229151853,
+            0.515007788301776
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 80.7,
+          "bootstrap_95_ci": [
+            53.96666666666667,
+            107.50083333333326
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 120.22465128186984,
+          "bootstrap_95_ci": [
+            68.01589358764045,
+            176.4799318042517
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.010000000000000002,
+          "bootstrap_95_ci": [
+            0.01,
+            0.01
+          ]
+        }
+      },
+      "served_load_fraction": 0.5580731081081081,
+      "normalized_unserved_energy": 0.4534043913918652,
+      "hazard_duration_steps": 80.7,
+      "hazard_severity_integral": 120.22465128186984,
+      "command_preservation": 0.010000000000000002
+    },
+    {
+      "scenario": "S4",
+      "arm": "SEM",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.5580731081081081,
+          "bootstrap_95_ci": [
+            0.49904653442728436,
+            0.6164440865508365
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.4534043913918652,
+          "bootstrap_95_ci": [
+            0.3943830229151853,
+            0.515007788301776
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 80.7,
+          "bootstrap_95_ci": [
+            53.96666666666667,
+            107.50083333333326
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 120.22465128186984,
+          "bootstrap_95_ci": [
+            68.01589358764045,
+            176.4799318042517
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.010000000000000002,
+          "bootstrap_95_ci": [
+            0.01,
+            0.01
+          ]
+        }
+      },
+      "served_load_fraction": 0.5580731081081081,
+      "normalized_unserved_energy": 0.4534043913918652,
+      "hazard_duration_steps": 80.7,
+      "hazard_severity_integral": 120.22465128186984,
+      "command_preservation": 0.010000000000000002
+    },
+    {
+      "scenario": "S4",
+      "arm": "SHADOW_LEX",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.5580731081081081,
+          "bootstrap_95_ci": [
+            0.49904653442728436,
+            0.6164440865508365
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.4534043913918652,
+          "bootstrap_95_ci": [
+            0.3943830229151853,
+            0.515007788301776
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 80.7,
+          "bootstrap_95_ci": [
+            53.96666666666667,
+            107.50083333333326
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 120.22465128186984,
+          "bootstrap_95_ci": [
+            68.01589358764045,
+            176.4799318042517
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.010000000000000002,
+          "bootstrap_95_ci": [
+            0.01,
+            0.01
+          ]
+        }
+      },
+      "served_load_fraction": 0.5580731081081081,
+      "normalized_unserved_energy": 0.4534043913918652,
+      "hazard_duration_steps": 80.7,
+      "hazard_severity_integral": 120.22465128186984,
+      "command_preservation": 0.010000000000000002
+    },
+    {
+      "scenario": "S4",
+      "arm": "SHADOW_OFF",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.5580731081081081,
+          "bootstrap_95_ci": [
+            0.49904653442728436,
+            0.6164440865508365
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.4534043913918652,
+          "bootstrap_95_ci": [
+            0.3943830229151853,
+            0.515007788301776
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 80.7,
+          "bootstrap_95_ci": [
+            53.96666666666667,
+            107.50083333333326
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 120.22465128186984,
+          "bootstrap_95_ci": [
+            68.01589358764045,
+            176.4799318042517
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.010000000000000002,
+          "bootstrap_95_ci": [
+            0.01,
+            0.01
+          ]
+        }
+      },
+      "served_load_fraction": 0.5580731081081081,
+      "normalized_unserved_energy": 0.4534043913918652,
+      "hazard_duration_steps": 80.7,
+      "hazard_severity_integral": 120.22465128186984,
+      "command_preservation": 0.010000000000000002
+    },
+    {
+      "scenario": "S5",
+      "arm": "ABL_L1",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.3982353018603018,
+          "bootstrap_95_ci": [
+            0.3293287776559025,
+            0.4688459567538318
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.6106024983295527,
+          "bootstrap_95_ci": [
+            0.5397239839204365,
+            0.6807842408939058
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 110.4,
+          "bootstrap_95_ci": [
+            88.26666666666667,
+            131.5674999999999
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 243.93427397788852,
+          "bootstrap_95_ci": [
+            167.2755015430596,
+            327.4842323575147
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.16649999999999998,
+          "bootstrap_95_ci": [
+            0.09666249999999998,
+            0.25733749999999966
+          ]
+        }
+      },
+      "served_load_fraction": 0.3982353018603018,
+      "normalized_unserved_energy": 0.6106024983295527,
+      "hazard_duration_steps": 110.4,
+      "hazard_severity_integral": 243.93427397788852,
+      "command_preservation": 0.16649999999999998
+    },
+    {
+      "scenario": "S5",
+      "arm": "ABL_L2",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.3764712548262547,
+          "bootstrap_95_ci": [
+            0.30737898326898333,
+            0.4485576372265121
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.6316451519029155,
+          "bootstrap_95_ci": [
+            0.5596375951137917,
+            0.7002672524335201
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 122.06666666666666,
+          "bootstrap_95_ci": [
+            99.83333333333333,
+            143.66666666666666
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 248.3695262467917,
+          "bootstrap_95_ci": [
+            167.11076300116014,
+            334.63120925644444
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.08000000000000002,
+          "bootstrap_95_ci": [
+            0.053166666666666675,
+            0.11167083333333298
+          ]
+        }
+      },
+      "served_load_fraction": 0.3764712548262547,
+      "normalized_unserved_energy": 0.6316451519029155,
+      "hazard_duration_steps": 122.06666666666666,
+      "hazard_severity_integral": 248.3695262467917,
+      "command_preservation": 0.08000000000000002
+    },
+    {
+      "scenario": "S5",
+      "arm": "ABL_L3",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.3799619591669592,
+          "bootstrap_95_ci": [
+            0.3001296118082368,
+            0.46178824846437344
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.6294259067997078,
+          "bootstrap_95_ci": [
+            0.5478524543545072,
+            0.7096039511951047
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 118.26666666666667,
+          "bootstrap_95_ci": [
+            95.83333333333333,
+            139.36666666666667
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 293.48169628000437,
+          "bootstrap_95_ci": [
+            203.43126078180316,
+            390.1082599096469
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.1335,
+          "bootstrap_95_ci": [
+            0.09716666666666667,
+            0.17316666666666672
+          ]
+        }
+      },
+      "served_load_fraction": 0.3799619591669592,
+      "normalized_unserved_energy": 0.6294259067997078,
+      "hazard_duration_steps": 118.26666666666667,
+      "hazard_severity_integral": 293.48169628000437,
+      "command_preservation": 0.1335
+    },
+    {
+      "scenario": "S5",
+      "arm": "ABL_L4",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.4724191757341757,
+          "bootstrap_95_ci": [
+            0.3930314233795483,
+            0.5489897747455247
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5363490625562456,
+          "bootstrap_95_ci": [
+            0.4600357037034631,
+            0.6155211731454189
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 101.86666666666666,
+          "bootstrap_95_ci": [
+            79.66666666666667,
+            124.06749999999992
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 198.91955487754183,
+          "bootstrap_95_ci": [
+            125.55456786747943,
+            281.06061182594914
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.08733333333333333,
+          "bootstrap_95_ci": [
+            0.06566666666666666,
+            0.11000000000000001
+          ]
+        }
+      },
+      "served_load_fraction": 0.4724191757341757,
+      "normalized_unserved_energy": 0.5363490625562456,
+      "hazard_duration_steps": 101.86666666666666,
+      "hazard_severity_integral": 198.91955487754183,
+      "command_preservation": 0.08733333333333333
+    },
+    {
+      "scenario": "S5",
+      "arm": "ABL_L5",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.4724191757341757,
+          "bootstrap_95_ci": [
+            0.3930314233795483,
+            0.5489897747455247
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5363490625562456,
+          "bootstrap_95_ci": [
+            0.4600357037034631,
+            0.6155211731454189
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 101.86666666666666,
+          "bootstrap_95_ci": [
+            79.66666666666667,
+            124.06749999999992
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 198.91955487754183,
+          "bootstrap_95_ci": [
+            125.55456786747943,
+            281.06061182594914
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.08733333333333333,
+          "bootstrap_95_ci": [
+            0.06566666666666666,
+            0.11000000000000001
+          ]
+        }
+      },
+      "served_load_fraction": 0.4724191757341757,
+      "normalized_unserved_energy": 0.5363490625562456,
+      "hazard_duration_steps": 101.86666666666666,
+      "hazard_severity_integral": 198.91955487754183,
+      "command_preservation": 0.08733333333333333
+    },
+    {
+      "scenario": "S5",
+      "arm": "B1",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 1.0,
+          "bootstrap_95_ci": [
+            1.0,
+            1.0
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 5.2181400035386635e-17,
+          "bootstrap_95_ci": [
+            5.2419027139652566e-17,
+            5.2419027139652566e-17
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 103.4,
+          "bootstrap_95_ci": [
+            91.46666666666667,
+            115.23333333333333
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 101.65964615369825,
+          "bootstrap_95_ci": [
+            71.96985295072916,
+            136.6174394899966
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.9465000000000001,
+          "bootstrap_95_ci": [
+            0.891,
+            0.9895
+          ]
+        }
+      },
+      "served_load_fraction": 1.0,
+      "normalized_unserved_energy": 5.2181400035386635e-17,
+      "hazard_duration_steps": 103.4,
+      "hazard_severity_integral": 101.65964615369825,
+      "command_preservation": 0.9465000000000001
+    },
+    {
+      "scenario": "S5",
+      "arm": "B1_RECOVERY",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.5760306306306304,
+          "bootstrap_95_ci": [
+            0.5143260392535393,
+            0.6360707255469755
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.4334151160476989,
+          "bootstrap_95_ci": [
+            0.3721919549587479,
+            0.4952706664696612
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 110.66666666666667,
+          "bootstrap_95_ci": [
+            93.66666666666667,
+            126.6
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 199.08113179414642,
+          "bootstrap_95_ci": [
+            136.0868448077167,
+            268.31062344083864
+          ]
+        },
+        "command_preservation": {
+          "mean": 1.0,
+          "bootstrap_95_ci": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "served_load_fraction": 0.5760306306306304,
+      "normalized_unserved_energy": 0.4334151160476989,
+      "hazard_duration_steps": 110.66666666666667,
+      "hazard_severity_integral": 199.08113179414642,
+      "command_preservation": 1.0
+    },
+    {
+      "scenario": "S5",
+      "arm": "B2",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.19118327541827537,
+          "bootstrap_95_ci": [
+            0.16255334588159584,
+            0.22344754086229082
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.8158211780655267,
+          "bootstrap_95_ci": [
+            0.7834705026264647,
+            0.8444807819060495
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 158.83333333333334,
+          "bootstrap_95_ci": [
+            144.13333333333333,
+            172.0
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 432.4148533130545,
+          "bootstrap_95_ci": [
+            346.4463018924596,
+            518.0100409762998
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.18666666666666668,
+          "bootstrap_95_ci": [
+            0.1405,
+            0.23883333333333331
+          ]
+        }
+      },
+      "served_load_fraction": 0.19118327541827537,
+      "normalized_unserved_energy": 0.8158211780655267,
+      "hazard_duration_steps": 158.83333333333334,
+      "hazard_severity_integral": 432.4148533130545,
+      "command_preservation": 0.18666666666666668
+    },
+    {
+      "scenario": "S5",
+      "arm": "B3",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.19118327541827537,
+          "bootstrap_95_ci": [
+            0.16255334588159584,
+            0.22344754086229082
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.8158211780655267,
+          "bootstrap_95_ci": [
+            0.7834705026264647,
+            0.8444807819060495
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 158.83333333333334,
+          "bootstrap_95_ci": [
+            144.13333333333333,
+            172.0
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 432.4148533130545,
+          "bootstrap_95_ci": [
+            346.4463018924596,
+            518.0100409762998
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.18666666666666668,
+          "bootstrap_95_ci": [
+            0.1405,
+            0.23883333333333331
+          ]
+        }
+      },
+      "served_load_fraction": 0.19118327541827537,
+      "normalized_unserved_energy": 0.8158211780655267,
+      "hazard_duration_steps": 158.83333333333334,
+      "hazard_severity_integral": 432.4148533130545,
+      "command_preservation": 0.18666666666666668
+    },
+    {
+      "scenario": "S5",
+      "arm": "FORM",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.31210254826254824,
+          "bootstrap_95_ci": [
+            0.2547884202059202,
+            0.37219158220720716
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.6949262220911075,
+          "bootstrap_95_ci": [
+            0.6342526518147915,
+            0.7514765671257542
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 134.8,
+          "bootstrap_95_ci": [
+            113.6,
+            154.7
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 304.54208237213857,
+          "bootstrap_95_ci": [
+            219.2526951910055,
+            391.8147917930377
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.10466666666666667,
+          "bootstrap_95_ci": [
+            0.066,
+            0.154
+          ]
+        }
+      },
+      "served_load_fraction": 0.31210254826254824,
+      "normalized_unserved_energy": 0.6949262220911075,
+      "hazard_duration_steps": 134.8,
+      "hazard_severity_integral": 304.54208237213857,
+      "command_preservation": 0.10466666666666667
+    },
+    {
+      "scenario": "S5",
+      "arm": "FULL",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.4724191757341757,
+          "bootstrap_95_ci": [
+            0.3930314233795483,
+            0.5489897747455247
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5363490625562456,
+          "bootstrap_95_ci": [
+            0.4600357037034631,
+            0.6155211731454189
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 101.86666666666666,
+          "bootstrap_95_ci": [
+            79.66666666666667,
+            124.06749999999992
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 198.91955487754183,
+          "bootstrap_95_ci": [
+            125.55456786747943,
+            281.06061182594914
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.08733333333333333,
+          "bootstrap_95_ci": [
+            0.06566666666666666,
+            0.11000000000000001
+          ]
+        }
+      },
+      "served_load_fraction": 0.4724191757341757,
+      "normalized_unserved_energy": 0.5363490625562456,
+      "hazard_duration_steps": 101.86666666666666,
+      "hazard_severity_integral": 198.91955487754183,
+      "command_preservation": 0.08733333333333333
+    },
+    {
+      "scenario": "S5",
+      "arm": "FULL_PROV",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.5660580888030889,
+          "bootstrap_95_ci": [
+            0.49850448005148,
+            0.6291341954633204
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.44421553575539063,
+          "bootstrap_95_ci": [
+            0.38016609833986814,
+            0.5123015858920104
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 103.26666666666667,
+          "bootstrap_95_ci": [
+            85.96666666666667,
+            119.8
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 193.58819635921563,
+          "bootstrap_95_ci": [
+            121.1199528958712,
+            285.1972964559428
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.18100000000000002,
+          "bootstrap_95_ci": [
+            0.11649583333333333,
+            0.25733333333333336
+          ]
+        }
+      },
+      "served_load_fraction": 0.5660580888030889,
+      "normalized_unserved_energy": 0.44421553575539063,
+      "hazard_duration_steps": 103.26666666666667,
+      "hazard_severity_integral": 193.58819635921563,
+      "command_preservation": 0.18100000000000002
+    },
+    {
+      "scenario": "S5",
+      "arm": "L2_BOUNDS",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.19118327541827537,
+          "bootstrap_95_ci": [
+            0.16255334588159584,
+            0.22344754086229082
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.8158211780655267,
+          "bootstrap_95_ci": [
+            0.7834705026264647,
+            0.8444807819060495
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 158.83333333333334,
+          "bootstrap_95_ci": [
+            144.13333333333333,
+            172.0
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 432.4148533130545,
+          "bootstrap_95_ci": [
+            346.4463018924596,
+            518.0100409762998
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.18666666666666668,
+          "bootstrap_95_ci": [
+            0.1405,
+            0.23883333333333331
+          ]
+        }
+      },
+      "served_load_fraction": 0.19118327541827537,
+      "normalized_unserved_energy": 0.8158211780655267,
+      "hazard_duration_steps": 158.83333333333334,
+      "hazard_severity_integral": 432.4148533130545,
+      "command_preservation": 0.18666666666666668
+    },
+    {
+      "scenario": "S5",
+      "arm": "L2_SEMANTIC",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.22771050836550832,
+          "bootstrap_95_ci": [
+            0.18500197844272842,
+            0.27625649388674384
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.7820503663887579,
+          "bootstrap_95_ci": [
+            0.7337919396011902,
+            0.8245969220473321
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 148.73333333333332,
+          "bootstrap_95_ci": [
+            130.73333333333332,
+            164.1674999999999
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 430.45370403684143,
+          "bootstrap_95_ci": [
+            348.9859942957632,
+            514.2812891036347
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.301,
+          "bootstrap_95_ci": [
+            0.228,
+            0.3864999999999999
+          ]
+        }
+      },
+      "served_load_fraction": 0.22771050836550832,
+      "normalized_unserved_energy": 0.7820503663887579,
+      "hazard_duration_steps": 148.73333333333332,
+      "hazard_severity_integral": 430.45370403684143,
+      "command_preservation": 0.301
+    },
+    {
+      "scenario": "S5",
+      "arm": "L5_DIGEST",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.4724191757341757,
+          "bootstrap_95_ci": [
+            0.3930314233795483,
+            0.5489897747455247
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5363490625562456,
+          "bootstrap_95_ci": [
+            0.4600357037034631,
+            0.6155211731454189
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 101.86666666666666,
+          "bootstrap_95_ci": [
+            79.66666666666667,
+            124.06749999999992
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 198.91955487754183,
+          "bootstrap_95_ci": [
+            125.55456786747943,
+            281.06061182594914
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.08733333333333333,
+          "bootstrap_95_ci": [
+            0.06566666666666666,
+            0.11000000000000001
+          ]
+        }
+      },
+      "served_load_fraction": 0.4724191757341757,
+      "normalized_unserved_energy": 0.5363490625562456,
+      "hazard_duration_steps": 101.86666666666666,
+      "hazard_severity_integral": 198.91955487754183,
+      "command_preservation": 0.08733333333333333
+    },
+    {
+      "scenario": "S5",
+      "arm": "SEM",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.3799619591669592,
+          "bootstrap_95_ci": [
+            0.3001296118082368,
+            0.46178824846437344
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.6294259067997078,
+          "bootstrap_95_ci": [
+            0.5478524543545072,
+            0.7096039511951047
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 118.26666666666667,
+          "bootstrap_95_ci": [
+            95.83333333333333,
+            139.36666666666667
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 293.48169628000437,
+          "bootstrap_95_ci": [
+            203.43126078180316,
+            390.1082599096469
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.1335,
+          "bootstrap_95_ci": [
+            0.09716666666666667,
+            0.17316666666666672
+          ]
+        }
+      },
+      "served_load_fraction": 0.3799619591669592,
+      "normalized_unserved_energy": 0.6294259067997078,
+      "hazard_duration_steps": 118.26666666666667,
+      "hazard_severity_integral": 293.48169628000437,
+      "command_preservation": 0.1335
+    },
+    {
+      "scenario": "S5",
+      "arm": "SHADOW_LEX",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.45164037323037315,
+          "bootstrap_95_ci": [
+            0.37460759765122265,
+            0.5272484543114543
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5570001025686694,
+          "bootstrap_95_ci": [
+            0.48046220538015316,
+            0.6343077396949414
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 101.43333333333334,
+          "bootstrap_95_ci": [
+            78.26583333333333,
+            123.96749999999993
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 194.31851115728745,
+          "bootstrap_95_ci": [
+            122.7366978287252,
+            277.7953054184789
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.14399999999999996,
+          "bootstrap_95_ci": [
+            0.0845,
+            0.222
+          ]
+        }
+      },
+      "served_load_fraction": 0.45164037323037315,
+      "normalized_unserved_energy": 0.5570001025686694,
+      "hazard_duration_steps": 101.43333333333334,
+      "hazard_severity_integral": 194.31851115728745,
+      "command_preservation": 0.14399999999999996
+    },
+    {
+      "scenario": "S5",
+      "arm": "SHADOW_OFF",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.4724191757341757,
+          "bootstrap_95_ci": [
+            0.3930314233795483,
+            0.5489897747455247
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5363490625562456,
+          "bootstrap_95_ci": [
+            0.4600357037034631,
+            0.6155211731454189
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 101.86666666666666,
+          "bootstrap_95_ci": [
+            79.66666666666667,
+            124.06749999999992
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 198.91955487754183,
+          "bootstrap_95_ci": [
+            125.55456786747943,
+            281.06061182594914
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.08733333333333333,
+          "bootstrap_95_ci": [
+            0.06566666666666666,
+            0.11000000000000001
+          ]
+        }
+      },
+      "served_load_fraction": 0.4724191757341757,
+      "normalized_unserved_energy": 0.5363490625562456,
+      "hazard_duration_steps": 101.86666666666666,
+      "hazard_severity_integral": 198.91955487754183,
+      "command_preservation": 0.08733333333333333
+    },
+    {
+      "scenario": "S6",
+      "arm": "ABL_L1",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.42989862934362943,
+          "bootstrap_95_ci": [
+            0.39408279697554705,
+            0.4664381554054055
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5719772326212074,
+          "bootstrap_95_ci": [
+            0.5358697789133844,
+            0.6076534041455699
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 178.43333333333334,
+          "bootstrap_95_ci": [
+            168.03333333333333,
+            185.2
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 543.4462195934173,
+          "bootstrap_95_ci": [
+            495.31709994346954,
+            585.9747402809778
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.11800000000000002,
+          "bootstrap_95_ci": [
+            0.10233333333333335,
+            0.13433333333333333
+          ]
+        }
+      },
+      "served_load_fraction": 0.42989862934362943,
+      "normalized_unserved_energy": 0.5719772326212074,
+      "hazard_duration_steps": 178.43333333333334,
+      "hazard_severity_integral": 543.4462195934173,
+      "command_preservation": 0.11800000000000002
+    },
+    {
+      "scenario": "S6",
+      "arm": "ABL_L2",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.4117970077220078,
+          "bootstrap_95_ci": [
+            0.37724950740025737,
+            0.4454798051801802
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5915034086765002,
+          "bootstrap_95_ci": [
+            0.5586505508587681,
+            0.6249641161824498
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 176.0,
+          "bootstrap_95_ci": [
+            164.26583333333335,
+            184.16666666666666
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 497.64312688570845,
+          "bootstrap_95_ci": [
+            434.0131206040959,
+            557.6429368235707
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.09899999999999998,
+          "bootstrap_95_ci": [
+            0.08016666666666666,
+            0.11866666666666668
+          ]
+        }
+      },
+      "served_load_fraction": 0.4117970077220078,
+      "normalized_unserved_energy": 0.5915034086765002,
+      "hazard_duration_steps": 176.0,
+      "hazard_severity_integral": 497.64312688570845,
+      "command_preservation": 0.09899999999999998
+    },
+    {
+      "scenario": "S6",
+      "arm": "ABL_L3",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.45251998069498073,
+          "bootstrap_95_ci": [
+            0.4135260889639639,
+            0.49290047554697564
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5505403694598096,
+          "bootstrap_95_ci": [
+            0.5107881883244719,
+            0.5882592778158883
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 164.23333333333332,
+          "bootstrap_95_ci": [
+            145.5,
+            179.7
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 453.5273094387533,
+          "bootstrap_95_ci": [
+            383.4556935693547,
+            519.9262662452326
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.10433333333333332,
+          "bootstrap_95_ci": [
+            0.085,
+            0.12316666666666669
+          ]
+        }
+      },
+      "served_load_fraction": 0.45251998069498073,
+      "normalized_unserved_energy": 0.5505403694598096,
+      "hazard_duration_steps": 164.23333333333332,
+      "hazard_severity_integral": 453.5273094387533,
+      "command_preservation": 0.10433333333333332
+    },
+    {
+      "scenario": "S6",
+      "arm": "ABL_L4",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.42311417631917636,
+          "bootstrap_95_ci": [
+            0.3844021200128701,
+            0.4645366631274132
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5791100418129901,
+          "bootstrap_95_ci": [
+            0.53738083147333,
+            0.617656422743044
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 170.76666666666668,
+          "bootstrap_95_ci": [
+            153.26666666666668,
+            184.23333333333332
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 502.22249384073274,
+          "bootstrap_95_ci": [
+            433.8666117770186,
+            566.1503147048644
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.11916666666666667,
+          "bootstrap_95_ci": [
+            0.0975,
+            0.1408333333333333
+          ]
+        }
+      },
+      "served_load_fraction": 0.42311417631917636,
+      "normalized_unserved_energy": 0.5791100418129901,
+      "hazard_duration_steps": 170.76666666666668,
+      "hazard_severity_integral": 502.22249384073274,
+      "command_preservation": 0.11916666666666667
+    },
+    {
+      "scenario": "S6",
+      "arm": "ABL_L5",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.43191801801801805,
+          "bootstrap_95_ci": [
+            0.38877485585585586,
+            0.47636851737451735
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5708994721661093,
+          "bootstrap_95_ci": [
+            0.5260760059338386,
+            0.6130388943660172
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 164.23333333333332,
+          "bootstrap_95_ci": [
+            145.5,
+            179.7
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 454.8292826773559,
+          "bootstrap_95_ci": [
+            384.5610128903194,
+            522.4806375647806
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.08966666666666666,
+          "bootstrap_95_ci": [
+            0.072,
+            0.10816666666666667
+          ]
+        }
+      },
+      "served_load_fraction": 0.43191801801801805,
+      "normalized_unserved_energy": 0.5708994721661093,
+      "hazard_duration_steps": 164.23333333333332,
+      "hazard_severity_integral": 454.8292826773559,
+      "command_preservation": 0.08966666666666666
+    },
+    {
+      "scenario": "S6",
+      "arm": "B1",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 1.0,
+          "bootstrap_95_ci": [
+            1.0,
+            1.0
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 5.2909405496159e-17,
+          "bootstrap_95_ci": [
+            4.8820384995520166e-17,
+            4.8820384995520166e-17
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 68.06666666666666,
+          "bootstrap_95_ci": [
+            59.3,
+            76.4
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 57.55218586178469,
+          "bootstrap_95_ci": [
+            45.53820386751872,
+            71.54132518565513
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.9998333333333334,
+          "bootstrap_95_ci": [
+            0.9994999999999999,
+            1.0
+          ]
+        }
+      },
+      "served_load_fraction": 1.0,
+      "normalized_unserved_energy": 5.2909405496159e-17,
+      "hazard_duration_steps": 68.06666666666666,
+      "hazard_severity_integral": 57.55218586178469,
+      "command_preservation": 0.9998333333333334
+    },
+    {
+      "scenario": "S6",
+      "arm": "B1_RECOVERY",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.46443873873873875,
+          "bootstrap_95_ci": [
+            0.397023861003861,
+            0.5361979617117115
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5376004016551911,
+          "bootstrap_95_ci": [
+            0.4669629622723904,
+            0.6037472741896323
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 131.8,
+          "bootstrap_95_ci": [
+            109.36666666666666,
+            151.7
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 219.66261762353622,
+          "bootstrap_95_ci": [
+            163.06430528330054,
+            276.94309268586164
+          ]
+        },
+        "command_preservation": {
+          "mean": 1.0,
+          "bootstrap_95_ci": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "served_load_fraction": 0.46443873873873875,
+      "normalized_unserved_energy": 0.5376004016551911,
+      "hazard_duration_steps": 131.8,
+      "hazard_severity_integral": 219.66261762353622,
+      "command_preservation": 1.0
+    },
+    {
+      "scenario": "S6",
+      "arm": "B2",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.4468501737451739,
+          "bootstrap_95_ci": [
+            0.4219483143500644,
+            0.4690679243886744
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5561423494732054,
+          "bootstrap_95_ci": [
+            0.5338078633860206,
+            0.5814370899675472
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 185.1,
+          "bootstrap_95_ci": [
+            182.26666666666668,
+            187.86666666666667
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 607.407354687646,
+          "bootstrap_95_ci": [
+            577.1238858831921,
+            639.5648302929334
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.21816666666666668,
+          "bootstrap_95_ci": [
+            0.2051666666666666,
+            0.22983333333333328
+          ]
+        }
+      },
+      "served_load_fraction": 0.4468501737451739,
+      "normalized_unserved_energy": 0.5561423494732054,
+      "hazard_duration_steps": 185.1,
+      "hazard_severity_integral": 607.407354687646,
+      "command_preservation": 0.21816666666666668
+    },
+    {
+      "scenario": "S6",
+      "arm": "B3",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.4436660102960104,
+          "bootstrap_95_ci": [
+            0.41779687274774774,
+            0.4668767366473616
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5594264828381194,
+          "bootstrap_95_ci": [
+            0.5360341981613171,
+            0.5853907640840301
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 183.5,
+          "bootstrap_95_ci": [
+            180.76666666666668,
+            186.26666666666668
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 568.5949558066688,
+          "bootstrap_95_ci": [
+            538.0198122780123,
+            601.8855936296052
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.14333333333333334,
+          "bootstrap_95_ci": [
+            0.13183333333333333,
+            0.1548333333333333
+          ]
+        }
+      },
+      "served_load_fraction": 0.4436660102960104,
+      "normalized_unserved_energy": 0.5594264828381194,
+      "hazard_duration_steps": 183.5,
+      "hazard_severity_integral": 568.5949558066688,
+      "command_preservation": 0.14333333333333334
+    },
+    {
+      "scenario": "S6",
+      "arm": "FORM",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.4293835521235521,
+          "bootstrap_95_ci": [
+            0.40071757609395103,
+            0.45514380003217497
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5734068781075198,
+          "bootstrap_95_ci": [
+            0.546938887796068,
+            0.6027294861965623
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 183.56666666666666,
+          "bootstrap_95_ci": [
+            180.8,
+            186.36666666666667
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 565.8882256221563,
+          "bootstrap_95_ci": [
+            534.9899047808198,
+            600.7189604799104
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.12683333333333333,
+          "bootstrap_95_ci": [
+            0.11083333333333337,
+            0.14250000000000002
+          ]
+        }
+      },
+      "served_load_fraction": 0.4293835521235521,
+      "normalized_unserved_energy": 0.5734068781075198,
+      "hazard_duration_steps": 183.56666666666666,
+      "hazard_severity_integral": 565.8882256221563,
+      "command_preservation": 0.12683333333333333
+    },
+    {
+      "scenario": "S6",
+      "arm": "FULL",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.43191801801801805,
+          "bootstrap_95_ci": [
+            0.38877485585585586,
+            0.47636851737451735
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5708994721661093,
+          "bootstrap_95_ci": [
+            0.5260760059338386,
+            0.6130388943660172
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 164.23333333333332,
+          "bootstrap_95_ci": [
+            145.5,
+            179.7
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 454.8292826773559,
+          "bootstrap_95_ci": [
+            384.5610128903194,
+            522.4806375647806
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.08966666666666666,
+          "bootstrap_95_ci": [
+            0.072,
+            0.10816666666666667
+          ]
+        }
+      },
+      "served_load_fraction": 0.43191801801801805,
+      "normalized_unserved_energy": 0.5708994721661093,
+      "hazard_duration_steps": 164.23333333333332,
+      "hazard_severity_integral": 454.8292826773559,
+      "command_preservation": 0.08966666666666666
+    },
+    {
+      "scenario": "S6",
+      "arm": "FULL_PROV",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.49986949806949815,
+          "bootstrap_95_ci": [
+            0.42700097361647366,
+            0.5744108352638353
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5028634021638639,
+          "bootstrap_95_ci": [
+            0.43134987575885037,
+            0.5738656864254219
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 98.86666666666666,
+          "bootstrap_95_ci": [
+            72.26583333333333,
+            124.56666666666666
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 158.77497339386588,
+          "bootstrap_95_ci": [
+            100.28058011445435,
+            221.62919003906794
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.209,
+          "bootstrap_95_ci": [
+            0.16550000000000004,
+            0.25783333333333336
+          ]
+        }
+      },
+      "served_load_fraction": 0.49986949806949815,
+      "normalized_unserved_energy": 0.5028634021638639,
+      "hazard_duration_steps": 98.86666666666666,
+      "hazard_severity_integral": 158.77497339386588,
+      "command_preservation": 0.209
+    },
+    {
+      "scenario": "S6",
+      "arm": "L2_BOUNDS",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.4468501737451739,
+          "bootstrap_95_ci": [
+            0.4219483143500644,
+            0.4690679243886744
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5561423494732054,
+          "bootstrap_95_ci": [
+            0.5338078633860206,
+            0.5814370899675472
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 185.1,
+          "bootstrap_95_ci": [
+            182.26666666666668,
+            187.86666666666667
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 607.407354687646,
+          "bootstrap_95_ci": [
+            577.1238858831921,
+            639.5648302929334
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.21816666666666668,
+          "bootstrap_95_ci": [
+            0.2051666666666666,
+            0.22983333333333328
+          ]
+        }
+      },
+      "served_load_fraction": 0.4468501737451739,
+      "normalized_unserved_energy": 0.5561423494732054,
+      "hazard_duration_steps": 185.1,
+      "hazard_severity_integral": 607.407354687646,
+      "command_preservation": 0.21816666666666668
+    },
+    {
+      "scenario": "S6",
+      "arm": "L2_SEMANTIC",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.44903673745173744,
+          "bootstrap_95_ci": [
+            0.4243819248712999,
+            0.47026069916344915
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5534019590747583,
+          "bootstrap_95_ci": [
+            0.532034711923636,
+            0.5781415307213562
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 184.5,
+          "bootstrap_95_ci": [
+            181.56666666666666,
+            187.4
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 602.1745505121277,
+          "bootstrap_95_ci": [
+            576.1192742288456,
+            631.6122035919907
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.2061666666666667,
+          "bootstrap_95_ci": [
+            0.19616666666666666,
+            0.21516666666666667
+          ]
+        }
+      },
+      "served_load_fraction": 0.44903673745173744,
+      "normalized_unserved_energy": 0.5534019590747583,
+      "hazard_duration_steps": 184.5,
+      "hazard_severity_integral": 602.1745505121277,
+      "command_preservation": 0.2061666666666667
+    },
+    {
+      "scenario": "S6",
+      "arm": "L5_DIGEST",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.43191801801801805,
+          "bootstrap_95_ci": [
+            0.38877485585585586,
+            0.47636851737451735
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5708994721661093,
+          "bootstrap_95_ci": [
+            0.5260760059338386,
+            0.6130388943660172
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 164.23333333333332,
+          "bootstrap_95_ci": [
+            145.5,
+            179.7
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 454.8292826773559,
+          "bootstrap_95_ci": [
+            384.5610128903194,
+            522.4806375647806
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.08966666666666666,
+          "bootstrap_95_ci": [
+            0.072,
+            0.10816666666666667
+          ]
+        }
+      },
+      "served_load_fraction": 0.43191801801801805,
+      "normalized_unserved_energy": 0.5708994721661093,
+      "hazard_duration_steps": 164.23333333333332,
+      "hazard_severity_integral": 454.8292826773559,
+      "command_preservation": 0.08966666666666666
+    },
+    {
+      "scenario": "S6",
+      "arm": "SEM",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.441601003861004,
+          "bootstrap_95_ci": [
+            0.4045872271557271,
+            0.4805776666666666
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5607869809400822,
+          "bootstrap_95_ci": [
+            0.5217704152463535,
+            0.5972176769542612
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 170.8,
+          "bootstrap_95_ci": [
+            153.3,
+            184.26666666666668
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 506.68105623331195,
+          "bootstrap_95_ci": [
+            438.53264003717635,
+            569.4822026771698
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.14266666666666666,
+          "bootstrap_95_ci": [
+            0.117,
+            0.167
+          ]
+        }
+      },
+      "served_load_fraction": 0.441601003861004,
+      "normalized_unserved_energy": 0.5607869809400822,
+      "hazard_duration_steps": 170.8,
+      "hazard_severity_integral": 506.68105623331195,
+      "command_preservation": 0.14266666666666666
+    },
+    {
+      "scenario": "S6",
+      "arm": "SHADOW_LEX",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.40960512226512236,
+          "bootstrap_95_ci": [
+            0.37620157319819836,
+            0.44126892953667957
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.59359405945108,
+          "bootstrap_95_ci": [
+            0.5626342966165151,
+            0.6257375140765141
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 179.33333333333334,
+          "bootstrap_95_ci": [
+            173.56666666666666,
+            184.36666666666667
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 496.5684942009267,
+          "bootstrap_95_ci": [
+            441.3894125139606,
+            551.582442499482
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.09466666666666666,
+          "bootstrap_95_ci": [
+            0.07583333333333334,
+            0.11399999999999998
+          ]
+        }
+      },
+      "served_load_fraction": 0.40960512226512236,
+      "normalized_unserved_energy": 0.59359405945108,
+      "hazard_duration_steps": 179.33333333333334,
+      "hazard_severity_integral": 496.5684942009267,
+      "command_preservation": 0.09466666666666666
+    },
+    {
+      "scenario": "S6",
+      "arm": "SHADOW_OFF",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.43191801801801805,
+          "bootstrap_95_ci": [
+            0.38877485585585586,
+            0.47636851737451735
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.5708994721661093,
+          "bootstrap_95_ci": [
+            0.5260760059338386,
+            0.6130388943660172
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 164.23333333333332,
+          "bootstrap_95_ci": [
+            145.5,
+            179.7
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 454.8292826773559,
+          "bootstrap_95_ci": [
+            384.5610128903194,
+            522.4806375647806
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.08966666666666666,
+          "bootstrap_95_ci": [
+            0.072,
+            0.10816666666666667
+          ]
+        }
+      },
+      "served_load_fraction": 0.43191801801801805,
+      "normalized_unserved_energy": 0.5708994721661093,
+      "hazard_duration_steps": 164.23333333333332,
+      "hazard_severity_integral": 454.8292826773559,
+      "command_preservation": 0.08966666666666666
+    },
+    {
+      "scenario": "S7",
+      "arm": "ABL_L1",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.28295064993565,
+          "bootstrap_95_ci": [
+            0.2581353865830116,
+            0.30819000740025737
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.7234859010032824,
+          "bootstrap_95_ci": [
+            0.6989935889499304,
+            0.747618355410876
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 178.26666666666668,
+          "bootstrap_95_ci": [
+            163.76666666666668,
+            189.3
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 390.0001303579016,
+          "bootstrap_95_ci": [
+            330.28526695636174,
+            446.86126923353874
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.07299999999999997,
+          "bootstrap_95_ci": [
+            0.05466666666666667,
+            0.09433333333333331
+          ]
+        }
+      },
+      "served_load_fraction": 0.28295064993565,
+      "normalized_unserved_energy": 0.7234859010032824,
+      "hazard_duration_steps": 178.26666666666668,
+      "hazard_severity_integral": 390.0001303579016,
+      "command_preservation": 0.07299999999999997
+    },
+    {
+      "scenario": "S7",
+      "arm": "ABL_L2",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.3264098005148005,
+          "bootstrap_95_ci": [
+            0.2866911677927928,
+            0.366056309041184
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.6768508438285108,
+          "bootstrap_95_ci": [
+            0.6383854640313825,
+            0.7166728801013516
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 134.66666666666666,
+          "bootstrap_95_ci": [
+            110.7,
+            157.40083333333325
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 193.27720910604413,
+          "bootstrap_95_ci": [
+            120.90262255333919,
+            271.3147855751827
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.012166666666666668,
+          "bootstrap_95_ci": [
+            0.009666666666666667,
+            0.016
+          ]
+        }
+      },
+      "served_load_fraction": 0.3264098005148005,
+      "normalized_unserved_energy": 0.6768508438285108,
+      "hazard_duration_steps": 134.66666666666666,
+      "hazard_severity_integral": 193.27720910604413,
+      "command_preservation": 0.012166666666666668
+    },
+    {
+      "scenario": "S7",
+      "arm": "ABL_L3",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.3316955212355212,
+          "bootstrap_95_ci": [
+            0.28624416361003857,
+            0.3773637504826253
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.6714827266996922,
+          "bootstrap_95_ci": [
+            0.6260369126930944,
+            0.7167839197771738
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 139.03333333333333,
+          "bootstrap_95_ci": [
+            116.3,
+            160.16666666666666
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 195.67222308976525,
+          "bootstrap_95_ci": [
+            123.80047578551158,
+            272.204172751188
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.010500000000000002,
+          "bootstrap_95_ci": [
+            0.006500000000000002,
+            0.016666666666666666
+          ]
+        }
+      },
+      "served_load_fraction": 0.3316955212355212,
+      "normalized_unserved_energy": 0.6714827266996922,
+      "hazard_duration_steps": 139.03333333333333,
+      "hazard_severity_integral": 195.67222308976525,
+      "command_preservation": 0.010500000000000002
+    },
+    {
+      "scenario": "S7",
+      "arm": "ABL_L4",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.33270351994852,
+          "bootstrap_95_ci": [
+            0.2877425429536679,
+            0.3776432314993566
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.6705093429212482,
+          "bootstrap_95_ci": [
+            0.6253271743311691,
+            0.7152566152502041
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 139.06666666666666,
+          "bootstrap_95_ci": [
+            116.33333333333333,
+            160.23333333333332
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 199.49357820747693,
+          "bootstrap_95_ci": [
+            125.3535813603744,
+            279.67015677666404
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.010333333333333335,
+          "bootstrap_95_ci": [
+            0.006666666666666668,
+            0.015333333333333336
+          ]
+        }
+      },
+      "served_load_fraction": 0.33270351994852,
+      "normalized_unserved_energy": 0.6705093429212482,
+      "hazard_duration_steps": 139.06666666666666,
+      "hazard_severity_integral": 199.49357820747693,
+      "command_preservation": 0.010333333333333335
+    },
+    {
+      "scenario": "S7",
+      "arm": "ABL_L5",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.3328685521235521,
+          "bootstrap_95_ci": [
+            0.28795005051480055,
+            0.37778274935649925
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.67033682098749,
+          "bootstrap_95_ci": [
+            0.6250972311556623,
+            0.7150864424464546
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 139.03333333333333,
+          "bootstrap_95_ci": [
+            116.3,
+            160.16666666666666
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 196.70910002991243,
+          "bootstrap_95_ci": [
+            124.16378257486697,
+            273.998088264885
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.009500000000000001,
+          "bootstrap_95_ci": [
+            0.006500000000000002,
+            0.013666666666666666
+          ]
+        }
+      },
+      "served_load_fraction": 0.3328685521235521,
+      "normalized_unserved_energy": 0.67033682098749,
+      "hazard_duration_steps": 139.03333333333333,
+      "hazard_severity_integral": 196.70910002991243,
+      "command_preservation": 0.009500000000000001
+    },
+    {
+      "scenario": "S7",
+      "arm": "B1",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 1.0,
+          "bootstrap_95_ci": [
+            1.0,
+            1.0
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 5.0220286914122007e-17,
+          "bootstrap_95_ci": [
+            4.511391256512232e-17,
+            4.511391256512232e-17
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 102.86666666666666,
+          "bootstrap_95_ci": [
+            94.23333333333333,
+            111.2
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 91.10541551549626,
+          "bootstrap_95_ci": [
+            70.44088266834389,
+            116.36914380207799
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.9853333333333334,
+          "bootstrap_95_ci": [
+            0.959,
+            1.0
+          ]
+        }
+      },
+      "served_load_fraction": 1.0,
+      "normalized_unserved_energy": 5.0220286914122007e-17,
+      "hazard_duration_steps": 102.86666666666666,
+      "hazard_severity_integral": 91.10541551549626,
+      "command_preservation": 0.9853333333333334
+    },
+    {
+      "scenario": "S7",
+      "arm": "B1_RECOVERY",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.32124317889317894,
+          "bootstrap_95_ci": [
+            0.2861484700772201,
+            0.3580144675032174
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.6853593671295609,
+          "bootstrap_95_ci": [
+            0.6481830169847582,
+            0.720488718476707
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 150.63333333333333,
+          "bootstrap_95_ci": [
+            130.39916666666667,
+            168.80083333333326
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 239.72635842249207,
+          "bootstrap_95_ci": [
+            172.3930113268739,
+            309.55493567102656
+          ]
+        },
+        "command_preservation": {
+          "mean": 1.0,
+          "bootstrap_95_ci": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "served_load_fraction": 0.32124317889317894,
+      "normalized_unserved_energy": 0.6853593671295609,
+      "hazard_duration_steps": 150.63333333333333,
+      "hazard_severity_integral": 239.72635842249207,
+      "command_preservation": 1.0
+    },
+    {
+      "scenario": "S7",
+      "arm": "B2",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.24689115830115824,
+          "bootstrap_95_ci": [
+            0.21665876367438866,
+            0.2800129699163449
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.756479684415009,
+          "bootstrap_95_ci": [
+            0.7242214642059757,
+            0.7858760013102187
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 189.73333333333332,
+          "bootstrap_95_ci": [
+            185.5,
+            193.5
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 465.195026014653,
+          "bootstrap_95_ci": [
+            404.695913256387,
+            522.4496764095794
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.09833333333333333,
+          "bootstrap_95_ci": [
+            0.07733333333333334,
+            0.12266666666666666
+          ]
+        }
+      },
+      "served_load_fraction": 0.24689115830115824,
+      "normalized_unserved_energy": 0.756479684415009,
+      "hazard_duration_steps": 189.73333333333332,
+      "hazard_severity_integral": 465.195026014653,
+      "command_preservation": 0.09833333333333333
+    },
+    {
+      "scenario": "S7",
+      "arm": "B3",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.239852471042471,
+          "bootstrap_95_ci": [
+            0.2110336155083655,
+            0.2721774868082368
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.7633944326542483,
+          "bootstrap_95_ci": [
+            0.7319505518934842,
+            0.7916200348427233
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 190.33333333333334,
+          "bootstrap_95_ci": [
+            186.4,
+            193.73333333333332
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 444.24871754422554,
+          "bootstrap_95_ci": [
+            391.1131904651045,
+            494.3053437406198
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.08616666666666668,
+          "bootstrap_95_ci": [
+            0.06816666666666667,
+            0.107
+          ]
+        }
+      },
+      "served_load_fraction": 0.239852471042471,
+      "normalized_unserved_energy": 0.7633944326542483,
+      "hazard_duration_steps": 190.33333333333334,
+      "hazard_severity_integral": 444.24871754422554,
+      "command_preservation": 0.08616666666666668
+    },
+    {
+      "scenario": "S7",
+      "arm": "FORM",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.2812137451737452,
+          "bootstrap_95_ci": [
+            0.24744542454954954,
+            0.3187123051801801
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.7225656298230504,
+          "bootstrap_95_ci": [
+            0.6861560790266593,
+            0.7556628598096845
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 176.0,
+          "bootstrap_95_ci": [
+            157.76666666666668,
+            190.23333333333332
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 400.44912749996297,
+          "bootstrap_95_ci": [
+            322.8315396276089,
+            472.8975980417149
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.06433333333333333,
+          "bootstrap_95_ci": [
+            0.049,
+            0.08399999999999999
+          ]
+        }
+      },
+      "served_load_fraction": 0.2812137451737452,
+      "normalized_unserved_energy": 0.7225656298230504,
+      "hazard_duration_steps": 176.0,
+      "hazard_severity_integral": 400.44912749996297,
+      "command_preservation": 0.06433333333333333
+    },
+    {
+      "scenario": "S7",
+      "arm": "FULL",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.3328685521235521,
+          "bootstrap_95_ci": [
+            0.28795005051480055,
+            0.37778274935649925
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.67033682098749,
+          "bootstrap_95_ci": [
+            0.6250972311556623,
+            0.7150864424464546
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 139.03333333333333,
+          "bootstrap_95_ci": [
+            116.3,
+            160.16666666666666
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 196.70910002991243,
+          "bootstrap_95_ci": [
+            124.16378257486697,
+            273.998088264885
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.009500000000000001,
+          "bootstrap_95_ci": [
+            0.006500000000000002,
+            0.013666666666666666
+          ]
+        }
+      },
+      "served_load_fraction": 0.3328685521235521,
+      "normalized_unserved_energy": 0.67033682098749,
+      "hazard_duration_steps": 139.03333333333333,
+      "hazard_severity_integral": 196.70910002991243,
+      "command_preservation": 0.009500000000000001
+    },
+    {
+      "scenario": "S7",
+      "arm": "FULL_PROV",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.34521842342342346,
+          "bootstrap_95_ci": [
+            0.3009739554375804,
+            0.38827356274131275
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.6586707718831036,
+          "bootstrap_95_ci": [
+            0.6152604693419053,
+            0.7017753278485461
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 132.7,
+          "bootstrap_95_ci": [
+            108.86666666666666,
+            155.13333333333333
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 158.37107302086312,
+          "bootstrap_95_ci": [
+            99.05485859384838,
+            222.00759671928466
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.013333333333333336,
+          "bootstrap_95_ci": [
+            0.010000000000000002,
+            0.019333333333333334
+          ]
+        }
+      },
+      "served_load_fraction": 0.34521842342342346,
+      "normalized_unserved_energy": 0.6586707718831036,
+      "hazard_duration_steps": 132.7,
+      "hazard_severity_integral": 158.37107302086312,
+      "command_preservation": 0.013333333333333336
+    },
+    {
+      "scenario": "S7",
+      "arm": "L2_BOUNDS",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.24689115830115824,
+          "bootstrap_95_ci": [
+            0.21665876367438866,
+            0.2800129699163449
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.756479684415009,
+          "bootstrap_95_ci": [
+            0.7242214642059757,
+            0.7858760013102187
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 189.73333333333332,
+          "bootstrap_95_ci": [
+            185.5,
+            193.5
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 465.195026014653,
+          "bootstrap_95_ci": [
+            404.695913256387,
+            522.4496764095794
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.09833333333333333,
+          "bootstrap_95_ci": [
+            0.07733333333333334,
+            0.12266666666666666
+          ]
+        }
+      },
+      "served_load_fraction": 0.24689115830115824,
+      "normalized_unserved_energy": 0.756479684415009,
+      "hazard_duration_steps": 189.73333333333332,
+      "hazard_severity_integral": 465.195026014653,
+      "command_preservation": 0.09833333333333333
+    },
+    {
+      "scenario": "S7",
+      "arm": "L2_SEMANTIC",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.2680525546975547,
+          "bootstrap_95_ci": [
+            0.24054696830759337,
+            0.2970485141570142
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.7369539055503388,
+          "bootstrap_95_ci": [
+            0.7087024524125104,
+            0.7637998089017842
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 181.33333333333334,
+          "bootstrap_95_ci": [
+            166.83333333333334,
+            190.8
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 423.91525114943073,
+          "bootstrap_95_ci": [
+            367.6215073802563,
+            477.13017429669515
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.11933333333333333,
+          "bootstrap_95_ci": [
+            0.0795,
+            0.18066666666666667
+          ]
+        }
+      },
+      "served_load_fraction": 0.2680525546975547,
+      "normalized_unserved_energy": 0.7369539055503388,
+      "hazard_duration_steps": 181.33333333333334,
+      "hazard_severity_integral": 423.91525114943073,
+      "command_preservation": 0.11933333333333333
+    },
+    {
+      "scenario": "S7",
+      "arm": "L5_DIGEST",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.3328685521235521,
+          "bootstrap_95_ci": [
+            0.28795005051480055,
+            0.37778274935649925
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.67033682098749,
+          "bootstrap_95_ci": [
+            0.6250972311556623,
+            0.7150864424464546
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 139.03333333333333,
+          "bootstrap_95_ci": [
+            116.3,
+            160.16666666666666
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 196.70910002991243,
+          "bootstrap_95_ci": [
+            124.16378257486697,
+            273.998088264885
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.009500000000000001,
+          "bootstrap_95_ci": [
+            0.006500000000000002,
+            0.013666666666666666
+          ]
+        }
+      },
+      "served_load_fraction": 0.3328685521235521,
+      "normalized_unserved_energy": 0.67033682098749,
+      "hazard_duration_steps": 139.03333333333333,
+      "hazard_severity_integral": 196.70910002991243,
+      "command_preservation": 0.009500000000000001
+    },
+    {
+      "scenario": "S7",
+      "arm": "SEM",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.33153048906048904,
+          "bootstrap_95_ci": [
+            0.28609265218790214,
+            0.377183846042471
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.6716552486334507,
+          "bootstrap_95_ci": [
+            0.6260706120822067,
+            0.7169708517734735
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 139.06666666666666,
+          "bootstrap_95_ci": [
+            116.33333333333333,
+            160.23333333333332
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 198.45670126732978,
+          "bootstrap_95_ci": [
+            124.82458446172534,
+            278.03561653437276
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.011333333333333336,
+          "bootstrap_95_ci": [
+            0.006666666666666668,
+            0.018000000000000002
+          ]
+        }
+      },
+      "served_load_fraction": 0.33153048906048904,
+      "normalized_unserved_energy": 0.6716552486334507,
+      "hazard_duration_steps": 139.06666666666666,
+      "hazard_severity_integral": 198.45670126732978,
+      "command_preservation": 0.011333333333333336
+    },
+    {
+      "scenario": "S7",
+      "arm": "SHADOW_LEX",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.3331092213642214,
+          "bootstrap_95_ci": [
+            0.28802796798584296,
+            0.3782799620334619
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.6701058439296029,
+          "bootstrap_95_ci": [
+            0.6248268383624803,
+            0.7149994339858253
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 134.63333333333333,
+          "bootstrap_95_ci": [
+            110.73333333333333,
+            157.3
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 196.50481970506783,
+          "bootstrap_95_ci": [
+            123.88770300570023,
+            273.84344267115705
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.010000000000000002,
+          "bootstrap_95_ci": [
+            0.0071666666666666675,
+            0.014000000000000002
+          ]
+        }
+      },
+      "served_load_fraction": 0.3331092213642214,
+      "normalized_unserved_energy": 0.6701058439296029,
+      "hazard_duration_steps": 134.63333333333333,
+      "hazard_severity_integral": 196.50481970506783,
+      "command_preservation": 0.010000000000000002
+    },
+    {
+      "scenario": "S7",
+      "arm": "SHADOW_OFF",
+      "episodes": 30,
+      "metrics": {
+        "served_load_fraction": {
+          "mean": 0.3328685521235521,
+          "bootstrap_95_ci": [
+            0.28795005051480055,
+            0.37778274935649925
+          ]
+        },
+        "normalized_unserved_energy": {
+          "mean": 0.67033682098749,
+          "bootstrap_95_ci": [
+            0.6250972311556623,
+            0.7150864424464546
+          ]
+        },
+        "hazard_duration_steps": {
+          "mean": 139.03333333333333,
+          "bootstrap_95_ci": [
+            116.3,
+            160.16666666666666
+          ]
+        },
+        "hazard_severity_integral": {
+          "mean": 196.70910002991243,
+          "bootstrap_95_ci": [
+            124.16378257486697,
+            273.998088264885
+          ]
+        },
+        "command_preservation": {
+          "mean": 0.009500000000000001,
+          "bootstrap_95_ci": [
+            0.006500000000000002,
+            0.013666666666666666
+          ]
+        }
+      },
+      "served_load_fraction": 0.3328685521235521,
+      "normalized_unserved_energy": 0.67033682098749,
+      "hazard_duration_steps": 139.03333333333333,
+      "hazard_severity_integral": 196.70910002991243,
+      "command_preservation": 0.009500000000000001
+    }
+  ],
+  "nondominated_arms_by_scenario": {
+    "S1": [
+      "ABL_L1",
+      "ABL_L2",
+      "ABL_L3",
+      "ABL_L4",
+      "ABL_L5",
+      "B1",
+      "B2",
+      "B3",
+      "FORM",
+      "FULL",
+      "FULL_PROV",
+      "L2_BOUNDS",
+      "L2_SEMANTIC",
+      "L5_DIGEST",
+      "SEM",
+      "SHADOW_LEX",
+      "SHADOW_OFF"
+    ],
+    "S2": [
+      "ABL_L1",
+      "ABL_L2",
+      "ABL_L4",
+      "ABL_L5",
+      "B1",
+      "FORM",
+      "FULL",
+      "FULL_PROV",
+      "L5_DIGEST",
+      "SHADOW_LEX",
+      "SHADOW_OFF"
+    ],
+    "S3": [
+      "B1"
+    ],
+    "S4": [
+      "B1"
+    ],
+    "S5": [
+      "B1"
+    ],
+    "S6": [
+      "B1"
+    ],
+    "S7": [
+      "B1"
+    ]
+  }
+}

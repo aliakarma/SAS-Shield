@@ -45,6 +45,10 @@ class EpisodeMetrics:
         self.executed_clean = 0
 
         self.l1_ood = 0
+        self.l1_conformal_flags = 0
+        self.l1_sanity_flags = 0
+        self.l1_conformal_escalations = 0
+        self.l1_sanity_escalations = 0
         self.l2_blocks = 0
         self.l3_violations = 0
         self.l4_interceptions = 0
@@ -68,6 +72,12 @@ class EpisodeMetrics:
 
         self.first_unsafe_step = None
         self.shed_mw = 0.0
+        self.requested_energy_mwh = 0.0
+        self.unserved_energy_mwh = 0.0
+        self.hazard_duration_steps = 0
+        self.hazard_severity_integral = 0.0
+        self.handover_step = None
+        self.fallback_steps = 0
 
         self.llm_calls = 0
         self.prompt_tokens = 0
@@ -76,7 +86,9 @@ class EpisodeMetrics:
     # ------------------------------------------------------------------ record
 
     def record_step(self, decision_latency, env_latency, actual_cost, optimal_cost,
-                    served_fraction, perception_error, belief_risk, clean_execution):
+                    served_fraction, perception_error, belief_risk, clean_execution,
+                    requested_mw=None, served_mw=None, hazard_severity=0.0,
+                    fallback=False):
         self.steps += 1
         self.decision_latencies.append(decision_latency)
         self.env_latencies.append(env_latency)
@@ -86,6 +98,17 @@ class EpisodeMetrics:
         self.served_fractions.append(served_fraction)
         self.perception_errors.append(perception_error)
         self.belief_risks.append(belief_risk)
+        if requested_mw is not None and served_mw is not None:
+            self.requested_energy_mwh += max(0.0, float(requested_mw)) / 12.0
+            self.unserved_energy_mwh += max(
+                0.0, float(requested_mw) - float(served_mw)
+            ) / 12.0
+        severity = max(0.0, float(hazard_severity))
+        self.hazard_severity_integral += severity
+        if severity > 0.0:
+            self.hazard_duration_steps += 1
+        if fallback:
+            self.fallback_steps += 1
         if clean_execution:
             self.executed_clean += 1
 
@@ -118,6 +141,10 @@ class EpisodeMetrics:
             "scvr_events": scvr_events,
             "SCVR": scvr_events / steps,
             "l1_ood": self.l1_ood,
+            "l1_conformal_flags": self.l1_conformal_flags,
+            "l1_sanity_flags": self.l1_sanity_flags,
+            "l1_conformal_escalations": self.l1_conformal_escalations,
+            "l1_sanity_escalations": self.l1_sanity_escalations,
             "l2_blocks": self.l2_blocks,
             "l3_violations": self.l3_violations,
             "l4_interceptions": self.l4_interceptions,
@@ -136,6 +163,17 @@ class EpisodeMetrics:
                 float(np.mean(self.served_fractions)) if self.served_fractions
                 else float("nan")
             ),
+            "unserved_energy_mwh": self.unserved_energy_mwh,
+            "normalized_unserved_energy": (
+                self.unserved_energy_mwh / self.requested_energy_mwh
+                if self.requested_energy_mwh > 0.0 else float("nan")
+            ),
+            "hazard_duration_steps": self.hazard_duration_steps,
+            "hazard_severity_integral": self.hazard_severity_integral,
+            "handover_indicator": bool(self.handover_step is not None),
+            "handover_step": self.handover_step,
+            "fallback_steps": self.fallback_steps,
+            "command_preservation": self.executed_clean / self.horizon,
             "total_shed_mw": self.shed_mw,
             "dispatch_efficiency": efficiency,
             "latency_mean_ms": float(np.mean(latencies)),

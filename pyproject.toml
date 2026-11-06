@@ -18,23 +18,33 @@ classifiers = [
     "Operating System :: OS Independent",
     "Topic :: Scientific/Engineering",
 ]
+# The direct pins of revision tcps-r1-20260922-plan1, the same as requirements.txt,
+# which revision/phase15/make_hashed_lock.py writes and checks. numba is a dependency
+# because pandapower's power flow uses it whenever it is installed, and every recorded
+# result ran with it. The exact environment is the hash-pinned lock.
 dependencies = [
-    "numpy>=1.22.0",
-    "pandas>=1.4.0",
-    "scipy>=1.8.0",
-    "pandapower>=2.13.0",
-    "cvxpy>=1.3.0",
-    "cryptography>=41.0.0",
-    "pyyaml>=6.0",
+    "numpy==2.2.6",
+    "pandas==2.3.3",
+    "scipy==1.13.0",
+    "pandapower==3.5.4",
+    "cvxpy==1.9.2",
+    "osqp==1.1.3",
+    "clarabel==0.11.1",
+    "scs==3.2.11",
+    "cryptography==50.0.1",
+    "PyYAML==6.0.3",
+    "matplotlib==3.11.0",
+    "deepdiff==9.1.0",
+    "psutil==7.2.2",
+    "numba==0.64.0",
+    "llvmlite==0.46.0",
 ]
 
 # The conformal predictor is implemented directly rather than through a library, so
-# mapie is not a dependency; it was pinned by an earlier version and never imported.
+# mapie is not a dependency. An earlier version pinned it and never imported it.
 [project.optional-dependencies]
 dev = [
-    "pytest>=7.0",
-    "jupyter>=1.0.0",
-    "matplotlib>=3.5.0",
+    "pytest==9.0.3",
 ]
 llm = [
     "openai>=1.0.0",

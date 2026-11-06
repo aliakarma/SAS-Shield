@@ -18,6 +18,7 @@ Usage
 """
 
 import argparse
+import csv
 import json
 import os
 import sys
@@ -39,7 +40,7 @@ from sas_shield.scenarios import SCENARIOS
 from sas_shield.stats import summarise
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-RESULTS = os.path.join(ROOT, "results")
+RESULTS = os.path.join(ROOT, "results", "revision_v1")
 
 PERSISTENCE_VALUES = [1, 2, 3, 5, 8, 12]
 SENSITIVITY_SCENARIOS = ["S1", "S4"]
@@ -63,7 +64,7 @@ def run_point(job):
         env, ARMS["FULL"], _cal()[0], seed=seed,
         log_path=os.path.join(RESULTS, "audit", "_scratch",
                               "sens_k%d_%s_seed%d.jsonl" % (persistence, scenario, seed)),
-        retain_log=False,
+        retain_log=False, continue_after_handover=True,
     )
     summary = orch.run()
     return {
@@ -82,8 +83,8 @@ def run_point(job):
 def main():
     parser = argparse.ArgumentParser(description="Layer 1 persistence sensitivity")
     parser.add_argument("--seeds", type=int, default=15)
-    parser.add_argument("--seed-base", type=int, default=9000)
-    parser.add_argument("--horizon", type=int, default=150)
+    parser.add_argument("--seed-base", type=int, default=1000)
+    parser.add_argument("--horizon", type=int, default=200)
     parser.add_argument("--jobs", type=int, default=max(1, (os.cpu_count() or 2) - 1))
     args = parser.parse_args()
 
@@ -91,8 +92,10 @@ def main():
     l1 = Layer1Conformal(alpha=0.05, calibration_set=calibration)
     coverage = {
         "nominal_coverage": 0.95,
-        "empirical_coverage_holdout": l1.empirical_coverage(holdout),
-        "calibration_samples_after_thinning": int(l1.n_calibration),
+        "evaluation_trajectory_coverage": l1.empirical_coverage(holdout),
+        "fit_trajectories": int(l1.n_fit_trajectories),
+        "calibration_trajectories": int(l1.n_calibration),
+        "coverage_unit": l1.coverage_unit,
         "threshold": float(l1.q_threshold),
     }
 
@@ -111,6 +114,17 @@ def main():
             rows.append(row)
             if i % 50 == 0 or i == len(jobs):
                 print("  %d/%d (%.0f s)" % (i, len(jobs), time.perf_counter() - started))
+
+    # Preserve episode-level records before any aggregate analysis. This permits the
+    # frozen seed-paired sensitivity analysis to be independently reproduced.
+    os.makedirs(os.path.join(RESULTS, "raw"), exist_ok=True)
+    raw_fields = sorted({key for row in rows for key in row})
+    with open(os.path.join(RESULTS, "raw", "persistence_episodes.csv"),
+              "w", newline="", encoding="utf-8") as fh:
+        writer = csv.DictWriter(fh, fieldnames=raw_fields)
+        writer.writeheader()
+        for row in sorted(rows, key=lambda r: (r["scenario"], r["persistence"], r["seed"])):
+            writer.writerow(row)
 
     table = {}
     for scenario in SENSITIVITY_SCENARIOS:
@@ -148,7 +162,7 @@ def main():
                 entry["physical_violation_rate"]["mean"],
                 entry["escalation_rate"]))
     print("\nConformal coverage on held-out nominal data: %.4f (nominal 0.95)"
-          % coverage["empirical_coverage_holdout"])
+          % coverage["evaluation_trajectory_coverage"])
     v = payload["opf_validation"]
     print("Layer 4 baseline vs AC OPF over %d sampled states: mean ratio %.4f "
           "(min %.4f, max %.4f)" % (v["n"], v["mean_ratio"], v["min_ratio"],

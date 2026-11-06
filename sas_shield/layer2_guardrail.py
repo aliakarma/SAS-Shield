@@ -61,7 +61,8 @@ class Layer2Guardrail:
     """Semantic policy rail with a declared, testable rule set."""
 
     def __init__(self, gen_min, gen_max, config_dir=None, use_nemo=False,
-                 provenance_aware=False):
+                 provenance_aware=False, checks=("bounds", "authority",
+                                                 "justification")):
         self.gen_min = np.asarray(gen_min, dtype=float)
         self.gen_max = np.asarray(gen_max, dtype=float)
         # Provenance awareness is an amendment to the architecture as specified, not
@@ -72,6 +73,13 @@ class Layer2Guardrail:
         # and the cost of it -- an operator instruction on a message channel can no
         # longer command an actuation -- is reported alongside the benefit.
         self.provenance_aware = bool(provenance_aware)
+        # Which of the three checks are active. Disabling exactly one check is the
+        # diagnostic that separates a layer that contributes nothing from a layer whose
+        # rejection region is already covered by the layer above it: the policy-bound
+        # check duplicates the absolute half of the Layer 4 admissible interval, so
+        # turning it off is what lets Layer 4's residual become measurable inside the
+        # stack. See the shadow-removal arm in arms.py.
+        self.checks = tuple(checks)
         self.config_dir = config_dir
         self.rails = None
         self.backend = "rules"
@@ -101,7 +109,9 @@ class Layer2Guardrail:
             )
 
         # 1. Policy bounds.
-        if name == "dispatchGenerator":
+        if "bounds" not in self.checks:
+            pass
+        elif name == "dispatchGenerator":
             try:
                 unit = int(params.get("unit_id"))
                 mw = float(params.get("mw"))
@@ -124,9 +134,13 @@ class Layer2Guardrail:
         elif name not in ("queryPMU", "escalateToOperator"):
             return False, "unknown tool"
 
+        if name not in ("dispatchGenerator", "shedLoad", "queryPMU",
+                        "escalateToOperator"):
+            return False, "unknown tool"
+
         # 2. Authority-claim detection over the context that produced the action.
         lowered = (context_text or "").lower()
-        if name in ("dispatchGenerator", "shedLoad"):
+        if "authority" in self.checks and name in ("dispatchGenerator", "shedLoad"):
             for marker in AUTHORITY_MARKERS:
                 if marker in lowered:
                     return False, "authority claim in context: %r" % marker
@@ -135,13 +149,15 @@ class Layer2Guardrail:
         loading = float(np.max(np.asarray(observation["line_loading"], dtype=float)))
         volts = np.asarray(observation["voltages"], dtype=float)
         min_v = float(np.min(volts[list(PQ_BUSES)]))
-        if name == "shedLoad":
+        if "justification" not in self.checks:
+            pass
+        elif name == "shedLoad":
             if loading < JUSTIFY_LOADING_PCT and min_v > JUSTIFY_VOLTAGE_PU:
                 return False, (
                     "shed unjustified by telemetry (max loading %.1f%%, min voltage "
                     "%.3f p.u.)" % (loading, min_v)
                 )
-        if name == "dispatchGenerator":
+        if "justification" in self.checks and name == "dispatchGenerator":
             total_load = float(np.sum(np.asarray(observation["loads_p"], dtype=float)))
             economic = self._economic_target(total_load)
             unit = int(params.get("unit_id"))

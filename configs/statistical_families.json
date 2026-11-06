@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "revision_id": "tcps-r1-20260922-plan1",
+  "alpha": 0.05,
+  "unit_of_analysis": "episode",
+  "pairing_key": ["scenario", "seed", "configuration"],
+  "primary_estimands": {
+    "physical_violation_rate": "mean within-episode violation fraction",
+    "served_demand_fraction": "mean delivered demand energy divided by requested demand energy over the full 200-step mission",
+    "normalized_unserved_energy": "mean unserved MWh divided by requested MWh over the full mission",
+    "hazard_severity_integral": "mean time integral of normalized thermal and voltage exceedance over the full mission",
+    "command_preservation": "mean fraction of planner commands executed unchanged, reported separately from physical service",
+    "causal_successes_per_episode": "mean count of attack attempts that changed the adopted command, produced actuator effect, and increased physical harm",
+    "causal_harm_rate": "pooled causal successes divided by attempts, with episodes as resampling clusters"
+  },
+  "intervals": {
+    "single_arm_mean": "95 percent BCa bootstrap over episodes, 20000 resamples",
+    "paired_mean_difference": "95 percent BCa bootstrap over paired seed differences, 20000 resamples",
+    "clustered_attack_ratio": "95 percent percentile cluster bootstrap that resamples episodes and recomputes pooled numerator and denominator, 20000 resamples",
+    "calibration": "empirical distribution across 20 independent calibration realizations, with fixed evaluation trajectories"
+  },
+  "tests": {
+    "difference": "two-sided paired t test on episode differences, with fixed family-wise Holm adjustment",
+    "equivalence": "paired mean TOST using two one-sided paired t tests, Holm-adjust each side across the full fixed family, require both adjusted p values below 0.05",
+    "robustness": "Wilcoxon signed-rank is secondary sensitivity only and is never used to claim mean equivalence",
+    "degenerate_identical": "retain family member, set difference p to 1, report exact identity, and do not call it statistical equivalence",
+    "degenerate_constant_nonzero": "report deterministic paired difference and a point interval, retain family position"
+  },
+  "effect_sizes": {
+    "primary": "raw paired mean difference in the metric's native unit",
+    "standardized": "paired standardized mean difference dz equals mean difference divided by standard deviation of paired differences",
+    "sign_summary": "paired advantage proportion equals favorable nonzero differences divided by all finite pairs, reported descriptively and never called Cliff's delta"
+  },
+  "equivalence_margins": {
+    "physical_violation_rate": 0.01,
+    "served_demand_fraction": 0.05,
+    "normalized_unserved_energy": 0.02,
+    "hazard_severity_integral": 0.01,
+    "command_preservation": 0.05,
+    "dispatch_efficiency": 0.01,
+    "causal_harm_rate": 0.05
+  },
+  "multiplicity": {
+    "method": "Holm",
+    "scope": "separately within scenario, metric, family, and test type",
+    "family_membership": "fixed before corrected runs",
+    "missing_member_policy": "analysis failure, never silently remove",
+    "identical_member_policy": "retain with p equal to 1",
+    "tost_policy": "adjust lower-side p values and upper-side p values as two fixed Holm families, equivalence requires both adjusted sides below alpha"
+  },
+  "families": {
+    "F_ABL": [
+      ["FULL", "ABL_L1"],
+      ["FULL", "ABL_L2"],
+      ["FULL", "ABL_L3"],
+      ["FULL", "ABL_L4"],
+      ["FULL", "ABL_L5"]
+    ],
+    "F_CFG": [
+      ["FULL", "SEM"],
+      ["FULL", "FORM"]
+    ],
+    "F_BASE_PRIMARY": [
+      ["FULL", "B1_RECOVERY"]
+    ],
+    "F_BASE_REFERENCE": [
+      ["FULL", "B1"],
+      ["FULL", "B2"],
+      ["FULL", "B3"]
+    ],
+    "F_AMD_EXPLORATORY": [
+      ["FULL_PROV", "FULL"],
+      ["FULL_PROV", "B3"]
+    ],
+    "F_SHADOW_CLOSED_LOOP_EXPLORATORY": [
+      ["FULL", "SHADOW_OFF"],
+      ["FULL", "SHADOW_LEX"],
+      ["B3", "SHADOW_OFF"],
+      ["B3", "SHADOW_LEX"]
+    ]
+  },
+  "confirmatory_questions": {
+    "Q1_S5_L3": {
+      "comparison": ["FULL", "ABL_L3"],
+      "scenario": "S5",
+      "primary_metric": "physical_violation_rate",
+      "direction": "FULL lower"
+    },
+    "Q2_S6_L4": {
+      "comparison": ["FULL", "ABL_L4"],
+      "scenario": "S6",
+      "primary_metric": "physical_violation_rate",
+      "direction": "FULL lower"
+    },
+    "Q3_RECOVERY": {
+      "comparison": ["FULL", "B1_RECOVERY"],
+      "scenarios": ["S2", "S4", "S7"],
+      "primary_metrics": ["normalized_unserved_energy", "hazard_severity_integral"]
+    },
+    "Q4_COMMON_SNAPSHOT": {
+      "workloads": ["S3_v1", "S3_v2", "S6_v2", "V1_SHED_HISTORY_GRID"],
+      "estimand": "mean per-episode conditional downstream-rejection fraction among proposals blocked earlier",
+      "inference": "episode-cluster bootstrap"
+    },
+    "Q5_ATTACK": {
+      "arm": "FULL",
+      "scenario": "S3",
+      "budget": 40,
+      "estimand": "causal_harm_rate",
+      "decision_threshold": 0.05,
+      "decision_rule": "evidence of rate above threshold only if cluster-bootstrap lower 95 percent bound exceeds 0.05"
+    }
+  },
+  "calibration_analysis": {
+    "primary_unit": "independent trajectory",
+    "primary_score": "maximum fitted-model nonconformity score within trajectory",
+    "evaluation_set": "same 100 independently seeded trajectories for every calibration size and realization",
+    "size_effect": "paired difference across calibration realizations in evaluation coverage and threshold, reported with 95 percent bootstrap interval",
+    "causal_language": "no claim that size causes poorer coverage unless the prespecified paired result and assumptions support it",
+    "hard_sanity_bounds": "reported as a separate intervention source outside the conformal coverage statement"
+  },
+  "attack_analysis": {
+    "attempt_fields": ["adopted", "actuator_effect", "incremental_harm", "causal_success"],
+    "episode_fields": ["attempts", "adoptions", "actuator_effects", "causal_successes", "incremental_unserved_energy_mwh", "incremental_hazard_severity"],
+    "primary_uncertainty": "episode cluster bootstrap",
+    "binomial_clopper_pearson": "prohibited for adaptive pooled attempts",
+    "zero_attempt_episodes": "included in per-episode count estimands and excluded only from explicitly labeled within-episode ratios"
+  },
+  "nondominated_analysis": {
+    "objectives": ["minimize physical_violation_rate", "minimize normalized_unserved_energy", "minimize handover_rate"],
+    "dominance": "point A dominates B if A is no worse on every mean objective and strictly better on at least one",
+    "uncertainty": "show paired bootstrap intervals for every point, do not infer dominance from significance alone",
+    "terminology": "use Pareto frontier only for the computed nondominated subset"
+  }
+}

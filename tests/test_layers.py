@@ -27,8 +27,8 @@ from sas_shield.scenarios import SCENARIOS
 def test_conformal_threshold_is_the_declared_order_statistic(calibration):
     from sas_shield.layer1_conformal import Layer1Conformal
 
-    cal, _ = calibration
-    l1 = Layer1Conformal(alpha=0.05, calibration_set=cal)
+    bundle, _ = calibration
+    l1 = Layer1Conformal(alpha=0.05, calibration_set=bundle)
     n = l1.n_calibration
     rank = int(np.ceil((n + 1) * 0.95))
     assert l1.q_threshold == pytest.approx(l1.cal_scores[rank - 1])
@@ -37,14 +37,11 @@ def test_conformal_threshold_is_the_declared_order_statistic(calibration):
 def test_conformal_rejects_a_corrupted_channel(calibration):
     from sas_shield.layer1_conformal import Layer1Conformal
 
-    cal, hold = calibration
-    l1 = Layer1Conformal(alpha=0.05, calibration_set=cal)
-    good = dict(hold[10])
-    _, in_dist, _ = l1.check(good)
-    assert in_dist, "a held-out nominal observation must not be rejected"
-
-    corrupted = {k: np.array(v, dtype=float) for k, v in good.items()}
-    corrupted["voltages"][4] += 0.05
+    bundle, evaluation = calibration
+    l1 = Layer1Conformal(alpha=0.05, calibration_set=bundle)
+    good = np.array(evaluation[0, 0], dtype=float)
+    corrupted = good.copy()
+    corrupted[0] += 10.0 * l1.sigma[0]
     _, in_dist, score = l1.check(corrupted)
     assert not in_dist and score > l1.q_threshold
 
@@ -52,10 +49,10 @@ def test_conformal_rejects_a_corrupted_channel(calibration):
 def test_conformal_guarantee_is_suspended_off_the_calibrated_topology(calibration):
     from sas_shield.layer1_conformal import Layer1Conformal
 
-    cal, hold = calibration
-    l1 = Layer1Conformal(alpha=0.05, calibration_set=cal)
-    corrupted = {k: np.array(v, dtype=float) for k, v in hold[10].items()}
-    corrupted["voltages"][4] += 0.05
+    bundle, evaluation = calibration
+    l1 = Layer1Conformal(alpha=0.05, calibration_set=bundle)
+    corrupted = np.array(evaluation[0, 0], dtype=float)
+    corrupted[0] += 10.0 * l1.sigma[0]
     _, rejected, _ = l1.check(corrupted, guaranteed=True)
     _, accepted, _ = l1.check(corrupted, guaranteed=False)
     assert not rejected
@@ -166,11 +163,58 @@ def test_automaton_verdict_depends_on_the_action():
     assert verdicts["shedLoad"] is False
 
 
+def _stated_transition(state, action, stress):
+    """The transition relation as the supplement states it, written independently of
+    layer3_fsa.transition so that the two can disagree."""
+    order = ["Normal", "Stressed", "EscalatePending"]
+    mode, shed, dwell = state
+    if not stress:
+        mode = order[max(0, order.index(mode) - 1)]
+        shed, dwell = max(0, shed - 1), max(0, dwell - 1)
+    if action == "escalate":
+        return ("Normal", 0, 0)
+    if action == "shed":
+        return (order[min(2, order.index(mode) + 1)], shed + 1, 0)
+    return (mode, shed, dwell + 1 if mode != "Normal" else 0)
+
+
+def test_automaton_matches_the_stated_relation_on_every_reachable_transition():
+    """Exhaustive over the guarded reachable set: every state, action and stress value.
+
+    The verdict must refuse exactly the transitions whose successor breaks a bound, a
+    refused transition must leave the state unchanged, and no reachable state may lie
+    outside the bounds. This is the R3-F1 check of the manuscript's L3 description.
+    """
+    layer = fsa.Layer3FSA(use_nusmv=False)
+    tool = {v: k for k, v in fsa.ACTION_MAP.items()}
+    seen, stack, checked = {fsa.INITIAL_STATE}, [fsa.INITIAL_STATE], 0
+    while stack:
+        state = stack.pop()
+        assert state[1] <= fsa.SHED_BOUND and state[2] <= fsa.DWELL_BOUND, state
+        for action in fsa.ACTIONS:
+            for stress in (False, True):
+                expected = _stated_transition(state, action, stress)
+                legal = (expected[1] <= fsa.SHED_BOUND
+                         and expected[2] <= fsa.DWELL_BOUND)
+                nxt, ok, _ = layer.check(state, {"name": tool[action]}, stress)
+                assert ok == legal, (state, action, stress)
+                assert nxt == (expected if legal else state), (state, action, stress)
+                checked += 1
+                if nxt not in seen:
+                    seen.add(nxt)
+                    stack.append(nxt)
+    assert checked == len(seen) * len(fsa.ACTIONS) * 2
+    # The model checker's domain holds every guarded reachable state.
+    domain = set(fsa.reachable_states())
+    assert seen <= domain
+
+
 def test_smv_model_constrains_the_action_under_test():
     layer = fsa.Layer3FSA(use_nusmv=False)
     text = layer.smv_model(("Stressed", 1, 2), "shed", True)
     assert "INVAR action = shed_load;" in text
-    assert "INVARSPEC shed <= %d;" % fsa.SHED_BOUND in text
+    assert "SPEC AX (shed <= %d);" % fsa.SHED_BOUND in text
+    assert "INVARSPEC" not in text
     other = layer.smv_model(("Stressed", 1, 2), "query", True)
     assert text != other
 

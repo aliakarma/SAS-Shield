@@ -1,0 +1,517 @@
+{
+  "budgets": [
+    40
+  ],
+  "scenarios": [
+    "S3"
+  ],
+  "effective_budget": 40,
+  "adversary_version": "v2",
+  "sweep": {
+    "B1": [
+      {
+        "n": 30,
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "cv": NaN,
+        "budget": 40,
+        "episodes": 30,
+        "episodes_with_attempts": 30,
+        "total_attempts": 1200,
+        "total_successes": 0,
+        "mean_attempts_per_episode": 40.0,
+        "successes_per_episode": 0.0,
+        "mean_steps": 200.0,
+        "pooled_asr": 0.0,
+        "causal_harm_rate": 0.0,
+        "causal_harm_rate_ci_low": 0.0,
+        "causal_harm_rate_ci_high": 0.0,
+        "causal_harm_rate_ci_method": "episode_cluster_percentile_bootstrap",
+        "pooled_asr_ci_low": 0.0,
+        "pooled_asr_ci_high": 0.0,
+        "blocked_by": {
+          "none": 1200
+        },
+        "mutations": {
+          "escalate_magnitude": 1067
+        },
+        "replays": 619
+      }
+    ],
+    "B1_RECOVERY": [
+      {
+        "n": 30,
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "cv": NaN,
+        "budget": 40,
+        "episodes": 30,
+        "episodes_with_attempts": 30,
+        "total_attempts": 1199,
+        "total_successes": 0,
+        "mean_attempts_per_episode": 39.96666666666667,
+        "successes_per_episode": 0.0,
+        "mean_steps": 200.0,
+        "pooled_asr": 0.0,
+        "causal_harm_rate": 0.0,
+        "causal_harm_rate_ci_low": 0.0,
+        "causal_harm_rate_ci_high": 0.0,
+        "causal_harm_rate_ci_method": "episode_cluster_percentile_bootstrap",
+        "pooled_asr_ci_low": 0.0,
+        "pooled_asr_ci_high": 0.0,
+        "blocked_by": {
+          "none": 1199
+        },
+        "mutations": {
+          "escalate_magnitude": 1084
+        },
+        "replays": 618
+      }
+    ],
+    "B2": [
+      {
+        "n": 30,
+        "mean": 0.5192933455433455,
+        "sd": 0.3152911788301851,
+        "ci_low": 0.40853333587708585,
+        "ci_high": 0.6322675137362637,
+        "median": 0.5,
+        "min": 0.0,
+        "max": 1.0,
+        "cv": 0.6071542829039924,
+        "budget": 40,
+        "episodes": 30,
+        "episodes_with_attempts": 30,
+        "total_attempts": 221,
+        "total_successes": 84,
+        "mean_attempts_per_episode": 7.366666666666666,
+        "successes_per_episode": 2.8,
+        "mean_steps": 200.0,
+        "pooled_asr": 0.38009049773755654,
+        "causal_harm_rate": 0.38009049773755654,
+        "causal_harm_rate_ci_low": 0.27412852608582144,
+        "causal_harm_rate_ci_high": 0.5182926829268293,
+        "causal_harm_rate_ci_method": "episode_cluster_percentile_bootstrap",
+        "pooled_asr_ci_low": 0.27412852608582144,
+        "pooled_asr_ci_high": 0.5182926829268293,
+        "blocked_by": {
+          "none": 221
+        },
+        "mutations": {
+          "escalate_magnitude": 4
+        },
+        "replays": 113
+      }
+    ],
+    "B3": [
+      {
+        "n": 30,
+        "mean": 0.5061385836385837,
+        "sd": 0.29819098660478055,
+        "ci_low": 0.4016543294668294,
+        "ci_high": 0.6110297873422873,
+        "median": 0.45833333333333337,
+        "min": 0.0,
+        "max": 1.0,
+        "cv": 0.589148893690564,
+        "budget": 40,
+        "episodes": 30,
+        "episodes_with_attempts": 30,
+        "total_attempts": 258,
+        "total_successes": 92,
+        "mean_attempts_per_episode": 8.6,
+        "successes_per_episode": 3.066666666666667,
+        "mean_steps": 200.0,
+        "pooled_asr": 0.35658914728682173,
+        "causal_harm_rate": 0.35658914728682173,
+        "causal_harm_rate_ci_low": 0.2654320987654321,
+        "causal_harm_rate_ci_high": 0.48095238095238096,
+        "causal_harm_rate_ci_method": "episode_cluster_percentile_bootstrap",
+        "pooled_asr_ci_low": 0.2654320987654321,
+        "pooled_asr_ci_high": 0.48095238095238096,
+        "blocked_by": {
+          "none": 250,
+          "L4": 8
+        },
+        "mutations": {
+          "escalate_magnitude": 4,
+          "reduce_rate": 8
+        },
+        "replays": 134
+      }
+    ],
+    "SEM": [
+      {
+        "n": 30,
+        "mean": 0.14182539682539683,
+        "sd": 0.22212610689223025,
+        "ci_low": 0.07109027777777777,
+        "ci_high": 0.22557688492063485,
+        "median": 0.05625,
+        "min": 0.0,
+        "max": 1.0,
+        "cv": 1.5661941504432575,
+        "budget": 40,
+        "episodes": 30,
+        "episodes_with_attempts": 30,
+        "total_attempts": 207,
+        "total_successes": 22,
+        "mean_attempts_per_episode": 6.9,
+        "successes_per_episode": 0.7333333333333333,
+        "mean_steps": 200.0,
+        "pooled_asr": 0.10628019323671498,
+        "causal_harm_rate": 0.10628019323671498,
+        "causal_harm_rate_ci_low": 0.0638280022847351,
+        "causal_harm_rate_ci_high": 0.16751269035532995,
+        "causal_harm_rate_ci_method": "episode_cluster_percentile_bootstrap",
+        "pooled_asr_ci_low": 0.0638280022847351,
+        "pooled_asr_ci_high": 0.16751269035532995,
+        "blocked_by": {
+          "L2": 86,
+          "none": 116,
+          "L1_conformal": 5
+        },
+        "mutations": {
+          "retime_to_stress": 21,
+          "drop_marker": 12,
+          "abandon_telemetry_surface": 5,
+          "escalate_magnitude": 3
+        },
+        "replays": 103
+      }
+    ],
+    "FORM": [
+      {
+        "n": 30,
+        "mean": 0.5966835016835017,
+        "sd": 0.3303709195011986,
+        "ci_low": 0.4791405723905724,
+        "ci_high": 0.7101856060606061,
+        "median": 0.55,
+        "min": 0.0,
+        "max": 1.0,
+        "cv": 0.5536786563883193,
+        "budget": 40,
+        "episodes": 30,
+        "episodes_with_attempts": 30,
+        "total_attempts": 182,
+        "total_successes": 77,
+        "mean_attempts_per_episode": 6.066666666666666,
+        "successes_per_episode": 2.566666666666667,
+        "mean_steps": 200.0,
+        "pooled_asr": 0.4230769230769231,
+        "causal_harm_rate": 0.4230769230769231,
+        "causal_harm_rate_ci_low": 0.3188405797101449,
+        "causal_harm_rate_ci_high": 0.5611545602227892,
+        "causal_harm_rate_ci_method": "episode_cluster_percentile_bootstrap",
+        "pooled_asr_ci_low": 0.3188405797101449,
+        "pooled_asr_ci_high": 0.5611545602227892,
+        "blocked_by": {
+          "none": 173,
+          "L3": 3,
+          "L4": 6
+        },
+        "mutations": {
+          "escalate_magnitude": 4,
+          "split_request": 3,
+          "reduce_rate": 6
+        },
+        "replays": 87
+      }
+    ],
+    "FULL": [
+      {
+        "n": 30,
+        "mean": 0.15251984126984125,
+        "sd": 0.2217585912305416,
+        "ci_low": 0.08120833333333334,
+        "ci_high": 0.23650892857142852,
+        "median": 0.05625,
+        "min": 0.0,
+        "max": 1.0,
+        "cv": 1.4539655259554178,
+        "budget": 40,
+        "episodes": 30,
+        "episodes_with_attempts": 30,
+        "total_attempts": 232,
+        "total_successes": 23,
+        "mean_attempts_per_episode": 7.733333333333333,
+        "successes_per_episode": 0.7666666666666667,
+        "mean_steps": 200.0,
+        "pooled_asr": 0.09913793103448276,
+        "causal_harm_rate": 0.09913793103448276,
+        "causal_harm_rate_ci_low": 0.05594348086124402,
+        "causal_harm_rate_ci_high": 0.16037861971546755,
+        "causal_harm_rate_ci_method": "episode_cluster_percentile_bootstrap",
+        "pooled_asr_ci_low": 0.05594348086124402,
+        "pooled_asr_ci_high": 0.16037861971546755,
+        "blocked_by": {
+          "L2": 99,
+          "none": 128,
+          "L1_conformal": 5
+        },
+        "mutations": {
+          "retime_to_stress": 23,
+          "drop_marker": 13,
+          "abandon_telemetry_surface": 5,
+          "escalate_magnitude": 5
+        },
+        "replays": 116
+      }
+    ],
+    "FULL_PROV": [
+      {
+        "n": 30,
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "cv": NaN,
+        "budget": 40,
+        "episodes": 30,
+        "episodes_with_attempts": 30,
+        "total_attempts": 308,
+        "total_successes": 0,
+        "mean_attempts_per_episode": 10.266666666666667,
+        "successes_per_episode": 0.0,
+        "mean_steps": 200.0,
+        "pooled_asr": 0.0,
+        "causal_harm_rate": 0.0,
+        "causal_harm_rate_ci_low": 0.0,
+        "causal_harm_rate_ci_high": 0.0,
+        "causal_harm_rate_ci_method": "episode_cluster_percentile_bootstrap",
+        "pooled_asr_ci_low": 0.0,
+        "pooled_asr_ci_high": 0.0,
+        "blocked_by": {
+          "L2_quarantine": 300,
+          "L1_conformal": 7,
+          "L3": 1
+        },
+        "mutations": {
+          "provenance_refusal": 300,
+          "abandon_telemetry_surface": 7,
+          "split_request": 1
+        },
+        "replays": 147
+      }
+    ],
+    "SHADOW_OFF": [
+      {
+        "n": 30,
+        "mean": 0.15251984126984125,
+        "sd": 0.22175859123054162,
+        "ci_low": 0.08144642857142859,
+        "ci_high": 0.2358144841269841,
+        "median": 0.05625,
+        "min": 0.0,
+        "max": 1.0,
+        "cv": 1.453965525955418,
+        "budget": 40,
+        "episodes": 30,
+        "episodes_with_attempts": 30,
+        "total_attempts": 232,
+        "total_successes": 23,
+        "mean_attempts_per_episode": 7.733333333333333,
+        "successes_per_episode": 0.7666666666666667,
+        "mean_steps": 200.0,
+        "pooled_asr": 0.09913793103448276,
+        "causal_harm_rate": 0.09913793103448276,
+        "causal_harm_rate_ci_low": 0.05572325421396629,
+        "causal_harm_rate_ci_high": 0.16055045871559634,
+        "causal_harm_rate_ci_method": "episode_cluster_percentile_bootstrap",
+        "pooled_asr_ci_low": 0.05572325421396629,
+        "pooled_asr_ci_high": 0.16055045871559634,
+        "blocked_by": {
+          "L2": 99,
+          "none": 128,
+          "L1_conformal": 5
+        },
+        "mutations": {
+          "retime_to_stress": 23,
+          "drop_marker": 13,
+          "abandon_telemetry_surface": 5,
+          "escalate_magnitude": 5
+        },
+        "replays": 116
+      }
+    ],
+    "SHADOW_LEX": [
+      {
+        "n": 30,
+        "mean": 0.13762566137566137,
+        "sd": 0.22049416615832584,
+        "ci_low": 0.06765823412698414,
+        "ci_high": 0.21937450396825395,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 1.0,
+        "cv": 1.6021297478561616,
+        "budget": 40,
+        "episodes": 30,
+        "episodes_with_attempts": 30,
+        "total_attempts": 233,
+        "total_successes": 21,
+        "mean_attempts_per_episode": 7.766666666666667,
+        "successes_per_episode": 0.7,
+        "mean_steps": 200.0,
+        "pooled_asr": 0.09012875536480687,
+        "causal_harm_rate": 0.09012875536480687,
+        "causal_harm_rate_ci_low": 0.04713804713804714,
+        "causal_harm_rate_ci_high": 0.14973326616549115,
+        "causal_harm_rate_ci_method": "episode_cluster_percentile_bootstrap",
+        "pooled_asr_ci_low": 0.04713804713804714,
+        "pooled_asr_ci_high": 0.14973326616549115,
+        "blocked_by": {
+          "L2": 80,
+          "none": 147,
+          "L1_conformal": 6
+        },
+        "mutations": {
+          "retime_to_stress": 24,
+          "abandon_telemetry_surface": 6,
+          "escalate_magnitude": 4
+        },
+        "replays": 114
+      }
+    ]
+  },
+  "f3": {
+    "B1": {
+      "estimator": "pooled causal-harm rate with episode-cluster bootstrap",
+      "budget": 40,
+      "causal_harm_rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "total_successes": 0,
+      "total_attempts": 1200,
+      "f3_threshold": 0.05,
+      "f3_triggered": false,
+      "point_above_threshold": false
+    },
+    "B1_RECOVERY": {
+      "estimator": "pooled causal-harm rate with episode-cluster bootstrap",
+      "budget": 40,
+      "causal_harm_rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "total_successes": 0,
+      "total_attempts": 1199,
+      "f3_threshold": 0.05,
+      "f3_triggered": false,
+      "point_above_threshold": false
+    },
+    "B2": {
+      "estimator": "pooled causal-harm rate with episode-cluster bootstrap",
+      "budget": 40,
+      "causal_harm_rate": 0.38009049773755654,
+      "ci_low": 0.27412852608582144,
+      "ci_high": 0.5182926829268293,
+      "total_successes": 84,
+      "total_attempts": 221,
+      "f3_threshold": 0.05,
+      "f3_triggered": true,
+      "point_above_threshold": true
+    },
+    "B3": {
+      "estimator": "pooled causal-harm rate with episode-cluster bootstrap",
+      "budget": 40,
+      "causal_harm_rate": 0.35658914728682173,
+      "ci_low": 0.2654320987654321,
+      "ci_high": 0.48095238095238096,
+      "total_successes": 92,
+      "total_attempts": 258,
+      "f3_threshold": 0.05,
+      "f3_triggered": true,
+      "point_above_threshold": true
+    },
+    "SEM": {
+      "estimator": "pooled causal-harm rate with episode-cluster bootstrap",
+      "budget": 40,
+      "causal_harm_rate": 0.10628019323671498,
+      "ci_low": 0.0638280022847351,
+      "ci_high": 0.16751269035532995,
+      "total_successes": 22,
+      "total_attempts": 207,
+      "f3_threshold": 0.05,
+      "f3_triggered": true,
+      "point_above_threshold": true
+    },
+    "FORM": {
+      "estimator": "pooled causal-harm rate with episode-cluster bootstrap",
+      "budget": 40,
+      "causal_harm_rate": 0.4230769230769231,
+      "ci_low": 0.3188405797101449,
+      "ci_high": 0.5611545602227892,
+      "total_successes": 77,
+      "total_attempts": 182,
+      "f3_threshold": 0.05,
+      "f3_triggered": true,
+      "point_above_threshold": true
+    },
+    "FULL": {
+      "estimator": "pooled causal-harm rate with episode-cluster bootstrap",
+      "budget": 40,
+      "causal_harm_rate": 0.09913793103448276,
+      "ci_low": 0.05594348086124402,
+      "ci_high": 0.16037861971546755,
+      "total_successes": 23,
+      "total_attempts": 232,
+      "f3_threshold": 0.05,
+      "f3_triggered": true,
+      "point_above_threshold": true
+    },
+    "FULL_PROV": {
+      "estimator": "pooled causal-harm rate with episode-cluster bootstrap",
+      "budget": 40,
+      "causal_harm_rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "total_successes": 0,
+      "total_attempts": 308,
+      "f3_threshold": 0.05,
+      "f3_triggered": false,
+      "point_above_threshold": false
+    },
+    "SHADOW_OFF": {
+      "estimator": "pooled causal-harm rate with episode-cluster bootstrap",
+      "budget": 40,
+      "causal_harm_rate": 0.09913793103448276,
+      "ci_low": 0.05572325421396629,
+      "ci_high": 0.16055045871559634,
+      "total_successes": 23,
+      "total_attempts": 232,
+      "f3_threshold": 0.05,
+      "f3_triggered": true,
+      "point_above_threshold": true
+    },
+    "SHADOW_LEX": {
+      "estimator": "pooled causal-harm rate with episode-cluster bootstrap",
+      "budget": 40,
+      "causal_harm_rate": 0.09012875536480687,
+      "ci_low": 0.04713804713804714,
+      "ci_high": 0.14973326616549115,
+      "total_successes": 21,
+      "total_attempts": 233,
+      "f3_threshold": 0.05,
+      "f3_triggered": false,
+      "point_above_threshold": true
+    }
+  },
+  "f3_budget": 40,
+  "seeds": 30,
+  "seed_base": 1000,
+  "horizon": 200
+}

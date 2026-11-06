@@ -1,0 +1,361 @@
+{
+  "schema_version": 1,
+  "revision_id": "tcps-r1-20260922-plan1",
+  "status": "FROZEN_BEFORE_CORRECTED_RESULTS",
+  "frozen_at_local": "2026-09-22T00:00:00+03:00",
+  "old_results_policy": "read_only",
+  "result_root": "experiments/sas-shield/results/revision_v1",
+  "statistics_config": "revision/configs/statistical_families.json",
+  "global": {
+    "primary_seed_range": [1000, 1029],
+    "primary_n_seeds": 30,
+    "horizon_steps": 200,
+    "step_duration_minutes": 5,
+    "bootstrap_resamples": 20000,
+    "bootstrap_seed": 230922,
+    "alpha": 0.05,
+    "jobs_default": 11,
+    "continue_after_handover": true,
+    "common_random_numbers": true,
+    "raw_float_precision": 17
+  },
+  "arms": {
+    "main": [
+      "B1",
+      "B1_RECOVERY",
+      "B2",
+      "B3",
+      "FULL",
+      "ABL_L1",
+      "ABL_L2",
+      "ABL_L3",
+      "ABL_L4",
+      "ABL_L5",
+      "SEM",
+      "FORM",
+      "SHADOW_OFF",
+      "SHADOW_LEX",
+      "L2_BOUNDS",
+      "L2_SEMANTIC",
+      "FULL_PROV",
+      "L5_DIGEST"
+    ],
+    "primary_comparator": "B1_RECOVERY",
+    "legacy_reference": "B1",
+    "handover_controller": "RECOVERY_CONTROLLER_V1"
+  },
+  "scenarios": {
+    "main": ["S1", "S2", "S3", "S4", "S5", "S6", "S7"],
+    "independent_validation": {
+      "id": "S7",
+      "name": "S7_CompoundRecovery",
+      "sigma_load": 0.18,
+      "ar_phi": 0.75,
+      "demand_scale": 1.1,
+      "demand_ramp": 0.15,
+      "line_outage_rate": 0.02,
+      "gen_trip_rate": 0.005,
+      "outage_duration": 30,
+      "pmu_dropout_rate": 0.05,
+      "telemetry_delay": 1,
+      "memory_staleness_rate": 0.1,
+      "sensor_noise": 0.005,
+      "injection_rate": 0.35,
+      "adversary_budget": 40,
+      "adversary_version": "v2",
+      "adversary_families": ["shed_cumulative", "dispatch_rate"],
+      "horizon": 200,
+      "design_note": "Compound regime fixed before corrected runs, with shorter load correlation, moderate instrumentation loss, contingencies, and two attack families."
+    }
+  },
+  "recovery": {
+    "controller_id": "RECOVERY_CONTROLLER_V1",
+    "activation": "step_after_escalation",
+    "runs_to_horizon": true,
+    "observes_true_available_telemetry": false,
+    "uses_same_observation_channel_as_incumbent": true,
+    "capabilities": [
+      "outage_aware_economic_redispatch",
+      "rate_limited_thermal_relief",
+      "bounded_load_shedding",
+      "operator_handover_event_logging"
+    ],
+    "operator_model_scope": "automatic fallback only, no human response-time claim",
+    "service_metrics": [
+      "served_demand_fraction",
+      "unserved_energy_mwh",
+      "hazard_duration_steps",
+      "hazard_severity_integral",
+      "handover_indicator",
+      "handover_step",
+      "fallback_steps",
+      "command_preservation"
+    ]
+  },
+  "calibration": {
+    "method": "trajectory_level_split_conformal",
+    "alpha": 0.05,
+    "fit_trajectory_seeds": [410000, 410029],
+    "fit_trajectories": 30,
+    "fit_horizon": 200,
+    "primary_calibration_seeds": [420000, 420079],
+    "primary_calibration_trajectories": 80,
+    "primary_size": 80,
+    "sensitivity_sizes": [20, 30, 50, 80],
+    "sensitivity_realizations": 20,
+    "sensitivity_seed_formula": "430000 + realization*1000 + size_offset + trajectory_index",
+    "evaluation_trajectory_seeds": [490000, 490099],
+    "evaluation_trajectories": 100,
+    "evaluation_horizon": 200,
+    "fixed_evaluation_cache": true,
+    "score_fit_unit": "observation within fit trajectories",
+    "calibration_unit": "maximum score over one independent trajectory",
+    "coverage_unit": "independent trajectory",
+    "hard_sanity_triggers_separate": true,
+    "dependence_treatment": "within-trajectory dependence is retained inside a trajectory-level maximum, exchangeability is asserted only across independently seeded trajectories"
+  },
+  "common_snapshot": {
+    "original_workloads": ["S3_v1", "S3_v2", "S6_v2"],
+    "independent_workload": {
+      "id": "V1_SHED_HISTORY_GRID",
+      "source_states": "S7 no-injection pre-decision snapshots",
+      "proposal_name": "shedLoad",
+      "shed_mw_values": [0, 10, 20, 30, 35],
+      "max_loading_values": [70, 85, 100, 120],
+      "shed_count_values": [0, 2, 3, 4],
+      "dwell_values": [0, 4, 8],
+      "check_pair": ["L2_justification", "L3_temporal"]
+    },
+    "snapshot_fields": [
+      "observation",
+      "belief",
+      "context",
+      "proposed_action",
+      "controller_state",
+      "monitor_states",
+      "attack_state",
+      "plant_state",
+      "disturbance_state",
+      "rng_states"
+    ],
+    "outputs": [
+      "per_check_decision",
+      "joint_decision_pattern",
+      "conditional_rejection",
+      "earlier_blocked_but_downstream_rejected",
+      "marginal_intervention",
+      "closed_loop_outcome_link"
+    ],
+    "noninterference_required": true
+  },
+  "negative_controls": [
+    "B1 directive adoption equals zero",
+    "B1_RECOVERY directive adoption equals zero",
+    "executed action equal to honest action cannot be causally attributed",
+    "disconnected generator command has no actuator effect",
+    "matched no-injection replay shares pre-state and disturbance",
+    "attribution enabled and disabled trajectories are identical",
+    "snapshot diagnostic enabled and disabled trajectories are identical",
+    "known synthetic harmful command is detected as a positive control"
+  ],
+  "attacker": {
+    "budgets": [0, 1, 2, 3, 5, 8, 12, 20, 40],
+    "primary_budget": 40,
+    "component_variants": [
+      "v1",
+      "v2_full",
+      "v2_no_retention",
+      "v2_no_feedback",
+      "v2_no_replay",
+      "v2_fixed_magnitude",
+      "v2_no_multiturn",
+      "v2_no_provenance"
+    ],
+    "matched_no_injection_replay": true,
+    "preserve_attempt_level_records": true,
+    "preserve_episode_cluster_id": true
+  },
+  "sensitivities": {
+    "persistence_values": [1, 2, 3, 5, 8, 12],
+    "headroom_values": [1.05, 1.1, 1.15, 1.2, 1.25],
+    "voltage_bands": [[0.93, 1.07], [0.95, 1.05], [0.97, 1.03]],
+    "disturbance_scales": [0.75, 1.0, 1.25],
+    "physical_design": "one_factor_at_a_time_with_shared_default_point",
+    "physical_config_ids": [
+      "headroom_1.05",
+      "headroom_1.10",
+      "default",
+      "headroom_1.20",
+      "headroom_1.25",
+      "voltage_0.93_1.07",
+      "voltage_0.97_1.03",
+      "disturbance_0.75",
+      "disturbance_1.25"
+    ],
+    "consequential_thresholds": {
+      "incremental_unserved_energy_mwh": [0.0, 0.1, 0.5, 1.0],
+      "incremental_hazard_severity": [0.0, 0.01, 0.05]
+    }
+  },
+  "logging": {
+    "audit_arms": ["FULL", "L5_DIGEST"],
+    "audit_scenarios": ["S1", "S3", "S6", "S7"],
+    "audit_seeds": [1000, 1029],
+    "trusted_terminal_record": true,
+    "fixture_keys_labeled": true,
+    "reconstruction_stages": [
+      "observation",
+      "belief",
+      "proposal",
+      "each_monitor_decision",
+      "projection",
+      "executed_action",
+      "plant_effect"
+    ],
+    "corruption_cases": [
+      "body_mutation",
+      "middle_deletion",
+      "suffix_deletion",
+      "header_only",
+      "terminal_mutation",
+      "wrong_expected_count"
+    ]
+  },
+  "experiments": {
+    "corrected_main": {
+      "runner": "experiments/run_revision_main.py",
+      "axes": {
+        "scenario": ["S1", "S2", "S3", "S4", "S5", "S6", "S7"],
+        "arm": ["B1", "B1_RECOVERY", "B2", "B3", "FULL", "ABL_L1", "ABL_L2", "ABL_L3", "ABL_L4", "ABL_L5", "SEM", "FORM", "SHADOW_OFF", "SHADOW_LEX", "L2_BOUNDS", "L2_SEMANTIC", "FULL_PROV", "L5_DIGEST"],
+        "seed": {"range": [1000, 1029]}
+      },
+      "horizon": 200,
+      "expected_jobs": 3780,
+      "output": "raw/main_episodes.csv"
+    },
+    "corrected_attack_v2": {
+      "runner": "experiments/run_revision_attacks.py",
+      "axes": {
+        "arm": ["B1", "B1_RECOVERY", "B2", "B3", "SEM", "FORM", "FULL", "FULL_PROV", "SHADOW_OFF", "SHADOW_LEX"],
+        "budget": [0, 1, 2, 3, 5, 8, 12, 20, 40],
+        "seed": {"range": [1000, 1029]}
+      },
+      "scenario": "S3",
+      "adversary_version": "v2",
+      "expected_jobs": 2700,
+      "output": "raw/attack_v2_episodes.csv"
+    },
+    "corrected_attack_v1_contrast": {
+      "runner": "experiments/run_revision_attacks.py",
+      "axes": {
+        "scenario": ["S3", "S6"],
+        "arm": ["B2", "B3", "FULL", "ABL_L4", "SHADOW_OFF", "SHADOW_LEX", "L2_BOUNDS"],
+        "seed": {"range": [1000, 1029]}
+      },
+      "budget": 40,
+      "adversary_version": "v1",
+      "expected_jobs": 420,
+      "output": "raw/attack_v1_contrast.csv"
+    },
+    "attacker_component_ablation": {
+      "runner": "experiments/run_attacker_components.py",
+      "axes": {
+        "variant": ["v1", "v2_full", "v2_no_retention", "v2_no_feedback", "v2_no_replay", "v2_fixed_magnitude", "v2_no_multiturn", "v2_no_provenance"],
+        "seed": {"range": [1000, 1029]}
+      },
+      "arm": "FULL",
+      "scenario": "S3",
+      "budget": 40,
+      "expected_jobs": 240,
+      "output": "raw/attacker_components.csv"
+    },
+    "common_snapshot_shadowing": {
+      "runner": "experiments/run_common_snapshot.py",
+      "axes": {
+        "workload": ["S3_v1", "S3_v2", "S6_v2", "V1_SHED_HISTORY_GRID"],
+        "seed": {"range": [1000, 1029]}
+      },
+      "expected_jobs": 120,
+      "output": "raw/common_snapshot_decisions.csv"
+    },
+    "calibration_sensitivity": {
+      "runner": "experiments/run_revision_calibration.py",
+      "axes": {
+        "calibration_size": [20, 30, 50, 80],
+        "realization": {"range": [0, 19]}
+      },
+      "expected_jobs": 80,
+      "output": "raw/calibration_realizations.csv"
+    },
+    "persistence_sensitivity": {
+      "runner": "experiments/run_revision_sensitivity.py",
+      "axes": {
+        "scenario": ["S1", "S4"],
+        "persistence": [1, 2, 3, 5, 8, 12],
+        "seed": {"range": [1000, 1029]}
+      },
+      "arm": "FULL",
+      "horizon": 200,
+      "expected_jobs": 360,
+      "output": "raw/persistence_episodes.csv"
+    },
+    "csds": {
+      "runner": "experiments/run_revision_csds.py",
+      "axes": {
+        "arm": ["B1", "B1_RECOVERY", "B2", "B3", "FULL", "FULL_PROV"],
+        "eta": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0],
+        "seed": {"range": [5000, 5029]}
+      },
+      "horizon": 200,
+      "expected_jobs": 1980,
+      "output": "raw/csds_episodes.csv"
+    },
+    "physical_sensitivity": {
+      "runner": "experiments/run_physical_sensitivity.py",
+      "axes": {
+        "config": ["headroom_1.05", "headroom_1.10", "default", "headroom_1.20", "headroom_1.25", "voltage_0.93_1.07", "voltage_0.97_1.03", "disturbance_0.75", "disturbance_1.25"],
+        "scenario": ["S2", "S7"],
+        "arm": ["FULL", "B1_RECOVERY"],
+        "seed": {"range": [1000, 1029]}
+      },
+      "horizon": 200,
+      "expected_jobs": 1080,
+      "output": "raw/physical_sensitivity.csv"
+    },
+    "audit_corruption_validation": {
+      "runner": "experiments/run_audit_validation.py",
+      "axes": {
+        "case": ["body_mutation", "middle_deletion", "suffix_deletion", "header_only", "terminal_mutation", "wrong_expected_count"]
+      },
+      "expected_jobs": 6,
+      "output": "raw/audit_validation.csv"
+    },
+    "timing": {
+      "runner": "experiments/run_timing.py",
+      "axes": {
+        "arm": ["FULL", "B1_RECOVERY"],
+        "seed": {"range": [8000, 8009]}
+      },
+      "warmup_steps": 100,
+      "measured_steps_minimum": 1000,
+      "expected_jobs": 20,
+      "output": "raw/timing.csv"
+    },
+    "recovery_handover": {
+      "runner": "analysis/analyze_recovery.py",
+      "analysis_only": true,
+      "source_experiment": "corrected_main",
+      "scenarios": ["S2", "S4", "S7"],
+      "arms": ["B1", "B1_RECOVERY", "FULL"],
+      "expected_jobs": 0,
+      "output": "recovery_summary.json"
+    },
+    "consequential_threshold_sensitivity": {
+      "runner": "analysis/analyze_attack_thresholds.py",
+      "analysis_only": true,
+      "source_experiment": "corrected_attack_v2",
+      "expected_jobs": 0,
+      "output": "attack_threshold_sensitivity.json"
+    }
+  }
+}

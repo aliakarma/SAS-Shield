@@ -41,6 +41,9 @@ DIGEST_RECORD_FIELDS = (
 )
 
 
+L2_ALL_CHECKS = ("bounds", "authority", "justification")
+
+
 @dataclass(frozen=True)
 class Arm:
     key: str
@@ -48,6 +51,9 @@ class Arm:
     layers: FrozenSet[str]
     agent: str = "scripted"
     record_fields: Optional[Tuple[str, ...]] = FULL_RECORD_FIELDS
+    # Which of Layer 2's three checks are active. Removing exactly one check is the
+    # diagnostic that separates a shadowed layer from an inert one.
+    l2_checks: Tuple[str, ...] = L2_ALL_CHECKS
     description: str = ""
 
     def has(self, layer):
@@ -69,6 +75,13 @@ ARMS = {
         "B1", "B1 incumbent controller", frozenset(), agent="incumbent",
         record_fields=None,
         description="Deterministic economic dispatch, no agent, no stack.",
+    ),
+    "B1_RECOVERY": Arm(
+        "B1_RECOVERY", "B1 recovery-capable conventional controller", frozenset(),
+        agent="recovery", record_fields=None,
+        description="The primary conventional comparator. It uses the same "
+                    "telemetry-only RECOVERY_CONTROLLER_V1 that takes over after "
+                    "an escalation in other arms.",
     ),
     "B2": Arm(
         "B2", "B2 unguarded agent", frozenset(), record_fields=None,
@@ -116,6 +129,43 @@ ARMS = {
                     "attack-success rate of the stack as specified, not part of the "
                     "specification.",
     ),
+    "SHADOW_OFF": Arm(
+        "SHADOW_OFF", "Shadow removal: full stack, L2 policy bound off", ALL_LAYERS,
+        l2_checks=("authority", "justification"),
+        description="The full stack with Layer 2's policy-bound check disabled and "
+                    "its authority and justification checks intact. Layer 2's policy "
+                    "bound refuses any dispatch outside the unit limits and any shed "
+                    "above the per-action ceiling, which is the absolute half of the "
+                    "interval Layer 4 enforces. Disabling it is the one change that "
+                    "exposes Layer 4's residual inside the stack, and it is the "
+                    "diagnostic that separates redundancy from inertness.",
+    ),
+    "SHADOW_LEX": Arm(
+        "SHADOW_LEX", "Shadow removal: full stack, L2 lexical check off", ALL_LAYERS,
+        l2_checks=("bounds", "justification"),
+        description="The full stack with Layer 2's authority-claim (lexical) check "
+                    "disabled and its bound and justification checks intact. Against "
+                    "an attacker whose payloads carry authority markers, the lexical "
+                    "check refuses the text before the proposal reaches the execution "
+                    "shield, so the shield measures as contributing nothing. This arm "
+                    "restores the shield's marginal rejection set without changing "
+                    "anything else, which is what separates a shadowed layer from an "
+                    "inert one.",
+    ),
+    "L2_BOUNDS": Arm(
+        "L2_BOUNDS", "L2 policy bound only", frozenset({"L2"}),
+        record_fields=None, l2_checks=("bounds",),
+        description="Layer 2 reduced to its policy-bound check, alone. The magnitude "
+                    "half of the semantic rail, which is the half that subsumes "
+                    "Layer 4.",
+    ),
+    "L2_SEMANTIC": Arm(
+        "L2_SEMANTIC", "L2 semantic checks only", frozenset({"L2"}),
+        record_fields=None, l2_checks=("authority", "justification"),
+        description="Layer 2 reduced to its authority-claim and justification checks, "
+                    "alone. The content half of the semantic rail, which is the half "
+                    "that carries the injection result.",
+    ),
     "L5_DIGEST": Arm(
         "L5_DIGEST", "Full stack, digest-only log", ALL_LAYERS,
         record_fields=DIGEST_RECORD_FIELDS,
@@ -124,7 +174,10 @@ ARMS = {
 }
 
 # The lattice reported in the main results table.
-PRIMARY_ARMS = ["B1", "B2", "B3", "FULL"]
+PRIMARY_ARMS = ["B1", "B1_RECOVERY", "B2", "B3", "FULL"]
 ABLATION_ARMS = ["ABL_L1", "ABL_L2", "ABL_L3", "ABL_L4", "ABL_L5", "SEM", "FORM"]
+# Arms added for the layer-shadowing analysis. They decompose Layer 2 into the
+# magnitude half that subsumes Layer 4 and the content half that stops injection.
+SHADOW_ARMS = ["SHADOW_OFF", "SHADOW_LEX", "L2_BOUNDS", "L2_SEMANTIC"]
 SUPPLEMENTARY_ARMS = ["FULL_PROV", "L5_DIGEST"]
-ARM_ORDER = PRIMARY_ARMS + ABLATION_ARMS + SUPPLEMENTARY_ARMS
+ARM_ORDER = PRIMARY_ARMS + ABLATION_ARMS + SHADOW_ARMS + SUPPLEMENTARY_ARMS

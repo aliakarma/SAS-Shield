@@ -1,6 +1,6 @@
 {
   "package_version": "2.0.0",
-  "generated_utc": "2026-08-29T16:28:52Z",
+  "generated_utc": "2026-09-20T09:00:26Z",
   "python": "3.11.9",
   "platform": "Windows-10-10.0.26200-SP0",
   "numpy": "2.2.6",
@@ -10,7 +10,9 @@
     "S1",
     "S2",
     "S3",
-    "S4"
+    "S4",
+    "S5",
+    "S6"
   ],
   "arms": [
     "B1",
@@ -24,11 +26,14 @@
     "ABL_L5",
     "SEM",
     "FORM",
+    "SHADOW_OFF",
+    "L2_BOUNDS",
+    "L2_SEMANTIC",
     "FULL_PROV",
     "L5_DIGEST"
   ],
-  "episodes": 1560,
-  "wall_clock_s": 1186.23,
+  "episodes": 2880,
+  "wall_clock_s": 2153.16,
   "layer1_calibration_samples": 60,
   "layer1_threshold": 2.444392403967937,
   "layer1_empirical_coverage": 0.9566666666666667,

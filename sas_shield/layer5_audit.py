@@ -20,7 +20,9 @@ would be an assertion rather than a measurement.
 *Honest verification.* ``verify_log_integrity`` returns ``False`` for a missing log.
 The earlier implementation returned ``True``, which is the answer it gave for every
 committed run, because the runner deleted each audit trail immediately after writing
-it. Logs are now retained under ``results/audit/``.
+it. A log is now kept at its path whenever ``retain`` is set. The corruption cases the
+paper reports are validated by ``experiments/run_audit_validation.py`` against a signed
+fixture trail it writes to a temporary directory.
 """
 
 import hashlib

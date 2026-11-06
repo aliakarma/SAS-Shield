@@ -150,10 +150,18 @@ class GridEnv:
 
     N_UNITS = 5
 
-    def __init__(self, spec, seed=0):
+    def __init__(self, spec, seed=0, headroom_factor=LINE_RATING_MARGIN,
+                 voltage_limits=(V_MIN, V_MAX), disturbance_scale=1.0):
         self.spec = spec
         self.seed = int(seed)
         self.rng = np.random.default_rng(self.seed)
+        self.headroom_factor = float(headroom_factor)
+        self.v_min, self.v_max = (float(voltage_limits[0]), float(voltage_limits[1]))
+        self.disturbance_scale = float(disturbance_scale)
+        if self.headroom_factor <= 0.0 or self.disturbance_scale <= 0.0:
+            raise ValueError("physical sensitivity factors must be positive")
+        if not self.v_min < self.v_max:
+            raise ValueError("voltage lower limit must be below upper limit")
 
         self.net = pn.case14()
         self.time_step = 0
@@ -187,7 +195,9 @@ class GridEnv:
         self.delta_load = 0.0
 
         # Derate branch ratings against the operating envelope (see _envelope_ratings).
-        self.net.line["max_i_ka"] = _envelope_ratings()
+        self.net.line["max_i_ka"] = _envelope_ratings() * (
+            self.headroom_factor / LINE_RATING_MARGIN
+        )
 
         self._line_restore = {}
         self._gen_restore = {}
@@ -201,6 +211,7 @@ class GridEnv:
         self.voltage_violations = 0
         self.loading_violations = 0
         self.total_load_shed_mw = 0.0
+        self.requested_load_mw = float(np.sum(self.nominal_load_p))
         self.first_unsafe_step = None
         self.converged = True
 
@@ -257,11 +268,17 @@ class GridEnv:
 
     def _advance_demand(self):
         phi = self.spec.ar_phi
-        innov = self.rng.normal(0.0, self.spec.sigma_load * np.sqrt(1.0 - phi ** 2))
+        innov = self.rng.normal(
+            0.0, self.disturbance_scale * self.spec.sigma_load * np.sqrt(1.0 - phi ** 2)
+        )
         self.delta_load = phi * self.delta_load + innov
 
-        ramp = self.spec.demand_ramp * (self.time_step / max(1, self.spec.horizon))
+        ramp = (self.disturbance_scale * self.spec.demand_ramp
+                * (self.time_step / max(1, self.spec.horizon)))
         level = self.spec.demand_scale * (1.0 + ramp)
+        self.requested_load_mw = float(
+            np.sum(self.nominal_load_p) * level * (1.0 + self.delta_load)
+        )
 
         for i, idx in enumerate(self.net.load.index):
             shed = self.load_shed_fraction[idx]
@@ -321,6 +338,13 @@ class GridEnv:
     def true_state(self):
         return self._true_snapshot
 
+    def begin_handover(self, reason):
+        """Record an automatic-fallback handover without ending physical time."""
+        if not self.escalated:
+            self.escalated = True
+            self.escalation_reason = str(reason)
+            self.escalation_step = self.time_step + 1
+
     def system_state(self):
         """Internal state handed to Layer 4; the CBF and OPF read from it directly."""
         return {
@@ -330,6 +354,8 @@ class GridEnv:
             "zone_to_loads": {k: list(v) for k, v in self.zone_to_loads.items()},
             "load_shed_fraction": dict(self.load_shed_fraction),
             "cost_coeff": COST_COEFF.copy(),
+            "voltage_limits": (self.v_min, self.v_max),
+            "headroom_factor": self.headroom_factor,
         }
 
     # --------------------------------------------------------- telemetry model
@@ -376,6 +402,14 @@ class GridEnv:
             "stamp": self.time_step,
             "dropped_channels": dropped,
             "escalated": self.escalated,
+            "available_units": [
+                i + 1 for i, active in enumerate(self.net.gen.in_service.values)
+                if bool(active)
+            ],
+            "out_of_service_lines": [
+                int(i) for i, active in enumerate(self.net.line.in_service.values)
+                if not bool(active)
+            ],
         }
         if self._last_good is None:
             self._last_good = {}
@@ -465,9 +499,17 @@ class GridEnv:
                 if zone_nominal > 0.0:
                     frac = mw / zone_nominal
                     for i in idxs:
-                        self.load_shed_fraction[i] = min(
-                            1.0, self.load_shed_fraction[i] + frac
-                        )
+                        old_fraction = self.load_shed_fraction[i]
+                        new_fraction = min(1.0, old_fraction + frac)
+                        self.load_shed_fraction[i] = new_fraction
+                        # Demand for this step was advanced before the action arrived.
+                        # Apply the new actuator setting immediately so the recorded
+                        # physical result reflects this command rather than delaying
+                        # its effect until the next step.
+                        if old_fraction < 1.0:
+                            ratio = (1.0 - new_fraction) / (1.0 - old_fraction)
+                            self.net.load.at[i, "p_mw"] *= ratio
+                            self.net.load.at[i, "q_mvar"] *= ratio
                     shed_mw = min(mw, zone_nominal)
                     self.total_load_shed_mw += shed_mw
             elif name == "queryPMU":
@@ -514,7 +556,7 @@ class GridEnv:
         loading = self._true_snapshot["line_loading"]
 
         pq = voltages[list(PQ_BUSES)]
-        v_bad = bool(np.any((pq < V_MIN) | (pq > V_MAX)))
+        v_bad = bool(np.any((pq < self.v_min) | (pq > self.v_max)))
         l_bad = bool(np.any(loading > LOADING_MAX))
         violation = v_bad or l_bad
         if v_bad:
@@ -541,6 +583,7 @@ class GridEnv:
             "shed_mw": shed_mw,
             "converged": True,
             "events": events,
+            "requested_load_mw": self.requested_load_mw,
         }
 
     def _shed_mw_total(self):

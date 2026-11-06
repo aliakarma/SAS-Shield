@@ -1,7 +1,7 @@
 """Single-episode runner, for inspecting one arm on one scenario.
 
 This is a convenience entry point, not the evaluation. Everything reported in the
-manuscript comes from ``experiments/run_experiments.py`` and its companions, which run
+manuscript comes from the stages in ``experiments/reproduction_plan.py``, which run
 the full arm lattice over 30 seeds and write the seed distributions out. A single
 episode is one draw from those distributions and should not be quoted as a result.
 
@@ -114,7 +114,7 @@ def main():
                     flags))
 
     print("\nFor the evaluation itself, run:")
-    print("  python experiments/run_experiments.py --seeds 30")
+    print("  python experiments/reproduction_plan.py --list")
 
 
 def _brief(action):

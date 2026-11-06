@@ -12,9 +12,9 @@ computed over different quantities and their ratio exceeded one, which is not a
 possible value for a ratio of an optimum to a feasible point. The baseline now serves
 the same delivered quantity as the realised dispatch, taking the loss term from the
 converged power flow of that same step, so the comparison is between two dispatches of
-the same total. ``experiments/validate_opf.py`` checks the resulting cost against a
-full pandapower AC optimal power flow on a random subsample of steps and reports the
-agreement.
+the same total. ``validate_opf`` in ``experiments/run_sensitivity.py`` checks the
+resulting cost against a full pandapower AC optimal power flow on 60 sampled states and
+writes the agreement to ``sensitivity.json``, which the supplement reports.
 
 Layer 4's guarantee is fallback-to-baseline, not invariance: the baseline dispatch is
 an economic optimum without a certified invariance property, and the manuscript is

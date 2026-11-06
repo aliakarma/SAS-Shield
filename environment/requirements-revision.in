@@ -1,0 +1,16 @@
+# Direct runtime and validation dependencies for tcps-r1-20260922-plan1.
+# Final results must use these exact direct versions or record an amended plan.
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.13.0
+pandapower==3.5.4
+cvxpy==1.9.2
+osqp==1.1.3
+clarabel==0.11.1
+scs==3.2.11
+cryptography==50.0.1
+PyYAML==6.0.3
+matplotlib==3.11.0
+pytest==9.0.3
+deepdiff==9.1.0
+psutil==7.2.2

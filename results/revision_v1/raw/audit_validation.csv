@@ -1,0 +1,7 @@
+case,fixture_record_count,expected_record_count,observed_record_count,chain_valid,trusted_terminal_complete,corruption_detected,fixture_key_scope
+body_mutation,4,4,4,False,True,True,deterministic_test_fixture_not_deployment_key
+middle_deletion,4,4,3,False,False,True,deterministic_test_fixture_not_deployment_key
+suffix_deletion,4,4,3,True,False,True,deterministic_test_fixture_not_deployment_key
+header_only,4,4,0,True,False,True,deterministic_test_fixture_not_deployment_key
+terminal_mutation,4,4,4,False,True,True,deterministic_test_fixture_not_deployment_key
+wrong_expected_count,4,5,4,True,False,True,deterministic_test_fixture_not_deployment_key

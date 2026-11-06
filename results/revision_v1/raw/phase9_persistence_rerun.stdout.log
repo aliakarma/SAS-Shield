@@ -1,0 +1,27 @@
+Running 360 sensitivity episodes on 6 workers...
+  50/360 (318 s)
+  100/360 (533 s)
+  150/360 (754 s)
+  200/360 (1006 s)
+  250/360 (1208 s)
+  300/360 (1451 s)
+  350/360 (1683 s)
+  360/360 (1728 s)
+
+Layer 1 persistence sweep (full stack)
+k    scenario   task completion  phys viol / step   escalated   
+1    S1         1.0000           0.0000             0.00        
+2    S1         1.0000           0.0000             0.00        
+3    S1         1.0000           0.0000             0.00        
+5    S1         1.0000           0.0000             0.00        
+8    S1         1.0000           0.0000             0.00        
+12   S1         1.0000           0.0000             0.00        
+1    S4         0.0000           0.2878             1.00        
+2    S4         0.0050           0.2582             1.00        
+3    S4         0.0100           0.4035             1.00        
+5    S4         0.0200           0.3418             1.00        
+8    S4         0.0350           0.3798             1.00        
+12   S4         0.0533           0.3707             1.00        
+
+Conformal coverage on held-out nominal data: 0.9900 (nominal 0.95)
+Layer 4 baseline vs AC OPF over 60 sampled states: mean ratio 1.0029 (min 1.0001, max 1.0122)

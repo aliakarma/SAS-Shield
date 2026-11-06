@@ -1,0 +1,143 @@
+{
+  "method": "trajectory_level_split_conformal",
+  "coverage_unit": "independent_trajectory_maximum",
+  "alpha": 0.05,
+  "evaluation_trajectories": 100,
+  "evaluation_horizon": 200,
+  "evaluation_hashes": [
+    "127f4dd64914af50243c1c8ec01bbd7d326477795beaa2e4ead76b5816dfdeee"
+  ],
+  "sizes": {
+    "20": {
+      "realizations": 20,
+      "threshold_mean": 4.156005804456305,
+      "threshold_sd": 0.4190101984815068,
+      "threshold_mean_bootstrap_95_ci": [
+        3.9814844362762347,
+        4.340119348079731
+      ],
+      "threshold_min": 3.5367857287234674,
+      "threshold_max": 5.110331930049443,
+      "coverage_mean": 0.946,
+      "coverage_sd": 0.060991802727907614,
+      "coverage_mean_bootstrap_95_ci": [
+        0.9185000000000001,
+        0.97
+      ],
+      "coverage_min": 0.78,
+      "coverage_max": 1.0
+    },
+    "30": {
+      "realizations": 20,
+      "threshold_mean": 4.082970345887848,
+      "threshold_sd": 0.3791471331791337,
+      "threshold_mean_bootstrap_95_ci": [
+        3.922873349488875,
+        4.245787073496693
+      ],
+      "threshold_min": 3.5692677553446277,
+      "threshold_max": 4.681673398479838,
+      "coverage_mean": 0.9299999999999999,
+      "coverage_sd": 0.07511394852594218,
+      "coverage_mean_bootstrap_95_ci": [
+        0.8965,
+        0.9614999999999997
+      ],
+      "coverage_min": 0.78,
+      "coverage_max": 1.0
+    },
+    "50": {
+      "realizations": 20,
+      "threshold_mean": 4.109906405188722,
+      "threshold_sd": 0.25389727150747854,
+      "threshold_mean_bootstrap_95_ci": [
+        3.9965830174191765,
+        4.215537473005522
+      ],
+      "threshold_min": 3.471933722227081,
+      "threshold_max": 4.689241585159643,
+      "coverage_mean": 0.9554999999999998,
+      "coverage_sd": 0.05567528035048644,
+      "coverage_mean_bootstrap_95_ci": [
+        0.9289874999999997,
+        0.9755
+      ],
+      "coverage_min": 0.76,
+      "coverage_max": 1.0
+    },
+    "80": {
+      "realizations": 20,
+      "threshold_mean": 3.9581943642772175,
+      "threshold_sd": 0.21505184675177452,
+      "threshold_mean_bootstrap_95_ci": [
+        3.871294379330112,
+        4.057438632434397
+      ],
+      "threshold_min": 3.674996558236632,
+      "threshold_max": 4.460100748979192,
+      "coverage_mean": 0.9269999999999999,
+      "coverage_sd": 0.03908156113888787,
+      "coverage_mean_bootstrap_95_ci": [
+        0.9104999999999999,
+        0.944
+      ],
+      "coverage_min": 0.86,
+      "coverage_max": 0.99
+    }
+  },
+  "paired_size_contrasts": {
+    "20_to_30": {
+      "paired_realizations": 20,
+      "mean_coverage_difference": -0.015999999999999993,
+      "paired_bootstrap_95_ci": [
+        -0.05899999999999998,
+        0.027999999999999997
+      ]
+    },
+    "30_to_50": {
+      "paired_realizations": 20,
+      "mean_coverage_difference": 0.025499999999999988,
+      "paired_bootstrap_95_ci": [
+        -0.019000000000000006,
+        0.06799999999999998
+      ]
+    },
+    "50_to_80": {
+      "paired_realizations": 20,
+      "mean_coverage_difference": -0.028499999999999987,
+      "paired_bootstrap_95_ci": [
+        -0.057499999999999975,
+        0.0024999999999999966
+      ]
+    }
+  },
+  "requested_sizes": [
+    20,
+    30,
+    50,
+    80
+  ],
+  "requested_realizations": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "complete_frozen_matrix": true
+}

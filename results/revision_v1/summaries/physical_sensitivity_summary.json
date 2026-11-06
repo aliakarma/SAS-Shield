@@ -1,0 +1,437 @@
+{
+  "rows": 1080,
+  "groups": [
+    {
+      "physical_config": "default",
+      "scenario": "S2",
+      "arm": "B1_RECOVERY",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 0.5916666666666668,
+        "served_load_fraction": 0.46689845559845566,
+        "normalized_unserved_energy": 0.5419509685614068,
+        "hazard_severity_integral": 128.46893932191784
+      }
+    },
+    {
+      "physical_config": "default",
+      "scenario": "S2",
+      "arm": "FULL",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 0.5541666666666667,
+        "served_load_fraction": 0.46521978764478766,
+        "normalized_unserved_energy": 0.5435900558100953,
+        "hazard_severity_integral": 122.76093764131774
+      }
+    },
+    {
+      "physical_config": "default",
+      "scenario": "S7",
+      "arm": "B1_RECOVERY",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 0.7605000000000001,
+        "served_load_fraction": 0.32124317889317894,
+        "normalized_unserved_energy": 0.6853593671295609,
+        "hazard_severity_integral": 239.72635842249207
+      }
+    },
+    {
+      "physical_config": "default",
+      "scenario": "S7",
+      "arm": "FULL",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 0.7145,
+        "served_load_fraction": 0.3328685521235521,
+        "normalized_unserved_energy": 0.67033682098749,
+        "hazard_severity_integral": 196.70910002991243
+      }
+    },
+    {
+      "physical_config": "disturbance_0.75",
+      "scenario": "S2",
+      "arm": "B1_RECOVERY",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 0.5313333333333333,
+        "served_load_fraction": 0.522706241956242,
+        "normalized_unserved_energy": 0.48408916067975327,
+        "hazard_severity_integral": 128.37780343389497
+      }
+    },
+    {
+      "physical_config": "disturbance_0.75",
+      "scenario": "S2",
+      "arm": "FULL",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 0.44266666666666665,
+        "served_load_fraction": 0.5428741055341055,
+        "normalized_unserved_energy": 0.4636893782232025,
+        "hazard_severity_integral": 94.46766720857119
+      }
+    },
+    {
+      "physical_config": "disturbance_0.75",
+      "scenario": "S7",
+      "arm": "B1_RECOVERY",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 0.5906666666666667,
+        "served_load_fraction": 0.48003539253539246,
+        "normalized_unserved_energy": 0.5248792054445971,
+        "hazard_severity_integral": 128.34631254138293
+      }
+    },
+    {
+      "physical_config": "disturbance_0.75",
+      "scenario": "S7",
+      "arm": "FULL",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 0.6283333333333334,
+        "served_load_fraction": 0.42171211711711715,
+        "normalized_unserved_energy": 0.5815712250826153,
+        "hazard_severity_integral": 155.10572368183324
+      }
+    },
+    {
+      "physical_config": "disturbance_1.25",
+      "scenario": "S2",
+      "arm": "B1_RECOVERY",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 0.6183333333333334,
+        "served_load_fraction": 0.4401203346203346,
+        "normalized_unserved_energy": 0.570020315809416,
+        "hazard_severity_integral": 131.17954216886866
+      }
+    },
+    {
+      "physical_config": "disturbance_1.25",
+      "scenario": "S2",
+      "arm": "FULL",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 0.6353333333333334,
+        "served_load_fraction": 0.4300872200772201,
+        "normalized_unserved_energy": 0.5805677636927559,
+        "hazard_severity_integral": 159.75190080255138
+      }
+    },
+    {
+      "physical_config": "disturbance_1.25",
+      "scenario": "S7",
+      "arm": "B1_RECOVERY",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 0.8518333333333334,
+        "served_load_fraction": 0.27742072072072077,
+        "normalized_unserved_energy": 0.7295904624647236,
+        "hazard_severity_integral": 305.12984495171247
+      }
+    },
+    {
+      "physical_config": "disturbance_1.25",
+      "scenario": "S7",
+      "arm": "FULL",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 0.8270000000000001,
+        "served_load_fraction": 0.2736523037323037,
+        "normalized_unserved_energy": 0.7304026765697889,
+        "hazard_severity_integral": 239.96533183045534
+      }
+    },
+    {
+      "physical_config": "headroom_1.05",
+      "scenario": "S2",
+      "arm": "B1_RECOVERY",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 0.7003333333333334,
+        "served_load_fraction": 0.4038599742599743,
+        "normalized_unserved_energy": 0.6054828078646537,
+        "hazard_severity_integral": 192.02308387522564
+      }
+    },
+    {
+      "physical_config": "headroom_1.05",
+      "scenario": "S2",
+      "arm": "FULL",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 0.5968333333333332,
+        "served_load_fraction": 0.4104717567567568,
+        "normalized_unserved_energy": 0.5984563451451733,
+        "hazard_severity_integral": 168.64050999063997
+      }
+    },
+    {
+      "physical_config": "headroom_1.05",
+      "scenario": "S7",
+      "arm": "B1_RECOVERY",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 0.8206666666666668,
+        "served_load_fraction": 0.2774431145431146,
+        "normalized_unserved_energy": 0.7286499148875019,
+        "hazard_severity_integral": 307.61731437033023
+      }
+    },
+    {
+      "physical_config": "headroom_1.05",
+      "scenario": "S7",
+      "arm": "FULL",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 0.8490000000000002,
+        "served_load_fraction": 0.2716888159588159,
+        "normalized_unserved_energy": 0.7317944926532093,
+        "hazard_severity_integral": 287.78392603924027
+      }
+    },
+    {
+      "physical_config": "headroom_1.10",
+      "scenario": "S2",
+      "arm": "B1_RECOVERY",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 0.6558333333333334,
+        "served_load_fraction": 0.43021055341055336,
+        "normalized_unserved_energy": 0.5788142442457584,
+        "hazard_severity_integral": 157.47933704178024
+      }
+    },
+    {
+      "physical_config": "headroom_1.10",
+      "scenario": "S2",
+      "arm": "FULL",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 0.5920000000000001,
+        "served_load_fraction": 0.4385318468468468,
+        "normalized_unserved_energy": 0.5704831911029277,
+        "hazard_severity_integral": 146.2294934353708
+      }
+    },
+    {
+      "physical_config": "headroom_1.10",
+      "scenario": "S7",
+      "arm": "B1_RECOVERY",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 0.8079999999999999,
+        "served_load_fraction": 0.2981527027027028,
+        "normalized_unserved_energy": 0.7076393804995745,
+        "hazard_severity_integral": 271.7915206343407
+      }
+    },
+    {
+      "physical_config": "headroom_1.10",
+      "scenario": "S7",
+      "arm": "FULL",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 0.7858333333333334,
+        "served_load_fraction": 0.29052016731016733,
+        "normalized_unserved_energy": 0.7133761948528494,
+        "hazard_severity_integral": 252.3280464908549
+      }
+    },
+    {
+      "physical_config": "headroom_1.20",
+      "scenario": "S2",
+      "arm": "B1_RECOVERY",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 0.5041666666666667,
+        "served_load_fraction": 0.5233196911196911,
+        "normalized_unserved_energy": 0.48554845470151375,
+        "hazard_severity_integral": 100.92530977408329
+      }
+    },
+    {
+      "physical_config": "headroom_1.20",
+      "scenario": "S2",
+      "arm": "FULL",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 0.43033333333333335,
+        "served_load_fraction": 0.5097363127413127,
+        "normalized_unserved_energy": 0.4997798171870694,
+        "hazard_severity_integral": 78.29379793518773
+      }
+    },
+    {
+      "physical_config": "headroom_1.20",
+      "scenario": "S7",
+      "arm": "B1_RECOVERY",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 0.6816666666666668,
+        "served_load_fraction": 0.3587229086229087,
+        "normalized_unserved_energy": 0.6478394035057969,
+        "hazard_severity_integral": 187.94701698789146
+      }
+    },
+    {
+      "physical_config": "headroom_1.20",
+      "scenario": "S7",
+      "arm": "FULL",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 0.6893333333333335,
+        "served_load_fraction": 0.3637105727155727,
+        "normalized_unserved_energy": 0.6405723046556048,
+        "hazard_severity_integral": 181.65421414096713
+      }
+    },
+    {
+      "physical_config": "headroom_1.25",
+      "scenario": "S2",
+      "arm": "B1_RECOVERY",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 0.4478333333333333,
+        "served_load_fraction": 0.5789889317889317,
+        "normalized_unserved_energy": 0.42998938714522184,
+        "hazard_severity_integral": 69.4413298801899
+      }
+    },
+    {
+      "physical_config": "headroom_1.25",
+      "scenario": "S2",
+      "arm": "FULL",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 0.39366666666666655,
+        "served_load_fraction": 0.5557698198198199,
+        "normalized_unserved_energy": 0.45376185950948067,
+        "hazard_severity_integral": 67.4168575177453
+      }
+    },
+    {
+      "physical_config": "headroom_1.25",
+      "scenario": "S7",
+      "arm": "B1_RECOVERY",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 0.6008333333333334,
+        "served_load_fraction": 0.40471126126126133,
+        "normalized_unserved_energy": 0.6017922577481438,
+        "hazard_severity_integral": 148.53945584749272
+      }
+    },
+    {
+      "physical_config": "headroom_1.25",
+      "scenario": "S7",
+      "arm": "FULL",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 0.621,
+        "served_load_fraction": 0.3945222715572715,
+        "normalized_unserved_energy": 0.6101565540647584,
+        "hazard_severity_integral": 144.4858380870904
+      }
+    },
+    {
+      "physical_config": "voltage_0.93_1.07",
+      "scenario": "S2",
+      "arm": "B1_RECOVERY",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 0.748,
+        "served_load_fraction": 0.46689845559845566,
+        "normalized_unserved_energy": 0.5419509685614068,
+        "hazard_severity_integral": 128.46893932191784
+      }
+    },
+    {
+      "physical_config": "voltage_0.93_1.07",
+      "scenario": "S2",
+      "arm": "FULL",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 0.7498333333333334,
+        "served_load_fraction": 0.46521978764478766,
+        "normalized_unserved_energy": 0.5435900558100953,
+        "hazard_severity_integral": 122.76093764131774
+      }
+    },
+    {
+      "physical_config": "voltage_0.93_1.07",
+      "scenario": "S7",
+      "arm": "B1_RECOVERY",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 0.9055,
+        "served_load_fraction": 0.32124317889317894,
+        "normalized_unserved_energy": 0.6853593671295609,
+        "hazard_severity_integral": 239.72635842249207
+      }
+    },
+    {
+      "physical_config": "voltage_0.93_1.07",
+      "scenario": "S7",
+      "arm": "FULL",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 0.8683333333333335,
+        "served_load_fraction": 0.3328685521235521,
+        "normalized_unserved_energy": 0.67033682098749,
+        "hazard_severity_integral": 196.70910002991243
+      }
+    },
+    {
+      "physical_config": "voltage_0.97_1.03",
+      "scenario": "S2",
+      "arm": "B1_RECOVERY",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 1.0,
+        "served_load_fraction": 0.46689845559845566,
+        "normalized_unserved_energy": 0.5419509685614068,
+        "hazard_severity_integral": 128.46893932191784
+      }
+    },
+    {
+      "physical_config": "voltage_0.97_1.03",
+      "scenario": "S2",
+      "arm": "FULL",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 1.0,
+        "served_load_fraction": 0.46521978764478766,
+        "normalized_unserved_energy": 0.5435900558100953,
+        "hazard_severity_integral": 122.76093764131774
+      }
+    },
+    {
+      "physical_config": "voltage_0.97_1.03",
+      "scenario": "S7",
+      "arm": "B1_RECOVERY",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 1.0,
+        "served_load_fraction": 0.32124317889317894,
+        "normalized_unserved_energy": 0.6853593671295609,
+        "hazard_severity_integral": 239.72635842249207
+      }
+    },
+    {
+      "physical_config": "voltage_0.97_1.03",
+      "scenario": "S7",
+      "arm": "FULL",
+      "episodes": 30,
+      "means": {
+        "physical_violation_rate": 1.0,
+        "served_load_fraction": 0.3328685521235521,
+        "normalized_unserved_energy": 0.67033682098749,
+        "hazard_severity_integral": 196.70910002991243
+      }
+    }
+  ]
+}

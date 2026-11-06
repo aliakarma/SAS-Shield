@@ -1,0 +1,41 @@
+{
+  "revision_id": "tcps-r1-20260922-plan1",
+  "status": "FROZEN_BEFORE_CORRECTED_RESULTS",
+  "date": "2026-09-22",
+  "timezone": "Asia/Riyadh",
+  "canonical_config_hashes": {
+    "experiment_plan_sha256": "85a592f0ff7af223240ade4a2685865eb303d97554a0b10c8457849e24d68564",
+    "statistical_families_sha256": "efd013b166664b6d0cf7bc06eadf846df97f3cf590deb465d6176cdd4af1f38b"
+  },
+  "file_hashes": {
+    "revision/configs/final_experiment_plan.json": "34dd2804415b2d1f177630d24a5c3ea69dda3766053bf04d2305659d33a74dbd",
+    "revision/configs/statistical_families.json": "0b0da8b838171e4ba9bb2d57454fbf34ddf190d4bd0e29577caca1d3720d9695",
+    "revision/STATISTICAL_PLAN_FINAL.md": "108ccae7a0b72f403974a12243b960073cf994731497c0c7414de9489d7ba015",
+    "revision/phase1/AMENDMENT_CHRONOLOGY.md": "a94eb5799876ef39851634181285b0aab0caf0548885d18c0ecd2e169da3e82e",
+    "revision/phase1/REPRODUCIBILITY_SPEC.md": "426b9e3aa6d69460d09560c6f8bf1ef4266e2ee1adb7757875f17639d688fc2c",
+    "revision/environment/requirements-revision.in": "01e21c46c48f12a4228477ba44822e82a3ccab064de99f63f9ee60ce7d02666c",
+    "revision/environment/requirements-revision.lock": "1bdbaa36d6ad626d393a4f9725f3e527840c4e687e8f2974c24486f234db224e",
+    "revision/tools/expand_experiment_plan.py": "3154e9ae638c205c0f7037ae542000bb7a86635667a6c4114940ff5b0898f52c"
+  },
+  "pre_repair_scientific_source_tree": {
+    "scope": [
+      "experiments/sas-shield/sas_shield/**/*.py",
+      "experiments/sas-shield/experiments/**/*.py",
+      "experiments/sas-shield/tests/**/*.py"
+    ],
+    "file_count": 36,
+    "sha256_path_and_content": "d88e09056d81ab6615950f7fb5d21099cf0310574cd07c04598858df2da53009"
+  },
+  "matrix": {
+    "execution_jobs": 10786,
+    "analysis_only_stages": 2,
+    "main_arms": 18,
+    "main_scenarios": 7,
+    "main_seeds": 30,
+    "main_horizon": 200,
+    "calibration_sizes": [20, 30, 50, 80],
+    "calibration_realizations_per_size": 20,
+    "attack_budgets": [0, 1, 2, 3, 5, 8, 12, 20, 40]
+  },
+  "provenance_note": "No project-local Git commit exists. This manifest and the Phase 0 hashes define the pre-result plan boundary."
+}
