@@ -1,0 +1,70 @@
+== mode regime 12:12:55
+regime_point: 7 jobs in 2139 s
+== mode snapshot 12:48:35
+snapshot_point: 60 jobs in 127 s
+Wrote 711 records to C:\Users\Ali Akarma\Desktop\Current Research\My Papers\SAS-Shield-github\results\revision_r2\raw\common_snapshot_records_r2.jsonl
+== mode placebo 12:50:42
+placebo_point: 90 jobs in 204 s
+Wrote 90 rows to C:\Users\Ali Akarma\Desktop\Current Research\My Papers\SAS-Shield-github\results\revision_r2\raw\placebo_episodes_r2.csv
+Wrote 1132 records to C:\Users\Ali Akarma\Desktop\Current Research\My Papers\SAS-Shield-github\results\revision_r2\raw\attempts_r2.jsonl
+Wrote 863 records to C:\Users\Ali Akarma\Desktop\Current Research\My Papers\SAS-Shield-github\results\revision_r2\raw\placebo_r2.jsonl
+== mode horizon 12:54:06
+horizon_point: 153 jobs in 277 s
+Wrote 153 rows to C:\Users\Ali Akarma\Desktop\Current Research\My Papers\SAS-Shield-github\results\revision_r2\raw\horizon_r2.csv
+== mode coverage 12:58:44
+coverage_point: 80 jobs in 14 s
+Wrote 80 rows to C:\Users\Ali Akarma\Desktop\Current Research\My Papers\SAS-Shield-github\results\revision_r2\raw\coverage_fresh.csv
+== mode adoption 13:34:21
+adoption_point: 240 jobs in 367 s
+Wrote 240 rows to C:\Users\Ali Akarma\Desktop\Current Research\My Papers\SAS-Shield-github\results\revision_r2\raw\adoption_r2.csv
+== mode caldraws 13:40:28
+caldraw_point: 900 jobs in 1269 s
+Wrote 900 rows to C:\Users\Ali Akarma\Desktop\Current Research\My Papers\SAS-Shield-github\results\revision_r2\raw\caldraws_r2.csv
+== mode search 14:01:36
+search_point: 360 jobs in 1229 s
+Wrote 360 rows to C:\Users\Ali Akarma\Desktop\Current Research\My Papers\SAS-Shield-github\results\revision_r2\raw\search_r2.csv
+== mode protection 14:22:06
+protection_point: 1080 jobs in 4211 s
+Wrote 1080 rows to C:\Users\Ali Akarma\Desktop\Current Research\My Papers\SAS-Shield-github\results\revision_r2\raw\protection_r2.csv
+== mode gsa 15:32:17
+gsa_point: 1024 jobs in 1832 s
+Wrote 1024 rows to C:\Users\Ali Akarma\Desktop\Current Research\My Papers\SAS-Shield-github\results\revision_r2\raw\gsa_r2.csv
+== mode main 16:02:49
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "C:\Users\Ali Akarma\AppData\Roaming\uv\python\cpython-3.11.9-windows-x86_64-none\Lib\multiprocessing\pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ali Akarma\Desktop\Current Research\My Papers\SAS-Shield-github\experiments\run_r2_reruns.py", line 114, in main_point
+    return episode(scenario, arm, seed, tag="main")[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ali Akarma\Desktop\Current Research\My Papers\SAS-Shield-github\experiments\run_r2_reruns.py", line 97, in episode
+    orch = R2Orchestrator(
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Ali Akarma\Desktop\Current Research\My Papers\SAS-Shield-github\sas_shield\r2_extensions.py", line 399, in __init__
+    super().__init__(env, arm, calibration_set, *args, **kwargs)
+  File "C:\Users\Ali Akarma\Desktop\Current Research\My Papers\SAS-Shield-github\sas_shield\orchestrator.py", line 111, in __init__
+    Layer1Conformal(alpha=0.05, calibration_set=calibration_set)
+  File "C:\Users\Ali Akarma\Desktop\Current Research\My Papers\SAS-Shield-github\sas_shield\layer1_conformal.py", line 100, in __init__
+    self.fit(fit_set)
+  File "C:\Users\Ali Akarma\Desktop\Current Research\My Papers\SAS-Shield-github\sas_shield\layer1_conformal.py", line 106, in fit
+    data = np.concatenate(trajectories, axis=0)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 1.14 MiB for an array with shape (6000, 25) and data type float64
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Ali Akarma\Desktop\Current Research\My Papers\SAS-Shield-github\experiments\run_r2_reruns.py", line 362, in <module>
+    main()
+  File "C:\Users\Ali Akarma\Desktop\Current Research\My Papers\SAS-Shield-github\experiments\run_r2_reruns.py", line 295, in main
+    _write(sorted(_pool(main_point, jobs, args.jobs), key=_key), "main_r2.csv")
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ali Akarma\Desktop\Current Research\My Papers\SAS-Shield-github\experiments\run_r2_reruns.py", line 254, in _pool
+    out = list(pool.imap_unordered(func, jobs, chunksize=chunksize))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ali Akarma\AppData\Roaming\uv\python\cpython-3.11.9-windows-x86_64-none\Lib\multiprocessing\pool.py", line 873, in next
+    raise value
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 1.14 MiB for an array with shape (6000, 25) and data type float64

@@ -1,32 +1,58 @@
 cff-version: 1.2.0
-message: "If you use this replication package or the accompanying manuscript, please cite them as below."
-title: "SAS-Shield: replication package for Verification, Safety, and Governance of Agentic AI Systems in Safety-Critical Infrastructure"
+message: "If you use this replication package, please cite the manuscript it accompanies, as below."
+title: "SAS-Shield: replication package for Coincident Misses and Fallback Reliance in a Composed Runtime Assurance Stack"
 abstract: >-
-  Implementation of the Safety Assurance Stack and of the evaluation protocol
-  specified in the accompanying manuscript, together with the systematic review
-  dataset of 95 primary studies and 12 grey-literature instruments. The planner used
-  for every reported result is a deterministic instruction-following surrogate, not a
-  language model; no committed result involves a model call.
+  Implementation of a five-layer runtime assurance stack around a deterministic
+  planning surrogate on a quasi-static IEEE 14-bus power-flow testbed, the evaluation
+  protocol, the frozen and amended analysis plans, and every raw episode file behind the
+  manuscript's tables. The planner used for every reported result is a deterministic
+  instruction-following surrogate, not a language model; no committed result involves a
+  model call. The repository also hosts the dataset of a separate systematic review
+  (data/, docs/), a different manuscript that reports no SAS-Shield simulation result.
 authors:
   - family-names: Akarma
     given-names: Ali
     email: aliakarma974@gmail.com
-version: 2.0.0
-date-released: 2026-08-29
+    orcid: "https://orcid.org/0009-0002-6687-9380"
+    affiliation: "Islamic University of Madinah"
+  - family-names: Arief
+    given-names: Mansur
+    orcid: "https://orcid.org/0000-0002-4636-3451"
+    affiliation: "King Fahd University of Petroleum and Minerals"
+  - family-names: Syed
+    given-names: Toqeer Ali
+    orcid: "https://orcid.org/0000-0002-3936-5483"
+    affiliation: "Islamic University of Madinah"
+version: 2.1.0
+date-released: 2026-11-09
 license: MIT
+repository-code: "https://github.com/aliakarma/SAS-Shield"
 keywords:
-  - agentic AI
-  - safety-critical infrastructure
   - runtime assurance
-  - conformal prediction
-  - control barrier functions
-  - model checking
+  - defense in depth
+  - safety barriers
+  - common-cause failure
+  - fallback control
+  - power systems
 preferred-citation:
-  type: article
+  type: unpublished
   authors:
     - family-names: Akarma
       given-names: Ali
-  title: "Verification, Safety, and Governance of Agentic AI Systems in Safety-Critical Infrastructure"
-  journal: "Autonomous Agents and Multi-Agent Systems"
+    - family-names: Arief
+      given-names: Mansur
+    - family-names: Syed
+      given-names: Toqeer Ali
+  title: "Coincident Misses and Fallback Reliance in a Composed Runtime Assurance Stack: A Common-Snapshot Evaluation on a Power-Flow Testbed"
+  notes: "Manuscript submitted to Reliability Engineering & System Safety"
   year: 2026
-  status: "under-review"
+references:
+  - type: article
+    authors:
+      - family-names: Akarma
+        given-names: Ali
+    title: "Verification, Safety, and Governance of Agentic AI Systems in Safety-Critical Infrastructure"
+    journal: "Autonomous Agents and Multi-Agent Systems"
+    year: 2026
+    status: "under-review"
+    notes: "Separate systematic review; source of the data/ and docs/ review dataset only."

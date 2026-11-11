@@ -71,3 +71,4 @@ results/audit/_scratch/
 results/calibration_set.npz
 results/line_ratings.npz
 results/raw/*.log
+/Paper

@@ -1,0 +1,1 @@
+{"type": "header", "scheme": "ed25519-sha256-chain", "public_key": "1592c5957494887a8296fd05321f4962cdb3d3a0f8bc0d2b23af696f7c5c5443", "fields": ["step", "observation", "belief", "memory", "intent", "proposed_action", "safe_action", "fsa_state", "layers", "outcome"]}

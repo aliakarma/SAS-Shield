@@ -2,11 +2,18 @@
 
 SAS-Shield is a composed runtime assurance stack of five layers around a tool-using
 planning agent that operates an IEEE 14-bus power-system digital twin. This repository
-holds the code, the frozen experiment plan, the corrected results and the reproduction
-tools of revision `tcps-r1-20260922-plan1` (`results/revision_v1/`), and the
-corrected-simulator reruns made for the *Reliability Engineering & System Safety*
-review (`results/revision_r1/`, see [Revision r1](#revision-r1-corrected-simulator-reruns)).
-It also holds the dataset of a companion systematic review, described at the end.
+holds the code, the frozen experiment plan, the pre-correction results and their
+reproduction tools (`results/revision_v1/`, plan identifier `tcps-r1-20260922-plan1`),
+the corrected-simulator reruns (`results/revision_r1/`, see
+[Revision r1](#revision-r1-corrected-simulator-reruns)), and the fallback, protection,
+calibration, coincident-miss, attacker and sensitivity experiments of revision r2
+(`results/revision_r2/`, see [Revision r2](#revision-r2-fallback-protection-and-dependence-experiments)).
+The simulation study is reported in the manuscript *Barrier overlap and fallback
+dependence in a composed runtime assurance stack: a common-snapshot evaluation on a
+power-flow testbed*.
+
+The repository also holds the dataset of a separate systematic review, described at the
+end. That review is a different manuscript, and it reports no SAS-Shield experiment.
 
 ---
 
@@ -119,8 +126,8 @@ were recorded during the revision.
 
 ## Revision r1: corrected-simulator reruns
 
-The review at *Reliability Engineering & System Safety* found four defects in the
-simulator. `sas_shield/r1_fixes.py` corrects them:
+A specification-conformance review of every simulator module, made by the author before
+submission, found four defects in the simulator. `sas_shield/r1_fixes.py` corrects them:
 
 1. Retrieval staleness draws from its own random stream, so every arm sees the same
    demand and contingencies at a given seed.
@@ -145,10 +152,39 @@ pytest -q tests/test_r1_fixes.py
 
 ---
 
+## Revision r2: fallback, protection and dependence experiments
+
+`sas_shield/r2_extensions.py` adds, as subclasses that leave every frozen code path
+unchanged, a corrective recovery controller that redispatches before it sheds and
+restores load (RC2), a definite-time protection model, a returning (non-absorbing)
+handover, a regime-matched Layer 1 calibration, a stochastic-adoption planner, a
+placebo check of the harm rule, leave-one-attempt-out horizon replays, and a white-box
+best-of-16 search attacker. The analysis was fixed in `plan/AMENDMENT_R2.md` before any
+r2 result existed.
+
+```bash
+export SAS_SHIELD_R1_FIXES=1
+python experiments/run_r2_reruns.py regime snapshot placebo horizon coverage adoption \
+    caldraws search protection gsa main --jobs 11      # writes results/revision_r2/raw
+python experiments/analyze_r2_coincidence.py           # coincident misses, check orders
+python experiments/analyze_r2.py                       # results/revision_r2/summaries/r2_values.json
+python experiments/make_r2_artifacts.py                # every results table and quoted value in Paper/
+pytest -q tests/test_r2_extensions.py
+```
+
+`make_r2_artifacts.py` writes every table of the manuscript's results section from the
+raw episode files, including the tables first reported with the revision r1 data, and
+writes every value quoted in the text to `Paper/r2_values.tex`. The r2 runs were made
+in a Python 3.11.9 environment built from `requirements.txt`, after confirming that it
+reproduces recorded revision r1 episodes exactly. `results/revision_r2/logs/` holds the
+console output.
+
+---
+
 ## Version 1 files
 
-The first submission's pipeline is kept for provenance and is not used by the revised
-paper. The corrections of the revision invalidated what it produced.
+The pipeline of an earlier, unpublished version of the evaluation is kept for provenance
+and is not used by the manuscript. The corrections of the revision invalidated what it produced.
 
 - runners and generators: `experiments/run_experiments.py`, `run_analysis_v2.py`,
   `run_shadow_contrast.py`, `run_calibration_sweep.py`, `make_figures.py`,
@@ -223,6 +259,20 @@ under CC BY 4.0. See `LICENSE`.
 ---
 
 ## Citation
+
+The simulation study (`sas_shield/`, `experiments/`, `results/`, `plan/`):
+
+```bibtex
+@unpublished{sasshield2026barrier,
+  title  = {Barrier Overlap and Fallback Dependence in a Composed Runtime Assurance
+            Stack: A Common-Snapshot Evaluation on a Power-Flow Testbed},
+  note   = {Manuscript submitted to Reliability Engineering \& System Safety},
+  year   = {2026}
+}
+```
+
+The systematic review dataset (`data/`, `docs/`) belongs to a separate manuscript that
+reports no SAS-Shield experiment:
 
 ```bibtex
 @article{akarma2026verification,

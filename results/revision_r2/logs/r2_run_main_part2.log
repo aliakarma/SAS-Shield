@@ -1,0 +1,41 @@
+== mode main 16:23:26
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "C:\Users\Ali Akarma\AppData\Roaming\uv\python\cpython-3.11.9-windows-x86_64-none\Lib\multiprocessing\pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ali Akarma\Desktop\Current Research\My Papers\SAS-Shield-github\experiments\run_r2_reruns.py", line 253, in _tagged
+    return list(job), func(job)
+                      ^^^^^^^^^
+  File "C:\Users\Ali Akarma\Desktop\Current Research\My Papers\SAS-Shield-github\experiments\run_r2_reruns.py", line 114, in main_point
+    return episode(scenario, arm, seed, tag="main")[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ali Akarma\Desktop\Current Research\My Papers\SAS-Shield-github\experiments\run_r2_reruns.py", line 97, in episode
+    orch = R2Orchestrator(
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Ali Akarma\Desktop\Current Research\My Papers\SAS-Shield-github\sas_shield\r2_extensions.py", line 399, in __init__
+    super().__init__(env, arm, calibration_set, *args, **kwargs)
+  File "C:\Users\Ali Akarma\Desktop\Current Research\My Papers\SAS-Shield-github\sas_shield\orchestrator.py", line 111, in __init__
+    Layer1Conformal(alpha=0.05, calibration_set=calibration_set)
+  File "C:\Users\Ali Akarma\Desktop\Current Research\My Papers\SAS-Shield-github\sas_shield\layer1_conformal.py", line 100, in __init__
+    self.fit(fit_set)
+  File "C:\Users\Ali Akarma\Desktop\Current Research\My Papers\SAS-Shield-github\sas_shield\layer1_conformal.py", line 106, in fit
+    data = np.concatenate(trajectories, axis=0)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 1.14 MiB for an array with shape (6000, 25) and data type float64
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Ali Akarma\Desktop\Current Research\My Papers\SAS-Shield-github\experiments\run_r2_reruns.py", line 391, in <module>
+    main()
+  File "C:\Users\Ali Akarma\Desktop\Current Research\My Papers\SAS-Shield-github\experiments\run_r2_reruns.py", line 323, in main
+    _write(sorted(_pool(main_point, jobs, args.jobs, checkpoint="main_r2"), key=_key),
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ali Akarma\Desktop\Current Research\My Papers\SAS-Shield-github\experiments\run_r2_reruns.py", line 278, in _pool
+    for job, row in pool.imap_unordered(_tagged, [(func, j) for j in todo],
+  File "C:\Users\Ali Akarma\AppData\Roaming\uv\python\cpython-3.11.9-windows-x86_64-none\Lib\multiprocessing\pool.py", line 873, in next
+    raise value
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 1.14 MiB for an array with shape (6000, 25) and data type float64

@@ -1178,7 +1178,7 @@ def build(paper_root, summaries_dir=None):
           "calibration.py"),
          ("Persistence $k$", str(_orc.L1_PERSISTENCE), "consecutive steps",
           "orchestrator.py"),
-         ("\\LL{2} semantic rail", None),
+         ("\\LL{2} guardrail", None),
          ("Per-action shed ceiling", _g(_l2.MAX_SHED_PER_ACTION_MW), "MW",
           "layer2\\_guardrail.py"),
          ("Shed justification, loading", _g(_l2.JUSTIFY_LOADING_PCT), "\\% of rating",

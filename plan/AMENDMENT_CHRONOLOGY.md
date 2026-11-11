@@ -151,3 +151,8 @@ decision, block, count and mode, and 17 of 541 compared values differ in their l
 bits (largest relative 8.0e-14), so the re-run test stays bit-exact on the recording
 platform and allows a relative 1e-10 for floats elsewhere. No prose value, table or
 figure content differs on either platform.
+
+## A-r2 (9 November 2026)
+
+The analysis plan of the revision r2 experiments is recorded in `AMENDMENT_R2.md`, written
+before any r2 result existed.
