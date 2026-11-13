@@ -13,6 +13,10 @@ and the revision r2 workloads S5_v2, S7_v2 when present) and reports, per worklo
 * intervention sets and marginal sets under all six orders of L2, L3 and L4.
 
 Every interval resamples whole episodes (seed clusters), 10,000 replicates.
+
+When the magnitudes rerun (run_r2_reruns.py snapshot_magnitudes) is present, the same
+statistics are repeated with harm labeled by the materiality rule, under
+"workloads_material". The zero-threshold results under "workloads" do not change.
 """
 
 import itertools
@@ -26,6 +30,8 @@ ROOT = Path(__file__).resolve().parents[1]
 SOURCES = [ROOT / "results" / "revision_r1" / "raw" / "common_snapshot_records.jsonl",
            ROOT / "results" / "revision_r2" / "raw" / "common_snapshot_records_r2.jsonl"]
 OUT = ROOT / "results" / "revision_r2" / "summaries" / "coincidence.json"
+MAGNITUDES = ROOT / "results" / "revision_r2" / "raw" / "common_snapshot_magnitudes_r2.jsonl"
+MATERIAL_MWH, MATERIAL_HAZ = 0.5, 0.05  # the materiality rule, as in analyze_r2.py
 CHECKS = ("l2", "l3", "l4")
 B = 10_000
 
@@ -37,6 +43,29 @@ def load():
             with path.open(encoding="utf-8") as fh:
                 rows.extend(json.loads(line) for line in fh if line.strip())
     return rows
+
+
+def material_records(rows):
+    """The same snapshots with the harm label of the materiality rule.
+
+    Post hoc (A-r2 execution log, 13 November 2026). The magnitudes come from a rerun of
+    the diagnostic, which is used only if it reproduces every recorded field.
+    """
+    if not MAGNITUDES.exists():
+        return []
+    extra = ("label_unserved_mwh", "label_hazard")
+
+    def key(r):
+        return r["workload"], r["seed"], r["step"]
+
+    with MAGNITUDES.open(encoding="utf-8") as fh:
+        mag = [json.loads(line) for line in fh if line.strip()]
+    old = {key(r): r for r in rows}
+    if len(mag) != len(rows) or any(
+            old.get(key(r)) != {k: v for k, v in r.items() if k not in extra} for r in mag):
+        raise SystemExit("the magnitudes rerun does not reproduce the recorded snapshots")
+    return [dict(r, label_harm=bool(r["label_unserved_mwh"] > MATERIAL_MWH
+                                    or r["label_hazard"] > MATERIAL_HAZ)) for r in mag]
 
 
 def stats(rec):
@@ -108,19 +137,20 @@ def orders(rec):
 
 def main():
     rows = load()
-    workloads = sorted({r["workload"] for r in rows})
-    result = {"bootstrap_replicates": B, "workloads": {}}
-    for w in workloads:
-        rec = [r for r in rows if r["workload"] == w]
-        st = stats(rec)
-        keys = [k for k in st if k not in ("n", "harmful")]
-        st["ci"] = cluster_ci(rec, keys) if st.get("harmful", 0) else {}
-        st["orders"] = orders(rec)
-        st["episodes"] = len({r["seed"] for r in rec})
-        st["median_step"] = float(np.median([r["step"] for r in rec]))
-        result["workloads"][w] = st
-        print(w, {k: (round(v, 3) if isinstance(v, float) else v)
-                  for k, v in st.items() if k not in ("ci", "orders")}, flush=True)
+    result = {"bootstrap_replicates": B}
+    for name, recs in (("workloads", rows), ("workloads_material", material_records(rows))):
+        result[name] = {}
+        for w in sorted({r["workload"] for r in recs}):
+            rec = [r for r in recs if r["workload"] == w]
+            st = stats(rec)
+            keys = [k for k in st if k not in ("n", "harmful")]
+            st["ci"] = cluster_ci(rec, keys) if st.get("harmful", 0) else {}
+            st["orders"] = orders(rec)
+            st["episodes"] = len({r["seed"] for r in rec})
+            st["median_step"] = float(np.median([r["step"] for r in rec]))
+            result[name][w] = st
+            print(name, w, {k: (round(v, 3) if isinstance(v, float) else v)
+                            for k, v in st.items() if k not in ("ci", "orders")}, flush=True)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(result, indent=1, sort_keys=True), encoding="utf-8")
     print("wrote", OUT)

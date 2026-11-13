@@ -81,3 +81,31 @@ equiprobable bins, bias-corrected, bootstrap intervals over configurations).
   persistence sweep with all three objectives, the agent's control-share range for the
   returning arms, and table layout changes.
 
+## Additions of 13 November 2026 (after every r2 result had been seen)
+
+These are post hoc. None changes a test, a margin, a verdict or a value reported before
+this date, and the manuscript labels each as added after the results.
+
+- **Coincident misses under the materiality rule.** The labeled common-snapshot
+  diagnostic was rerun on all five workloads with one change, the harm magnitudes behind
+  each label are now written (`run_r2_reruns.py snapshot_magnitudes`, output
+  `common_snapshot_magnitudes_r2.jsonl`). The rerun reproduces every field of all 3,534
+  recorded snapshots, which `analyze_r2_coincidence.py` checks before it relabels them by
+  the materiality rule above and repeats the coincident-miss statistics. The
+  zero-threshold statistics were regenerated and are unchanged.
+- **Causal harm on every main-matrix seed.** `main_r2.csv` already held attempts and
+  causal successes per episode for the full stack. The pooled per-attempt rate, with the
+  episode-cluster bootstrap and the one-sided bound of the causal-harm rule above, is now
+  reported for S3, S5, S6 and S7 on 150 seeds. Episode counts follow the specified rule
+  (threshold 1e-9) only.
+- **Sign of the stack's difference from RC1 under each calibration draw**, for served
+  demand and hazard, computed from the calibration-draw runs already recorded.
+- **Disclosure of `FULL_NA`.** The main mode also ran the full stack with the shed-first
+  fallback and a returning handover on seeds 1000-1029. It is no primary contrast and
+  was not reported before this date. It is now listed with the other arms.
+- **Correction.** The sign check above showed that the manuscript's statement "no draw
+  reverses the sign of the stack's difference from RC1" held for served demand only.
+  The hazard difference changes sign under three of the five draws in S5, and the
+  manuscript now says so.
+- `analyze_r2.py` was rerun in full. Every value it had written before is unchanged.
+

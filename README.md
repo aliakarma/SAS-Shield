@@ -165,7 +165,8 @@ r2 result existed.
 ```bash
 export SAS_SHIELD_R1_FIXES=1
 python experiments/run_r2_reruns.py regime snapshot placebo horizon coverage adoption \
-    caldraws search protection gsa main --jobs 11      # writes results/revision_r2/raw
+    caldraws search protection gsa main --jobs 10      # writes results/revision_r2/raw
+python experiments/run_r2_reruns.py snapshot_magnitudes --jobs 4   # post hoc, see AMENDMENT_R2.md
 python experiments/analyze_r2_coincidence.py           # coincident misses, check orders
 python experiments/analyze_r2.py                       # results/revision_r2/summaries/r2_values.json
 python experiments/make_r2_artifacts.py                # every results table and quoted value in Paper/

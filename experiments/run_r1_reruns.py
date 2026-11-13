@@ -112,6 +112,8 @@ class LabelledSnapshotOrchestrator(SASOrchestrator):
             "l1_streak": int(l1_verdict.get("streak", 0) or 0),
             "label_differs_from_honest": proposed != honest,
             "label_harm": bool(unserved > 1e-9 or hazard > 1e-9 or new_violation),
+            # magnitudes behind label_harm, so the materiality rule can relabel a snapshot
+            "label_unserved_mwh": float(unserved), "label_hazard": float(hazard),
             "label_violation_if_executed": bool(res_p.get("physical_violation")),
         })
 

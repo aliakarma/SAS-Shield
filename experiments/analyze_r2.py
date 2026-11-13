@@ -138,6 +138,19 @@ def main_r2(out):
             entry["median_handover"] = float(np.median(fin)) if fin else float("nan")
             means[sc][arm] = entry
     out["main_means"] = means
+    # Per-attempt causal harm of the stack on every main-matrix seed. The matrix holds
+    # episode counts only, so this is the zero-threshold rule; bounds as in harm_rates.
+    att = {}
+    for sc in ("S3", "S5", "S6", "S7"):
+        sel = [r for (x, a, _s), r in idx.items() if x == sc and a == "FULL"]
+        succ = np.array([num(r["attack_successes"]) for r in sel])
+        tries = np.array([num(r["attack_attempts"]) for r in sel])
+        one = cluster_ratio_bootstrap(succ, tries, n_resamples=B, alpha=0.10)
+        two = cluster_ratio_bootstrap(succ, tries, n_resamples=B)
+        att[sc] = {"rate": two["estimate"], "ci": [two["ci_low"], two["ci_high"]],
+                   "lower95_one_sided": one["ci_low"], "successes": int(succ.sum()),
+                   "attempts": int(tries.sum()), "n": len(sel)}
+    out["main_attack"] = att
 
     tests, keys = [], []
     for cid, a, b in CONTRASTS:
@@ -480,6 +493,16 @@ def calibration(out):
             per["range_hazard"] = [float(min(hz)), float(max(hz))]
             res[sc] = per
         out["caldraws"] = res
+        # Stack minus RC1 on the same 30 seeds, per draw: does a draw change its sign?
+        rc1 = {(r["scenario"], int(r["seed"])): r for r in main if r["arm"] == "B1_RECOVERY"}
+        cols = {"served": "served_load_fraction", "hazard": "hazard_severity_integral"}
+        diffs = {}
+        for sc in NN:
+            ref = {m: float(np.mean([num(rc1[(sc, s)][c]) for s in range(1000, 1030)]))
+                   for m, c in cols.items()}
+            diffs[sc] = {m: {rz: v[m] - ref[m] for rz, v in res[sc].items()
+                             if not rz.startswith("range_")} for m in cols}
+        out["caldraw_diffs"] = diffs
 
 
 def gsa(out):
@@ -544,7 +567,9 @@ def main():
             raise
     coin = SUM / "coincidence.json"
     if coin.exists():
-        out["coincidence"] = json.loads(coin.read_text())["workloads"]
+        coin = json.loads(coin.read_text())
+        out["coincidence"] = coin["workloads"]
+        out["coincidence_material"] = coin.get("workloads_material", {})
     SUM.mkdir(parents=True, exist_ok=True)
     (SUM / "r2_values.json").write_text(json.dumps(out, indent=1, sort_keys=True,
                                                    default=float), encoding="utf-8")

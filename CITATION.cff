@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this replication package, please cite the manuscript it accompanies, as below."
-title: "SAS-Shield: replication package for Coincident Misses and Fallback Reliance in a Composed Runtime Assurance Stack"
+title: "SAS-Shield: replication package for Swiss Cheese at Runtime: Joint Monitor Misses and Fallback Performance in Power-Flow Control"
 abstract: >-
   Implementation of a five-layer runtime assurance stack around a deterministic
   planning surrogate on a quasi-static IEEE 14-bus power-flow testbed, the evaluation
@@ -43,7 +43,7 @@ preferred-citation:
       given-names: Mansur
     - family-names: Syed
       given-names: Toqeer Ali
-  title: "Coincident Misses and Fallback Reliance in a Composed Runtime Assurance Stack: A Common-Snapshot Evaluation on a Power-Flow Testbed"
+  title: "Swiss Cheese at Runtime: Joint Monitor Misses and Fallback Performance in Power-Flow Control"
   notes: "Manuscript submitted to Reliability Engineering & System Safety"
   year: 2026
 references:

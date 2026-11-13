@@ -334,6 +334,18 @@ def main():
             recs = [r for rows in _pool(r1.snapshot_point, jobs, args.jobs) for r in rows]
             _jsonl(sorted(recs, key=lambda r: (r["workload"], r["seed"], r["step"])),
                    "common_snapshot_records_r2.jsonl")
+        elif mode == "snapshot_magnitudes":
+            # Post hoc (A-r2 execution log, 13 November 2026): all five workloads again,
+            # now recording the harm magnitudes. Writes a new file; analyze_r2_coincidence
+            # checks that it reproduces the recorded snapshots before relabelling.
+            sys.path.insert(0, str(ROOT / "experiments"))
+            import run_r1_reruns as r1
+            jobs = [(sc, v, 1000 + s) for sc, v in (("S3", "v1"), ("S3", "v2"), ("S5", "v2"),
+                                                    ("S6", "v2"), ("S7", "v2"))
+                    for s in range(30)]
+            recs = [r for rows in _pool(r1.snapshot_point, jobs, args.jobs) for r in rows]
+            _jsonl(sorted(recs, key=lambda r: (r["workload"], r["seed"], r["step"])),
+                   "common_snapshot_magnitudes_r2.jsonl")
         elif mode == "coverage":
             if not (CACHE / "coverage_pool.npz").exists():
                 seeds = tuple(range(600000, 602000))

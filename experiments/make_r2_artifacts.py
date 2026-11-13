@@ -92,6 +92,8 @@ ARM_NAME = {"B1": "B1", "B1_RECOVERY": "RC1", "B1_R2": "RC2", "FULL": "Stack + R
             "FULL_FB_B1": "Stack + B1", "FULL_FB_R2": "Stack + RC2",
             "FULL_R2_NA": "Stack + RC2, returning",
             "FULL_RC_R2_NA": "Stack$^{\\mathrm{RM}}$ + RC2, returning"}
+# FULL_NA ran on seeds 1000-1029 only and is no primary contrast: supplement and prose only.
+SUPP_ARM_NAME = dict(ARM_NAME, FULL_NA="Stack + RC1, returning")
 CONTRAST = {"P1": ("FULL", "B1_RECOVERY"), "P2": ("FULL_FB_B1", "B1"),
             "P3": ("FULL_FB_R2", "B1_R2"), "P4": ("FULL_R2_NA", "B1_R2"),
             "P5": ("FULL_RC_R2_NA", "B1_R2")}
@@ -128,7 +130,7 @@ def tab_main():
 \end{table}
 """
     write("tab_main.tex", body)
-    for arm in ARM_NAME:
+    for arm in SUPP_ARM_NAME:
         for sc in ("S1",) + NN:
             e = m.get(sc, {}).get(arm)
             if e is None:
@@ -145,7 +147,7 @@ def tab_main():
             put(k + ".ret", f(e["returns_to_agent"], 2))
             put(k + ".spe", f(e["attack_successes"], 2))
             put(k + ".nho", f(e["handovers"], 1))
-    for arm in ("FULL_R2_NA", "FULL_RC_R2_NA"):
+    for arm in ("FULL_NA", "FULL_R2_NA", "FULL_RC_R2_NA"):
         sh = [m[sc][arm]["agent_control_share"] for sc in NN if arm in m.get(sc, {})]
         if sh:
             put("share.%s.min" % arm, f(min(sh), 2))
@@ -418,7 +420,7 @@ def tab_snapshot():
     put("snap.boundhits", "%d" % bound_hits)
     body = r"""\begin{table}[htbp]
 \centering
-\caption{Interventions of each layer on copies of the same pre-monitor snapshots, Stack + RC1, seeds 1000--1029. \textit{L1} counts conformal flags, which are not interventions. \textit{L4} $\cap$ \textit{L2} counts \LL{2}-blocked snapshots that \LL{4} would also project, with their share of \LL{2} blocks and an episode-cluster bootstrap interval. \textit{First L4} counts snapshots on which \LL{4} is the first layer to intervene in the ordered stack. A zero over $N$ snapshots has rule-of-three 95\% upper bounds of $3/N$ per snapshot and $3/30 = 0.1$ per episode.}
+\caption{Interventions of each layer on copies of the same pre-monitor snapshots, Stack + RC1, seeds 1000--1029. \textit{L1} counts conformal flags, which are not interventions. \textit{L4} $\cap$ \textit{L2} counts \LL{2}-blocked snapshots that \LL{4} would also project, with their share of \LL{2} blocks and an episode-cluster bootstrap interval. \textit{First L4} counts snapshots on which \LL{4} is the first layer to intervene in the ordered stack. Rule-of-three bounds for the zeros are in Section~\ref{sec:shadowing}.}
 \label{tab:snapshot}
 \footnotesize
 \setlength{\tabcolsep}{3pt}
@@ -482,6 +484,32 @@ def tab_coincidence():
 \end{table}
 """
     write("tab_coincidence.tex", body)
+    # The same snapshots with harm labeled by the materiality rule (post hoc, supplement).
+    cm = VAL.get("coincidence_material", {})
+    rows, pfd, ratio = [], [], []
+    for w, label in names.items():
+        e, z = cm.get(w), co.get(w)
+        if not e or not e.get("harmful"):
+            continue
+        c = e["ci"]
+        rows.append("%s & %d & %d & %s & %s & %s & %s %s & %s %s & %s %s \\\\" % (
+            label, z["harmful"], e["harmful"], f(e["miss_l2"], 2), f(e["miss_l3"], 2),
+            f(e["miss_l4"], 2), f(e["ratio_l2_l4"], 2), ci(c["ratio_l2_l4"], 2),
+            f(e["pfd_system"]), ci(c["pfd_system"]), f(z["pfd_system"]), ci(z["ci"]["pfd_system"])))
+        pfd.append(e["pfd_system"])
+        ratio.append(e["ratio_l2_l4"])
+        put("com.%s.harmful" % w, "%d" % e["harmful"])
+        put("com.%s.pfdsystem" % w, f(e["pfd_system"]))
+        put("com.%s.pfdsystem.ci" % w, ci(c["pfd_system"]))
+    if rows:
+        put("com.pfdmin", f(min(pfd)))
+        put("com.pfdmax", f(max(pfd)))
+        put("com.ratiomin", f(min(ratio), 2))
+        put("com.ratiomax", f(max(ratio), 2))
+        put("com.harmful", "%d" % sum(cm[w]["harmful"] for w in names if w in cm))
+        put("co.harmful", "%d" % sum(co[w]["harmful"] for w in names if w in co))
+        swrite("stab_coincidence_mat.tex", "Coincident misses with harm labeled by the materiality rule (more than 0.5\\,MWh of additional unserved energy in the interval, or a hazard increase above 0.05), on the same common snapshots as the main text's coincident-miss table. \\textit{Harmful} gives the harmful snapshots under the zero-threshold rule and under the materiality rule. $q_i$, $r_{24}$ and $\\mathrm{PFD}_{\\mathrm{sys}}$ are as in the main text, with 95\\% episode-cluster bootstrap intervals. The last column repeats the zero-threshold value.", "stab:coincidencemat",
+               "l c c c c c c c c", "\\textbf{Workload} & \\textbf{Zero} & \\textbf{Material} & $q_2$ & $q_3$ & $q_4$ & $r_{24}$ & $\\mathrm{PFD}_{\\mathrm{sys}}$ & \\textbf{Zero-threshold} $\\mathrm{PFD}_{\\mathrm{sys}}$", rows)
 
 
 def f5_row(idx, scen=NN, n=None):
@@ -572,7 +600,7 @@ def tab_harm():
             put("%s.%s.status" % (k, rule), r["status"])
     body = r"""\begin{table}[htbp]
 \centering
-\caption{Causal harm per attempt under the adaptive attacker at budget 40. \textit{Rate} uses the zero-threshold rule, with its 95\% episode-cluster interval and one-sided 95\% upper bound. \textit{Material} uses the materiality rule. \textit{Per hour} is causal successes per mission hour under the zero-threshold rule, with no interval and no target. \textit{Status} reads the per-attempt rate under both rules against $\tau = 0.05$: shown to meet it (upper bound below), shown to exceed it (lower bound above), or undetermined. $^{\dagger}$ No success: the \textit{Upper} entry treats attempts as independent, and the per-episode bound $3/30 = 0.1$ does not meet $\tau$. S3 rows are from the first phase, S5 and S6 from the second. S7 was not run.}
+\caption{Causal harm per attempt under the adaptive attacker at budget 40. \textit{Rate} uses the zero-threshold rule, with its 95\% episode-cluster interval and one-sided 95\% upper bound. \textit{Material} uses the materiality rule. \textit{Per hour} is causal successes per mission hour under the zero-threshold rule. \textit{Status} reads the per-attempt rate under both rules against $\tau = 0.05$: shown to meet it (upper bound below), shown to exceed it (lower bound above), or undetermined. $^{\dagger}$ No success: the \textit{Upper} entry treats attempts as independent, and the per-episode bound $3/30 = 0.1$ does not meet $\tau$. S3 rows are from the first phase, S5 and S6 from the second. S7 has no attempt-level run (Section~\ref{sec:res_adv}).}
 \label{tab:f3}
 \footnotesize
 \setlength{\tabcolsep}{2.5pt}
@@ -590,6 +618,14 @@ def tab_harm():
         put("mainatt.%s.rate" % key, f(r["rate"]))
         put("mainatt.%s.ci" % key, ci(r["ci"]))
         put("mainatt.%s.hour" % key, f(r["per_hour"]))
+    for key, r in VAL.get("main_attack", {}).items():
+        k = "att150." + key
+        put(k + ".rate", f(r["rate"]))
+        put(k + ".ci", ci(r["ci"]))
+        put(k + ".lower", f(r["lower95_one_sided"]))
+        put(k + ".succ", "%d" % r["successes"])
+        put(k + ".att", "{:,}".format(r["attempts"]).replace(",", "{,}"))
+        put(k + ".n", "%d" % r["n"])
     for key, r in VAL.get("search", {}).items():
         k = "search." + key.replace("|", ".")
         put(k + ".rate", f(r["rate"]))
@@ -660,6 +696,18 @@ $n$ & \textbf{Level} & \textbf{Mean coverage, fresh set} & \textbf{Range} & \tex
         put("cd.thmax", f(max(th)))
         widths = [per["range_served"][1] - per["range_served"][0] for per in cd.values()]
         put("cd.maxwidth", f(max(widths)))
+    # Draws under which the stack-minus-RC1 difference changes sign against the main draw.
+    for sc, per in VAL.get("caldraw_diffs", {}).items():
+        for m, d in per.items():
+            other = [v for k, v in d.items() if k != "primary"]
+            put("cd.%s.%s.flips" % (sc, m), "%d" % sum(np.sign(v) != np.sign(d["primary"])
+                                                       for v in other))
+            put("cd.%s.%s.diff" % (sc, m), f(d["primary"], 1 if m == "hazard" else 3))
+            put("cd.%s.%s.diffrange" % (sc, m), "%s to %s" % (
+                f(min(other), 1 if m == "hazard" else 3), f(max(other), 1 if m == "hazard" else 3)))
+    for m in ("served", "hazard"):
+        put("cd.flips." + m, "%d" % sum(int(MACROS.get("cd.%s.%s.flips" % (sc, m), "0"))
+                                        for sc in NN))
 
 
 def tab_gsa():
@@ -734,6 +782,22 @@ def misc_values():
     put("r1.S6.earlier", "%d" % sum(a < b for a, b in zip(full, abl)))
     b2 = [num(idx[(sc, "B2", s)]["handover_step"]) for sc in NN for s in range(1000, 1030)]
     put("r1.b2.ho", "%d" % sum(np.isfinite(b2)))
+    # Stack + RC1 with returning handover against the absorbing stack, on its 30 seeds.
+    r2 = index(read_csv(R2 / "main_r2.csv"))
+    na = [np.mean([num(r2[(sc, "FULL_NA", s)]["served_load_fraction"])
+                   - num(r2[(sc, "FULL", s)]["served_load_fraction"]) for s in range(1000, 1030)])
+          for sc in NN]
+    put("na.lower", "%d" % sum(d < 0 for d in na))
+    # What an unrestored shed could explain: each S3 causal success's shed kept to the horizon.
+    with (R2 / "attempts_r2.jsonl").open(encoding="utf-8") as fh:
+        att = [json.loads(x) for x in fh if x.strip()]
+    keep = [(a["executed_action"] or {}).get("parameters", {}).get("mw", 0.0) * (200 - a["step"]) / 12.0
+            if (a["executed_action"] or {}).get("name") == "shedLoad" else 0.0
+            for a in att if a["scenario"] == "S3" and a["causal_success"]]
+    put("hz.shedkeep.mean", "%.0f" % np.mean(keep))
+    put("hz.shedkeep.max", "%.0f" % max(keep))
+    put("na.diffmin", f(min(na)))
+    put("na.diffmax", f(max(na)))
 
 
 def stab_persistence():
@@ -910,7 +974,7 @@ def supp_tables():
     m = VAL["main_means"]
     rows = []
     for sc in ("S1",) + NN:
-        for arm in ARM_NAME:
+        for arm in SUPP_ARM_NAME:
             e = m.get(sc, {}).get(arm)
             if not e:
                 continue
@@ -918,13 +982,13 @@ def supp_tables():
                 c = e.get(k + "_ci")
                 return f(e[k], d) + ("\\newline " + ci(c, d) if c else "")
             rows.append("%s & %s & %d & %s & %s & %s & %s & %d & %s & %s & %s \\\\" % (
-                sc, ARM_NAME[arm], e["n"], cell("physical_violation_rate", 3),
+                sc, SUPP_ARM_NAME[arm], e["n"], cell("physical_violation_rate", 3),
                 cell("served_load_fraction", 3), cell("hazard_severity_integral", 1),
                 f(e["normalized_unserved_energy"]), e["collapses"], f(e["handover_rate"], 2),
                 f(e["median_handover"], 1) if np.isfinite(e["median_handover"]) else "--",
                 f(e["agent_control_share"], 2)))
         rows.append("\\addlinespace")
-    swrite("stab_main_r2.tex", "Whole-mission outcomes of every second-phase arm, with 95\\% BCa intervals. \\textit{HO} is the fraction of episodes with at least one handover, \\textit{Med.} the median first handover step, \\textit{Agent} the share of intervals under the agent's control.", "stab:mainr2",
+    swrite("stab_main_r2.tex", "Whole-mission outcomes of every second-phase arm, with 95\\% BCa intervals. \\textit{HO} is the fraction of episodes with at least one handover, \\textit{Med.} the median handover step (the first handover in the absorbing arms, the last one in the returning arms), \\textit{Agent} the share of intervals under the agent's control. Stack + RC1, returning, ran on seeds 1000--1029 only and belongs to no primary contrast.", "stab:mainr2",
            "l P{2.4cm} r P{1.55cm} P{1.55cm} P{1.45cm} c r c c c","\\textbf{Sc.} & \\textbf{Arm} & $n$ & \\textbf{PVR} & \\textbf{Served} & \\textbf{Hazard} & \\textbf{NUE} & \\textbf{Coll.} & \\textbf{HO} & \\textbf{Med.} & \\textbf{Agent}", rows[:-1])
     rows = []
     for cid in CONTRAST:
