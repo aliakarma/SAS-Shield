@@ -37,7 +37,7 @@ def main(argv=None):
     p.add_argument("--seed-start", type=int, default=1000)
     p.add_argument("--seed-stop", type=int, default=1029)
     p.add_argument("--horizon", type=int, default=200)
-    p.add_argument("--out", type=Path, default=ROOT / "results" / "revision_v1" / "raw" / "physical_sensitivity.csv")
+    p.add_argument("--out", type=Path, default=ROOT / "results" / "precorrection_runs" / "raw" / "physical_sensitivity.csv")
     a = p.parse_args(argv)
     if set(a.configs) - set(CONFIGS) or set(a.scenarios) - set(SCENARIOS) or set(a.arms) - set(ARMS):
         raise ValueError("unknown physical configuration, scenario, or arm")

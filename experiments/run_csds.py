@@ -35,7 +35,7 @@ from sas_shield.scenarios import S1_NOMINAL
 from sas_shield.stats import summarise
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-RESULTS = os.path.join(ROOT, "results", "revision_v1")
+RESULTS = os.path.join(ROOT, "results", "precorrection_runs")
 
 ETAS = [round(0.1 * i, 2) for i in range(11)]
 CSDS_ARMS = ["B1", "B1_RECOVERY", "B2", "B3", "FULL", "FULL_PROV"]

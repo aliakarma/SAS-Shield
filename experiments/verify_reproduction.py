@@ -1,6 +1,6 @@
 """Check that the retained results regenerate every reported number.
 
-Revision tcps-r1-20260922-plan1. The default check takes about a minute and runs no
+Plan tcps-r1-20260922-plan1. The default check takes about a minute and runs no
 episode. It confirms five things:
 
   1. the two frozen configuration files carry the SHA-256 the freeze manifest records
@@ -8,7 +8,7 @@ episode. It confirms five things:
   3. the summaries derived from raw rows regenerate byte for byte
   4. the statistical analysis regenerates from the raw episodes
   5. every table, figure and prose value regenerates with the SHA-256 recorded in
-     results/revision_v1/summaries/artifact_manifest.json
+     results/precorrection_runs/summaries/artifact_manifest.json
 
 On another platform, differences without content are accepted and reported, and
 nothing else: CRLF line endings in a text file, backslashes in the path a summary
@@ -22,7 +22,7 @@ that needs a tolerance is named in the output.
     python experiments/verify_reproduction.py --check-manifest
 
 --compare-raw is for after a full rerun (reproduction_plan.py --run). It compares every
-raw file in results/revision_v1 with the retained copy, row by row, on every column
+raw file in results/precorrection_runs with the retained copy, row by row, on every column
 except wall-clock timing. Row order is ignored, and a column the rerun adds is reported
 but not counted as a difference.
 
@@ -266,20 +266,20 @@ def check_derived(fails, tmp):
 
 def check_analysis(fails, tmp):
     target = os.path.join(tmp, "phase10_analysis.json")
-    r = python(["experiments/run_revision_analysis.py",
+    r = python(["experiments/run_frozen_analysis.py",
                 "--episodes", RV + "/raw/main_episodes.csv",
                 "--attack-episodes", RV + "/raw/attack_v2_episodes.csv", "--out", target])
     if r.returncode:
-        fails.append("run_revision_analysis.py failed: %s" % r.stdout[-400:])
+        fails.append("run_frozen_analysis.py failed: %s" % r.stdout[-400:])
         return "analysis failed"
     # The package also ships the full table of all planned comparisons, rendered from the
     # analysis at three decimals, so it is checked from the regenerated analysis.
     table = os.path.join(tmp, "phase10_statistics_table.tex")
-    r = python(["experiments/make_revision_statistics_table.py", "--analysis", target,
+    r = python(["experiments/make_statistics_table.py", "--analysis", target,
                 "--out", table])
     recorded_table = os.path.join(HERE, RV, "summaries", "phase10_statistics_table.tex")
     if r.returncode:
-        fails.append("make_revision_statistics_table.py failed: %s" % r.stdout[-400:])
+        fails.append("make_statistics_table.py failed: %s" % r.stdout[-400:])
     elif equivalent(table, recorded_table) is None:
         fails.append("the comparison table does not regenerate from the analysis")
     d = json_differences(target, os.path.join(HERE, RV, "summaries", "phase10_analysis.json"),
@@ -302,10 +302,10 @@ def check_artifacts(fails, tmp):
     root = os.path.join(tmp, "paper")
     for sub in ("tables", "figures", "manuscript", "summaries"):
         os.makedirs(os.path.join(root, sub), exist_ok=True)
-    r = python(["experiments/make_revision_artifacts.py", "--paper-root", root,
+    r = python(["experiments/make_precorrection_artifacts.py", "--paper-root", root,
                 "--summaries-out", os.path.join(root, "summaries")])
     if r.returncode:
-        fails.append("make_revision_artifacts.py failed: %s" % r.stdout[-400:])
+        fails.append("make_precorrection_artifacts.py failed: %s" % r.stdout[-400:])
         return "artifacts failed"
     summaries = os.path.join(HERE, RV, "summaries")
     want = json.load(open(os.path.join(summaries, "artifact_manifest.json"), encoding="utf-8"))

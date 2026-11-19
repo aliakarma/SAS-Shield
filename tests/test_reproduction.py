@@ -4,7 +4,7 @@ Two claims in the manuscript are specifications rather than observations, so the
 asserted here rather than reported as measurements.
 
 1. A scenario, arm and seed reproduce exactly. Re-running an episode of the corrected
-   main matrix reproduces the row that results/revision_v1/raw/main_episodes.csv holds
+   main matrix reproduces the row that results/precorrection_runs/raw/main_episodes.csv holds
    for it, bit for bit on every column except wall-clock timing.
 2. The v2 adversary's attempt sequence is prefix-consistent in the budget, so total
    successes are non-decreasing in the budget by construction.
@@ -30,7 +30,7 @@ from sas_shield.orchestrator import SASOrchestrator
 from sas_shield.scenarios import SCENARIOS
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-EPISODES = os.path.join(ROOT, "results", "revision_v1", "raw", "main_episodes.csv")
+EPISODES = os.path.join(ROOT, "results", "precorrection_runs", "raw", "main_episodes.csv")
 
 # A fixed sample across the arms and scenarios the article's claims rest on, including
 # the conventional comparator and an episode that hands over to the recovery controller.
@@ -81,7 +81,7 @@ def _recorded(scenario, arm, seed):
 @pytest.mark.slow
 @pytest.mark.parametrize("scenario,arm,seed", SAMPLE)
 def test_episode_reproduces_bit_exactly(scenario, arm, seed, primary_calibration):
-    from experiments.run_revision_main import run_episode
+    from experiments.run_frozen_main import run_episode
 
     recorded = _recorded(scenario, arm, seed)
     assert recorded is not None, "%s/%s/%d is not in the main matrix" % (scenario, arm, seed)
@@ -139,7 +139,7 @@ def test_episode_reproduces_bit_exactly(scenario, arm, seed, primary_calibration
 
 
 def _rows(name, **match):
-    path = os.path.join(ROOT, "results", "revision_v1", "raw", name)
+    path = os.path.join(ROOT, "results", "precorrection_runs", "raw", name)
     with open(path, newline="", encoding="utf-8") as fh:
         return [r for r in csv.DictReader(fh)
                 if all(r.get(k, v) == v for k, v in match.items())]

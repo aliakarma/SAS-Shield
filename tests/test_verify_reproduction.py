@@ -32,7 +32,7 @@ def _write(root, rows, fields=FIELDS, name="main_episodes.csv"):
 def _compare(tmp_path, monkeypatch, old, new, new_fields=FIELDS):
     recorded, rerun = tmp_path / "recorded", tmp_path / "rerun"
     _write(str(recorded), old)
-    _write(str(rerun / "results" / "revision_v1"), new, new_fields)
+    _write(str(rerun / "results" / "precorrection_runs"), new, new_fields)
     monkeypatch.setattr(verify_reproduction, "HERE", str(rerun))
     return verify_reproduction.compare_raw(str(recorded))
 
@@ -85,10 +85,10 @@ def test_a_wrong_flag_is_caught(monkeypatch):
 
 
 def test_every_retained_raw_file_is_produced_by_a_stage():
-    """No file under results/revision_v1/raw is left without a documented command."""
+    """No file under results/precorrection_runs/raw is left without a documented command."""
     produced = {os.path.basename(o) for s in reproduction_plan.STAGES for o in s["outputs"]}
     pilots = {"phase7_pilot_v2_episodes.csv", "phase8_pilot.csv"}
-    raw = os.path.join(HERE, "results", "revision_v1", "raw")
+    raw = os.path.join(HERE, "results", "precorrection_runs", "raw")
     data = {f for f in os.listdir(raw) if f.endswith((".csv", ".jsonl"))}
     assert data - produced - pilots == set()
 
@@ -147,12 +147,12 @@ def _json(path, obj):
 
 
 def test_a_backslash_source_path_is_accepted_only_in_the_source_field(tmp_path):
-    want = _json(tmp_path / "want.json", {"source": r"results\revision_v1\raw\a.csv",
+    want = _json(tmp_path / "want.json", {"source": r"results\precorrection_runs\raw\a.csv",
                                           "rate": 0.5})
-    same = _json(tmp_path / "same.json", {"source": "results/revision_v1/raw/a.csv",
+    same = _json(tmp_path / "same.json", {"source": "results/precorrection_runs/raw/a.csv",
                                           "rate": 0.5})
     assert verify_reproduction.equivalent(same, want).startswith("line endings and path")
-    other = _json(tmp_path / "other.json", {"source": "results/revision_v1/raw/b.csv",
+    other = _json(tmp_path / "other.json", {"source": "results/precorrection_runs/raw/b.csv",
                                             "rate": 0.5})
     assert verify_reproduction.equivalent(other, want) is None
     elsewhere_want = _json(tmp_path / "ew.json", {"note": r"a\b", "rate": 0.5})

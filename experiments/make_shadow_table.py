@@ -51,6 +51,6 @@ full stack and its Layer 4 ablation are bit-identical; against the white-box att
 \\end{table}
 """
 
-path = os.path.join(OUT, "tcps_shadow_contrast.tex")
+path = os.path.join(OUT, "shadow_contrast.tex")
 io.open(path, "w", encoding="utf-8", newline="\n").write(TPL % "\n".join(rows))
 print("wrote %s (%d rows)" % (path, len(rows)))

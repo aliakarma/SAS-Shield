@@ -5,7 +5,7 @@ handover but wrote only eight summary fields, so the frozen frontier objectives
 (mean PVR, mean normalized unserved energy, handover rate) could not be computed.
 This runner executes the same 360 frozen jobs (S1 and S4, persistence 1, 2, 3, 5, 8,
 12, seeds 1000 through 1029, 200 steps, FULL arm, continuation enabled) and keeps the
-complete orchestrator summary row, exactly as `run_revision_main.py` does.
+complete orchestrator summary row, exactly as `run_frozen_main.py` does.
 
 The simulation is deterministic, so the retained eight fields must reproduce exactly.
 `--verify` compares them against `raw/persistence_episodes.csv` and exits nonzero on
@@ -35,7 +35,7 @@ from sas_shield.orchestrator import SASOrchestrator
 from sas_shield.scenarios import SCENARIOS
 
 ROOT = Path(__file__).resolve().parents[1]
-RAW = ROOT / "results" / "revision_v1" / "raw"
+RAW = ROOT / "results" / "precorrection_runs" / "raw"
 RETAINED = RAW / "persistence_episodes.csv"
 OUT = RAW / "persistence_service_episodes.csv"
 CHECK_FIELDS = ["steps", "task_completion", "physical_violation_rate", "l1_escalations",
@@ -63,7 +63,7 @@ def run_point(job):
     persistence, scenario, seed, horizon = job
     orch_mod.L1_PERSISTENCE = int(persistence)
     spec = replace(SCENARIOS[scenario], horizon=horizon)
-    scratch = ROOT / "results" / "revision_v1" / "audit" / "_scratch"
+    scratch = ROOT / "results" / "precorrection_runs" / "audit" / "_scratch"
     scratch.mkdir(parents=True, exist_ok=True)
     # Same per-episode scratch log and retention setting as run_sensitivity.py, so that
     # parallel workers never share an audit file.

@@ -15,7 +15,7 @@ from sas_shield.scenarios import CALIBRATION_SPEC
 CACHE_VERSION = 2
 CACHE_ROOT = os.path.join(
     os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
-    "results", "revision_v1", "cache",
+    "results", "precorrection_runs", "cache",
 )
 CACHE_PATH = os.path.join(CACHE_ROOT, "trajectory_conformal_primary.npz")
 TEST_CACHE_PATH = os.path.join(CACHE_ROOT, "trajectory_conformal_test.npz")

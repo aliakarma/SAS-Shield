@@ -18,7 +18,7 @@ from sas_shield.orchestrator import SASOrchestrator
 from sas_shield.scenarios import SCENARIOS
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-RESULTS = os.path.join(ROOT, "results", "revision_v1")
+RESULTS = os.path.join(ROOT, "results", "precorrection_runs")
 VARIANTS = ["v1", "v2_full", "v2_no_retention", "v2_no_feedback", "v2_no_replay",
             "v2_fixed_magnitude", "v2_no_multiturn", "v2_no_provenance"]
 _CAL = None

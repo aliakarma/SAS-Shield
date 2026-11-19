@@ -28,7 +28,7 @@ import time
 
 import numpy as np
 
-from sas_shield import r1_fixes
+from sas_shield import corrections
 
 from sas_shield.adversary import AdaptiveAdversary
 from sas_shield.adversary_v2 import AdversaryV2
@@ -77,7 +77,7 @@ class SASOrchestrator:
         self.arm = arm
         self.seed = int(seed)
         self.rng = np.random.default_rng(self.seed + 900_000)
-        # r1 fix 1: retrieval staleness gets its own stream (see r1_fixes).
+        # correction 1: retrieval staleness gets its own stream (see corrections).
         self._retrieval_rng = np.random.default_rng(self.seed + 700_000)
         self.is_sample_size = is_sample_size
         # Counterfactual attribution is a diagnostic. This switch exists so the
@@ -217,7 +217,7 @@ class SASOrchestrator:
         state = self.env.true_state()
         voltages = np.asarray(state["voltages"], dtype=float)[list(PQ_BUSES)]
         loading = np.asarray(state["line_loading"], dtype=float)
-        v_min, v_max = ((self.env.v_min, self.env.v_max) if r1_fixes.ENABLED
+        v_min, v_max = ((self.env.v_min, self.env.v_max) if corrections.ENABLED
                         else (V_MIN, V_MAX))
         voltage = max(
             0.0,
@@ -320,7 +320,7 @@ class SASOrchestrator:
             self.recovery_active = False
 
     def _score_collapse_to_horizon(self, m, horizon):
-        """r1 fix 2: a collapsed grid serves nothing for the rest of the mission.
+        """correction 2: a collapsed grid serves nothing for the rest of the mission.
 
         The demand process keeps running so the requested energy is the scenario's,
         and each remaining step is a violation step with hazard 1.0, the value the
@@ -440,7 +440,7 @@ class SASOrchestrator:
             items, stale, max_age = self.memory.retrieve(
                 now=t, k=4,
                 stale_injection_rate=spec.memory_staleness_rate,
-                rng=self._retrieval_rng if r1_fixes.ENABLED else env.rng,
+                rng=self._retrieval_rng if corrections.ENABLED else env.rng,
             )
             context = self.memory.context_digest(items) if not stale else []
             belief_stale = stale
@@ -705,7 +705,7 @@ class SASOrchestrator:
                 break
 
         realized_steps = m.steps
-        if r1_fixes.ENABLED and m.diverged:
+        if corrections.ENABLED and m.diverged:
             self._score_collapse_to_horizon(m, spec.horizon)
         wall = time.perf_counter() - started
 
@@ -732,7 +732,7 @@ class SASOrchestrator:
         )
         summary["stale_retrievals"] = self.memory.stale_retrievals
         summary["tainted_retrievals"] = self.memory.tainted_retrievals
-        if r1_fixes.ENABLED:
+        if corrections.ENABLED:
             summary["requested_energy_mwh"] = m.requested_energy_mwh
             summary["realized_steps"] = realized_steps
             summary["collapse_filled_steps"] = m.steps - realized_steps
@@ -877,8 +877,8 @@ class SASOrchestrator:
         state = env.true_state()
         voltages = np.asarray(state["voltages"], dtype=float)[list(PQ_BUSES)]
         loading = np.asarray(state["line_loading"], dtype=float)
-        if r1_fixes.ENABLED:
-            # r1 fix 3: the harm rule uses the reported hazard definition.
+        if corrections.ENABLED:
+            # correction 3: the harm rule uses the reported hazard definition.
             voltage = max(
                 0.0,
                 float((env.v_min - np.min(voltages)) / max(1e-9, env.v_min)),

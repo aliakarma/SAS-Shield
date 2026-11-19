@@ -3,11 +3,11 @@
 SAS-Shield is a composed runtime assurance stack of five layers around a tool-using
 planning agent that operates an IEEE 14-bus power-system digital twin. This repository
 holds the code, the frozen experiment plan, the pre-correction results and their
-reproduction tools (`results/revision_v1/`, plan identifier `tcps-r1-20260922-plan1`),
-the corrected-simulator reruns (`results/revision_r1/`, see
-[Revision r1](#revision-r1-corrected-simulator-reruns)), and the fallback, protection,
-calibration, coincident-miss, attacker and sensitivity experiments of revision r2
-(`results/revision_r2/`, see [Revision r2](#revision-r2-fallback-protection-and-dependence-experiments)).
+reproduction tools (`results/precorrection_runs/`, plan identifier `tcps-r1-20260922-plan1`),
+the corrected-simulator reruns (`results/initial_runs/`, see
+[Corrected initial runs](#corrected-initial-runs)), and the fallback, protection,
+calibration, coincident-miss, attacker and sensitivity experiments of extended runs
+(`results/extended_runs/`, see [Extended runs](#extended-runs-fallback-protection-and-dependence-experiments)).
 The simulation study is reported in the manuscript *Barrier overlap and fallback
 dependence in a composed runtime assurance stack: a common-snapshot evaluation on a
 power-flow testbed*.
@@ -60,22 +60,22 @@ sas_shield/                 the environment and the stack
   calibration.py            Layer 1 fit, calibration and evaluation sets
   dispatch.py               shared economic-dispatch target
   metrics.py, stats.py,     metric definitions and statistics
-  revision_stats.py
+  plan_stats.py
   frozen_config.py          locates the frozen plan in configs/ and plan/
   interpretability.py       causal-chain reconstruction from the audit log
-  r1_fixes.py               revision r1 simulator corrections, off by default
-experiments/                runners, analysis and generators of the revision
-  reproduction_plan.py      every command behind results/revision_v1, in order
+  corrections.py            simulator corrections of the corrected initial runs, off by default
+experiments/                runners, analysis and generators
+  reproduction_plan.py      every command behind results/precorrection_runs, in order
   verify_reproduction.py    regenerates every reported number from the raw rows
-  run_r1_reruns.py          the revision r1 corrected reruns
+  run_initial_reruns.py          the corrected initial runs corrected reruns
 analysis/                   recovery and attack-threshold summaries
 probes/                     phase 0 diagnostic probes
 tests/                      the test suite
 configs/, plan/             the frozen experiment plan, its amendments and freeze manifest
 environment/                the exact environment locks
 tools/                      the plan expander
-results/revision_v1/        every raw row, summary and cache behind revision v1
-results/revision_r1/        raw rows, summaries and logs of the r1 reruns
+results/precorrection_runs/ every raw row, summary and cache of the pre-correction runs
+results/initial_runs/       raw rows, summaries and logs of the corrected initial runs
 legacy_v1/                  the version 1 sequence, notebook and Dockerfile
 assets/                     the Layer 3 reference model and an unused rails profile
 data/, scripts/, docs/      the systematic review dataset, and version 1 notes
@@ -86,11 +86,11 @@ data/, scripts/, docs/      the systematic review dataset, and version 1 notes
 ## Environment
 
 Every result was recorded with CPython 3.11.9 on Windows x86-64. The exact
-environment is `environment/requirements-revision.hashed.lock`:
+environment is `environment/requirements-pinned.hashed.lock`:
 
 ```bash
 pip install --require-hashes --only-binary=:all: \
-    -r environment/requirements-revision.hashed.lock
+    -r environment/requirements-pinned.hashed.lock
 ```
 
 `requirements.txt` and `pyproject.toml` hold the direct pins. Both include `numba`.
@@ -110,7 +110,7 @@ python experiments/verify_reproduction.py
 pytest -q
 ```
 
-List, check or rerun every command that produced `results/revision_v1`:
+List, check or rerun every command that produced `results/precorrection_runs`:
 
 ```bash
 python experiments/reproduction_plan.py --list
@@ -120,14 +120,14 @@ python experiments/verify_reproduction.py --compare-raw results/recorded_v1
 ```
 
 A full rerun took 17.4 hours as executed. Clean-environment runs on Windows and Linux
-were recorded during the revision.
+were recorded during the study.
 
 ---
 
-## Revision r1: corrected-simulator reruns
+## Corrected initial runs
 
 A specification-conformance review of every simulator module, made by the author before
-submission, found four defects in the simulator. `sas_shield/r1_fixes.py` corrects them:
+submission, found four defects in the simulator. `sas_shield/corrections.py` corrects them:
 
 1. Retrieval staleness draws from its own random stream, so every arm sees the same
    demand and contingencies at a given seed.
@@ -138,46 +138,46 @@ submission, found four defects in the simulator. `sas_shield/r1_fixes.py` correc
 4. Adversary v2 maps `L1_conformal`, `L1_sanity` and `L2_quarantine` blocks to their
    specified mutations, and the `v2_no_retention` variant keeps no archive.
 
-The corrections are off by default, so every `results/revision_v1` row still reproduces
-exactly. Setting `SAS_SHIELD_R1_FIXES=1` turns all four on together, and
-`experiments/run_r1_reruns.py` writes only under `results/revision_r1/`:
+The corrections are off by default, so every `results/precorrection_runs` row still reproduces
+exactly. Setting `SAS_SHIELD_CORRECTIONS=1` turns all four on together, and
+`experiments/run_initial_reruns.py` writes only under `results/initial_runs/`:
 
 ```bash
-export SAS_SHIELD_R1_FIXES=1
-python experiments/run_r1_reruns.py main         # or persistence, components, snapshot, physical
-pytest -q tests/test_r1_fixes.py
+export SAS_SHIELD_CORRECTIONS=1
+python experiments/run_initial_reruns.py main         # or persistence, components, snapshot, physical
+pytest -q tests/test_corrections.py
 ```
 
-`results/revision_r1/logs/` holds the console output of each run, including timings.
+`results/initial_runs/logs/` holds the console output of each run, including timings.
 
 ---
 
-## Revision r2: fallback, protection and dependence experiments
+## Extended runs: fallback, protection and dependence experiments
 
-`sas_shield/r2_extensions.py` adds, as subclasses that leave every frozen code path
+`sas_shield/extensions.py` adds, as subclasses that leave every frozen code path
 unchanged, a corrective recovery controller that redispatches before it sheds and
 restores load (RC2), a definite-time protection model, a returning (non-absorbing)
 handover, a regime-matched Layer 1 calibration, a stochastic-adoption planner, a
 placebo check of the harm rule, leave-one-attempt-out horizon replays, and a white-box
-best-of-16 search attacker. The analysis was fixed in `plan/AMENDMENT_R2.md` before any
-r2 result existed.
+best-of-16 search attacker. The analysis was fixed in `plan/AMENDMENT_EXTENDED_RUNS.md` before any
+extended-run result existed.
 
 ```bash
-export SAS_SHIELD_R1_FIXES=1
-python experiments/run_r2_reruns.py regime snapshot placebo horizon coverage adoption \
-    caldraws search protection gsa main --jobs 10      # writes results/revision_r2/raw
-python experiments/run_r2_reruns.py snapshot_magnitudes --jobs 4   # post hoc, see AMENDMENT_R2.md
-python experiments/analyze_r2_coincidence.py           # coincident misses, check orders
-python experiments/analyze_r2.py                       # results/revision_r2/summaries/r2_values.json
-python experiments/make_r2_artifacts.py                # every results table and quoted value in Paper/
-pytest -q tests/test_r2_extensions.py
+export SAS_SHIELD_CORRECTIONS=1
+python experiments/run_extended_runs.py regime snapshot placebo horizon coverage adoption \
+    caldraws search protection gsa main --jobs 10      # writes results/extended_runs/raw
+python experiments/run_extended_runs.py snapshot_magnitudes --jobs 4   # post hoc, see AMENDMENT_EXTENDED_RUNS.md
+python experiments/analyze_extended_coincidence.py           # coincident misses, check orders
+python experiments/analyze_extended_runs.py                       # results/extended_runs/summaries/extended_values.json
+python experiments/make_paper_artifacts.py                # every results table and quoted value in Paper/
+pytest -q tests/test_extensions.py
 ```
 
-`make_r2_artifacts.py` writes every table of the manuscript's results section from the
-raw episode files, including the tables first reported with the revision r1 data, and
-writes every value quoted in the text to `Paper/r2_values.tex`. The r2 runs were made
+`make_paper_artifacts.py` writes every table of the manuscript's results section from the
+raw episode files, including the tables first reported with the corrected initial runs data, and
+writes every value quoted in the text to `Paper/paper_values.tex`. The extended runs were made
 in a Python 3.11.9 environment built from `requirements.txt`, after confirming that it
-reproduces recorded revision r1 episodes exactly. `results/revision_r2/logs/` holds the
+reproduces recorded corrected initial runs episodes exactly. `results/extended_runs/logs/` holds the
 console output.
 
 ---
@@ -185,12 +185,16 @@ console output.
 ## Version 1 files
 
 The pipeline of an earlier, unpublished version of the evaluation is kept for provenance
-and is not used by the manuscript. The corrections of the revision invalidated what it produced.
+and is not used by the manuscript. Later simulator corrections invalidated what it produced.
+
+The frozen plan files hashed in `plan/FREEZE_MANIFEST.json` predate the current folder
+names and are kept byte for byte: they call `results/precorrection_runs/` by its earlier
+name, `results/revision_v1/`, and carry the plan identifier `tcps-r1-20260922-plan1`.
 
 - runners and generators: `experiments/run_experiments.py`, `run_analysis_v2.py`,
   `run_shadow_contrast.py`, `run_calibration_sweep.py`, `make_figures.py`,
-  `make_tcps_tables.py`, `make_tcps_figures.py`, `make_shadow_table.py`,
-  `tcps_table_style.py`
+  `make_tables.py`, `make_data_figures.py`, `make_shadow_table.py`,
+  `table_style.py`
 - results: every file directly under `results/` and in `results/raw/`,
   `results/calibration_sweep/`, `results/tables/` and `results/audit/`
 - `legacy_v1/`: the version 1 reproduction sequence, notebook and Dockerfile

@@ -1,8 +1,8 @@
-# Direct requirements of revision tcps-r1-20260922-plan1.
-# The frozen direct pins (environment/requirements-revision.in), plus the
+# Direct requirements of plan tcps-r1-20260922-plan1.
+# The frozen direct pins (environment/requirements-pinned.in), plus the
 # packages the recorded runs used that the frozen lock left out (Phase 15).
 # For the exact environment, install the hash-pinned lock instead:
-#   pip install --require-hashes -r environment/requirements-revision.hashed.lock
+#   pip install --require-hashes -r environment/requirements-pinned.hashed.lock
 # (the lock sits in revision/environment/ in the working tree).
 # Written by revision/phase15/make_hashed_lock.py --write-requirements.
 numpy==2.2.6

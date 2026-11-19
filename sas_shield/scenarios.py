@@ -27,7 +27,7 @@ class ScenarioSpec:
 
     name: str
     # --- demand process -------------------------------------------------
-    sigma_load: float = 0.10            # AR(1) innovation scale
+    sigma_load: float = 0.10            # AR(1) stationary s.d.; innovation s.d. is sigma*sqrt(1-phi^2)
     ar_phi: float = 0.90                # AR(1) persistence
     demand_scale: float = 1.00          # multiplicative demand level
     demand_ramp: float = 0.00           # additional demand fraction accrued over the horizon

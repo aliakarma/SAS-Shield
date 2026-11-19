@@ -40,7 +40,7 @@ from sas_shield.scenarios import SCENARIOS
 from sas_shield.stats import summarise
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-RESULTS = os.path.join(ROOT, "results", "revision_v1")
+RESULTS = os.path.join(ROOT, "results", "precorrection_runs")
 
 PERSISTENCE_VALUES = [1, 2, 3, 5, 8, 12]
 SENSITIVITY_SCENARIOS = ["S1", "S4"]

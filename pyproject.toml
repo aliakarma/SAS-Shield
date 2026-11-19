@@ -18,7 +18,7 @@ classifiers = [
     "Operating System :: OS Independent",
     "Topic :: Scientific/Engineering",
 ]
-# The direct pins of revision tcps-r1-20260922-plan1, the same as requirements.txt,
+# The direct pins of plan tcps-r1-20260922-plan1, the same as requirements.txt,
 # which revision/phase15/make_hashed_lock.py writes and checks. numba is a dependency
 # because pandapower's power flow uses it whenever it is installed, and every recorded
 # result ran with it. The exact environment is the hash-pinned lock.

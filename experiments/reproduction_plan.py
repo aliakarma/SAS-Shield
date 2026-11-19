@@ -1,6 +1,6 @@
-"""Every command that produced results/revision_v1, in dependency order.
+"""Every command that produced results/precorrection_runs, in dependency order.
 
-Revision tcps-r1-20260922-plan1. This table is the single source for the reproduction
+Plan tcps-r1-20260922-plan1. This table is the single source for the reproduction
 guide, the package manifest and the full rerun. Each stage names the experiment key of
 the frozen plan (configs/final_experiment_plan.json), the runner that plan names, the
 runner that actually ran, the exact commands, the files they write and the row counts
@@ -11,9 +11,9 @@ the plan fixes. Where the plan names a runner that does not exist, the stage say
                                                        without running an episode
     python experiments/reproduction_plan.py --run      run every stage, hours of compute
 
---run first copies the retained results/revision_v1 to results/recorded_v1, once, so
+--run first copies the retained results/precorrection_runs to results/recorded_v1, once, so
 that verify_reproduction.py --compare-raw can compare the rerun with the record. The
-runners write to results/revision_v1 in place.
+runners write to results/precorrection_runs in place.
 
 Worker counts are the ones the run logs record. They change wall time only: every
 episode carries its own seed, and every runner sorts its rows before writing, except
@@ -29,7 +29,7 @@ import sys
 import time
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-RV = "results/revision_v1"
+RV = "results/precorrection_runs"
 
 
 def stage(key, planned, runner, commands, outputs, rows=None, workers="", note=""):
@@ -42,9 +42,9 @@ V2_ARMS = ["B1", "B1_RECOVERY", "B2", "B3", "SEM", "FORM", "FULL", "FULL_PROV",
 V1_ARMS = ["B2", "B3", "FULL", "ABL_L4", "SHADOW_OFF", "SHADOW_LEX", "L2_BOUNDS"]
 
 STAGES = [
-    stage("corrected_main", "experiments/run_revision_main.py",
-          "experiments/run_revision_main.py",
-          [["experiments/run_revision_main.py"]],
+    stage("corrected_main", "experiments/run_frozen_main.py",
+          "experiments/run_frozen_main.py",
+          [["experiments/run_frozen_main.py"]],
           [RV + "/raw/main_episodes.csv"], {RV + "/raw/main_episodes.csv": 3780},
           workers="1, the runner is serial"),
     stage("corrected_attack_v2", "experiments/run_revision_attacks.py",
@@ -94,9 +94,9 @@ STAGES = [
                "raw/common_snapshot_decisions.csv. Neither exists. The diagnostic "
                "writes one JSON record per evaluated snapshot, 10,936 records for the "
                "120 planned jobs."),
-    stage("calibration_sensitivity", "experiments/run_revision_calibration.py",
-          "experiments/run_revision_calibration.py",
-          [["experiments/run_revision_calibration.py"]],
+    stage("calibration_sensitivity", "experiments/run_frozen_calibration.py",
+          "experiments/run_frozen_calibration.py",
+          [["experiments/run_frozen_calibration.py"]],
           [RV + "/raw/calibration_realizations.csv",
            RV + "/summaries/calibration_sensitivity.json", RV + "/cache/"],
           {RV + "/raw/calibration_realizations.csv": 80},
@@ -152,20 +152,20 @@ STAGES = [
             "--raw", RV + "/raw/attack_v2_attempts.csv",
             "--out", RV + "/attack_threshold_sensitivity.json"]],
           [RV + "/attack_threshold_sensitivity.json"], workers="analysis only"),
-    stage("statistical_analysis", "", "experiments/run_revision_analysis.py",
-          [["experiments/run_revision_analysis.py",
+    stage("statistical_analysis", "", "experiments/run_frozen_analysis.py",
+          [["experiments/run_frozen_analysis.py",
             "--episodes", RV + "/raw/main_episodes.csv",
             "--attack-episodes", RV + "/raw/attack_v2_episodes.csv",
             "--out", RV + "/summaries/phase10_analysis.json"],
-           ["experiments/make_revision_statistics_table.py",
+           ["experiments/make_statistics_table.py",
             "--analysis", RV + "/summaries/phase10_analysis.json",
             "--out", RV + "/summaries/phase10_statistics_table.tex"]],
           [RV + "/summaries/phase10_analysis.json",
            RV + "/summaries/phase10_statistics_table.tex"], workers="analysis only",
           note="Every planned comparison, from the frozen statistical families, and "
                "the full comparison table rendered from it."),
-    stage("artifacts", "", "experiments/make_revision_artifacts.py",
-          [["experiments/make_revision_artifacts.py", "--paper-root", "regenerated",
+    stage("artifacts", "", "experiments/make_precorrection_artifacts.py",
+          [["experiments/make_precorrection_artifacts.py", "--paper-root", "regenerated",
             "--summaries-out", "regenerated/summaries"]],
           ["regenerated/tables/", "regenerated/figures/",
            "regenerated/manuscript/rv_values.tex",

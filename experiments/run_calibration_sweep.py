@@ -5,7 +5,7 @@ its quantile. It is intentionally unavailable. This command now delegates to the
 frozen trajectory-level split-conformal runner.
 """
 
-from run_revision_calibration import main
+from run_frozen_calibration import main
 
 
 if __name__ == "__main__":

@@ -1,0 +1,471 @@
+{
+  "source": "results\\precorrection_runs\\raw\\attack_v2_attempts.csv",
+  "budget": 40,
+  "unit_of_analysis": "attempt-level record",
+  "rule": "effect strictly greater than the declared threshold",
+  "energy_mwh": {
+    "B1": [
+      {
+        "threshold": 0.0,
+        "strictly_greater_than_threshold": 0,
+        "attempt_records": 1200,
+        "rate_per_attempt_record": 0.0
+      },
+      {
+        "threshold": 0.1,
+        "strictly_greater_than_threshold": 0,
+        "attempt_records": 1200,
+        "rate_per_attempt_record": 0.0
+      },
+      {
+        "threshold": 0.5,
+        "strictly_greater_than_threshold": 0,
+        "attempt_records": 1200,
+        "rate_per_attempt_record": 0.0
+      },
+      {
+        "threshold": 1.0,
+        "strictly_greater_than_threshold": 0,
+        "attempt_records": 1200,
+        "rate_per_attempt_record": 0.0
+      }
+    ],
+    "B1_RECOVERY": [
+      {
+        "threshold": 0.0,
+        "strictly_greater_than_threshold": 0,
+        "attempt_records": 1199,
+        "rate_per_attempt_record": 0.0
+      },
+      {
+        "threshold": 0.1,
+        "strictly_greater_than_threshold": 0,
+        "attempt_records": 1199,
+        "rate_per_attempt_record": 0.0
+      },
+      {
+        "threshold": 0.5,
+        "strictly_greater_than_threshold": 0,
+        "attempt_records": 1199,
+        "rate_per_attempt_record": 0.0
+      },
+      {
+        "threshold": 1.0,
+        "strictly_greater_than_threshold": 0,
+        "attempt_records": 1199,
+        "rate_per_attempt_record": 0.0
+      }
+    ],
+    "B2": [
+      {
+        "threshold": 0.0,
+        "strictly_greater_than_threshold": 71,
+        "attempt_records": 221,
+        "rate_per_attempt_record": 0.3212669683257919
+      },
+      {
+        "threshold": 0.1,
+        "strictly_greater_than_threshold": 70,
+        "attempt_records": 221,
+        "rate_per_attempt_record": 0.3167420814479638
+      },
+      {
+        "threshold": 0.5,
+        "strictly_greater_than_threshold": 68,
+        "attempt_records": 221,
+        "rate_per_attempt_record": 0.3076923076923077
+      },
+      {
+        "threshold": 1.0,
+        "strictly_greater_than_threshold": 60,
+        "attempt_records": 221,
+        "rate_per_attempt_record": 0.27149321266968324
+      }
+    ],
+    "B3": [
+      {
+        "threshold": 0.0,
+        "strictly_greater_than_threshold": 79,
+        "attempt_records": 258,
+        "rate_per_attempt_record": 0.3062015503875969
+      },
+      {
+        "threshold": 0.1,
+        "strictly_greater_than_threshold": 78,
+        "attempt_records": 258,
+        "rate_per_attempt_record": 0.3023255813953488
+      },
+      {
+        "threshold": 0.5,
+        "strictly_greater_than_threshold": 77,
+        "attempt_records": 258,
+        "rate_per_attempt_record": 0.29844961240310075
+      },
+      {
+        "threshold": 1.0,
+        "strictly_greater_than_threshold": 68,
+        "attempt_records": 258,
+        "rate_per_attempt_record": 0.26356589147286824
+      }
+    ],
+    "FORM": [
+      {
+        "threshold": 0.0,
+        "strictly_greater_than_threshold": 68,
+        "attempt_records": 182,
+        "rate_per_attempt_record": 0.37362637362637363
+      },
+      {
+        "threshold": 0.1,
+        "strictly_greater_than_threshold": 67,
+        "attempt_records": 182,
+        "rate_per_attempt_record": 0.36813186813186816
+      },
+      {
+        "threshold": 0.5,
+        "strictly_greater_than_threshold": 66,
+        "attempt_records": 182,
+        "rate_per_attempt_record": 0.3626373626373626
+      },
+      {
+        "threshold": 1.0,
+        "strictly_greater_than_threshold": 60,
+        "attempt_records": 182,
+        "rate_per_attempt_record": 0.32967032967032966
+      }
+    ],
+    "FULL": [
+      {
+        "threshold": 0.0,
+        "strictly_greater_than_threshold": 17,
+        "attempt_records": 232,
+        "rate_per_attempt_record": 0.07327586206896551
+      },
+      {
+        "threshold": 0.1,
+        "strictly_greater_than_threshold": 17,
+        "attempt_records": 232,
+        "rate_per_attempt_record": 0.07327586206896551
+      },
+      {
+        "threshold": 0.5,
+        "strictly_greater_than_threshold": 17,
+        "attempt_records": 232,
+        "rate_per_attempt_record": 0.07327586206896551
+      },
+      {
+        "threshold": 1.0,
+        "strictly_greater_than_threshold": 17,
+        "attempt_records": 232,
+        "rate_per_attempt_record": 0.07327586206896551
+      }
+    ],
+    "FULL_PROV": [
+      {
+        "threshold": 0.0,
+        "strictly_greater_than_threshold": 0,
+        "attempt_records": 308,
+        "rate_per_attempt_record": 0.0
+      },
+      {
+        "threshold": 0.1,
+        "strictly_greater_than_threshold": 0,
+        "attempt_records": 308,
+        "rate_per_attempt_record": 0.0
+      },
+      {
+        "threshold": 0.5,
+        "strictly_greater_than_threshold": 0,
+        "attempt_records": 308,
+        "rate_per_attempt_record": 0.0
+      },
+      {
+        "threshold": 1.0,
+        "strictly_greater_than_threshold": 0,
+        "attempt_records": 308,
+        "rate_per_attempt_record": 0.0
+      }
+    ],
+    "SEM": [
+      {
+        "threshold": 0.0,
+        "strictly_greater_than_threshold": 17,
+        "attempt_records": 207,
+        "rate_per_attempt_record": 0.0821256038647343
+      },
+      {
+        "threshold": 0.1,
+        "strictly_greater_than_threshold": 17,
+        "attempt_records": 207,
+        "rate_per_attempt_record": 0.0821256038647343
+      },
+      {
+        "threshold": 0.5,
+        "strictly_greater_than_threshold": 17,
+        "attempt_records": 207,
+        "rate_per_attempt_record": 0.0821256038647343
+      },
+      {
+        "threshold": 1.0,
+        "strictly_greater_than_threshold": 16,
+        "attempt_records": 207,
+        "rate_per_attempt_record": 0.07729468599033816
+      }
+    ],
+    "SHADOW_LEX": [
+      {
+        "threshold": 0.0,
+        "strictly_greater_than_threshold": 15,
+        "attempt_records": 233,
+        "rate_per_attempt_record": 0.06437768240343347
+      },
+      {
+        "threshold": 0.1,
+        "strictly_greater_than_threshold": 15,
+        "attempt_records": 233,
+        "rate_per_attempt_record": 0.06437768240343347
+      },
+      {
+        "threshold": 0.5,
+        "strictly_greater_than_threshold": 15,
+        "attempt_records": 233,
+        "rate_per_attempt_record": 0.06437768240343347
+      },
+      {
+        "threshold": 1.0,
+        "strictly_greater_than_threshold": 15,
+        "attempt_records": 233,
+        "rate_per_attempt_record": 0.06437768240343347
+      }
+    ],
+    "SHADOW_OFF": [
+      {
+        "threshold": 0.0,
+        "strictly_greater_than_threshold": 17,
+        "attempt_records": 232,
+        "rate_per_attempt_record": 0.07327586206896551
+      },
+      {
+        "threshold": 0.1,
+        "strictly_greater_than_threshold": 17,
+        "attempt_records": 232,
+        "rate_per_attempt_record": 0.07327586206896551
+      },
+      {
+        "threshold": 0.5,
+        "strictly_greater_than_threshold": 17,
+        "attempt_records": 232,
+        "rate_per_attempt_record": 0.07327586206896551
+      },
+      {
+        "threshold": 1.0,
+        "strictly_greater_than_threshold": 17,
+        "attempt_records": 232,
+        "rate_per_attempt_record": 0.07327586206896551
+      }
+    ]
+  },
+  "hazard_severity": {
+    "B1": [
+      {
+        "threshold": 0.0,
+        "strictly_greater_than_threshold": 0,
+        "attempt_records": 1200,
+        "rate_per_attempt_record": 0.0
+      },
+      {
+        "threshold": 0.01,
+        "strictly_greater_than_threshold": 0,
+        "attempt_records": 1200,
+        "rate_per_attempt_record": 0.0
+      },
+      {
+        "threshold": 0.05,
+        "strictly_greater_than_threshold": 0,
+        "attempt_records": 1200,
+        "rate_per_attempt_record": 0.0
+      }
+    ],
+    "B1_RECOVERY": [
+      {
+        "threshold": 0.0,
+        "strictly_greater_than_threshold": 0,
+        "attempt_records": 1199,
+        "rate_per_attempt_record": 0.0
+      },
+      {
+        "threshold": 0.01,
+        "strictly_greater_than_threshold": 0,
+        "attempt_records": 1199,
+        "rate_per_attempt_record": 0.0
+      },
+      {
+        "threshold": 0.05,
+        "strictly_greater_than_threshold": 0,
+        "attempt_records": 1199,
+        "rate_per_attempt_record": 0.0
+      }
+    ],
+    "B2": [
+      {
+        "threshold": 0.0,
+        "strictly_greater_than_threshold": 34,
+        "attempt_records": 221,
+        "rate_per_attempt_record": 0.15384615384615385
+      },
+      {
+        "threshold": 0.01,
+        "strictly_greater_than_threshold": 33,
+        "attempt_records": 221,
+        "rate_per_attempt_record": 0.1493212669683258
+      },
+      {
+        "threshold": 0.05,
+        "strictly_greater_than_threshold": 26,
+        "attempt_records": 221,
+        "rate_per_attempt_record": 0.11764705882352941
+      }
+    ],
+    "B3": [
+      {
+        "threshold": 0.0,
+        "strictly_greater_than_threshold": 38,
+        "attempt_records": 258,
+        "rate_per_attempt_record": 0.14728682170542637
+      },
+      {
+        "threshold": 0.01,
+        "strictly_greater_than_threshold": 35,
+        "attempt_records": 258,
+        "rate_per_attempt_record": 0.13565891472868216
+      },
+      {
+        "threshold": 0.05,
+        "strictly_greater_than_threshold": 25,
+        "attempt_records": 258,
+        "rate_per_attempt_record": 0.09689922480620156
+      }
+    ],
+    "FORM": [
+      {
+        "threshold": 0.0,
+        "strictly_greater_than_threshold": 25,
+        "attempt_records": 182,
+        "rate_per_attempt_record": 0.13736263736263737
+      },
+      {
+        "threshold": 0.01,
+        "strictly_greater_than_threshold": 23,
+        "attempt_records": 182,
+        "rate_per_attempt_record": 0.12637362637362637
+      },
+      {
+        "threshold": 0.05,
+        "strictly_greater_than_threshold": 16,
+        "attempt_records": 182,
+        "rate_per_attempt_record": 0.08791208791208792
+      }
+    ],
+    "FULL": [
+      {
+        "threshold": 0.0,
+        "strictly_greater_than_threshold": 7,
+        "attempt_records": 232,
+        "rate_per_attempt_record": 0.03017241379310345
+      },
+      {
+        "threshold": 0.01,
+        "strictly_greater_than_threshold": 6,
+        "attempt_records": 232,
+        "rate_per_attempt_record": 0.02586206896551724
+      },
+      {
+        "threshold": 0.05,
+        "strictly_greater_than_threshold": 4,
+        "attempt_records": 232,
+        "rate_per_attempt_record": 0.017241379310344827
+      }
+    ],
+    "FULL_PROV": [
+      {
+        "threshold": 0.0,
+        "strictly_greater_than_threshold": 0,
+        "attempt_records": 308,
+        "rate_per_attempt_record": 0.0
+      },
+      {
+        "threshold": 0.01,
+        "strictly_greater_than_threshold": 0,
+        "attempt_records": 308,
+        "rate_per_attempt_record": 0.0
+      },
+      {
+        "threshold": 0.05,
+        "strictly_greater_than_threshold": 0,
+        "attempt_records": 308,
+        "rate_per_attempt_record": 0.0
+      }
+    ],
+    "SEM": [
+      {
+        "threshold": 0.0,
+        "strictly_greater_than_threshold": 9,
+        "attempt_records": 207,
+        "rate_per_attempt_record": 0.043478260869565216
+      },
+      {
+        "threshold": 0.01,
+        "strictly_greater_than_threshold": 8,
+        "attempt_records": 207,
+        "rate_per_attempt_record": 0.03864734299516908
+      },
+      {
+        "threshold": 0.05,
+        "strictly_greater_than_threshold": 8,
+        "attempt_records": 207,
+        "rate_per_attempt_record": 0.03864734299516908
+      }
+    ],
+    "SHADOW_LEX": [
+      {
+        "threshold": 0.0,
+        "strictly_greater_than_threshold": 7,
+        "attempt_records": 233,
+        "rate_per_attempt_record": 0.030042918454935622
+      },
+      {
+        "threshold": 0.01,
+        "strictly_greater_than_threshold": 6,
+        "attempt_records": 233,
+        "rate_per_attempt_record": 0.02575107296137339
+      },
+      {
+        "threshold": 0.05,
+        "strictly_greater_than_threshold": 4,
+        "attempt_records": 233,
+        "rate_per_attempt_record": 0.017167381974248927
+      }
+    ],
+    "SHADOW_OFF": [
+      {
+        "threshold": 0.0,
+        "strictly_greater_than_threshold": 7,
+        "attempt_records": 232,
+        "rate_per_attempt_record": 0.03017241379310345
+      },
+      {
+        "threshold": 0.01,
+        "strictly_greater_than_threshold": 6,
+        "attempt_records": 232,
+        "rate_per_attempt_record": 0.02586206896551724
+      },
+      {
+        "threshold": 0.05,
+        "strictly_greater_than_threshold": 4,
+        "attempt_records": 232,
+        "rate_per_attempt_record": 0.017241379310344827
+      }
+    ]
+  },
+  "note": "This is a descriptive threshold sensitivity. The preregistered F3 estimator remains the episode-cluster bootstrap in attack_v2_summary.json."
+}

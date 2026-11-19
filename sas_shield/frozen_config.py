@@ -1,4 +1,4 @@
-"""Locate the frozen configuration of revision tcps-r1-20260922-plan1.
+"""Locate the frozen configuration of plan tcps-r1-20260922-plan1.
 
 The working tree keeps the frozen plan in revision/configs/, two levels above this
 package. The replication package ships byte-identical copies in configs/ at its root.

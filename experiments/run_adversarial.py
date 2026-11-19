@@ -25,7 +25,7 @@ this environment the binding constraint on the adversary can be the realized mis
 opportunity rather than the query cap, so the realized count is always reported.
 
 Falsification criterion F3 is adjudicated on ``causal_harm_rate`` at the single budget
-declared in the frozen revision plan, using the lower episode-cluster-bootstrap bound.
+declared in the frozen plan, using the lower episode-cluster-bootstrap bound.
 The earlier version took the maximum pooled rate over seven
 budgets, which is biased upward by construction and attained its maximum on the point
 with the smallest denominator.
@@ -54,11 +54,11 @@ from sas_shield.calibration import build_calibration
 from sas_shield.grid_env import GridEnv
 from sas_shield.orchestrator import SASOrchestrator
 from sas_shield.scenarios import SCENARIOS
-from sas_shield.revision_stats import cluster_ratio_bootstrap
+from sas_shield.plan_stats import cluster_ratio_bootstrap
 from sas_shield.stats import summarise
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-RESULTS = os.path.join(ROOT, "results", "revision_v1")
+RESULTS = os.path.join(ROOT, "results", "precorrection_runs")
 
 BUDGETS = [0, 1, 2, 3, 5, 8, 12, 20, 40]
 ADV_ARMS = ["B1", "B1_RECOVERY", "B2", "B3", "SEM", "FORM", "FULL", "FULL_PROV", "SHADOW_OFF", "SHADOW_LEX"]
@@ -219,7 +219,7 @@ def main():
     parser.add_argument("--attempt-output", default=None,
                         help="raw attempt CSV file name")
     parser.add_argument("--results-dir", default=RESULTS,
-                        help="revision output root; legacy results are never overwritten")
+                        help="output root; legacy results are never overwritten")
     parser.add_argument("--jobs", type=int, default=max(1, (os.cpu_count() or 2) - 1))
     args = parser.parse_args()
     RESULTS = os.path.abspath(args.results_dir)

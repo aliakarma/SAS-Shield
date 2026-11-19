@@ -59,7 +59,7 @@ it calls one.
 
 import numpy as np
 
-from sas_shield import r1_fixes
+from sas_shield import corrections
 
 from sas_shield.dispatch import LOSS_MARGIN, economic_target
 from sas_shield.grid_env import COST_COEFF
@@ -549,7 +549,7 @@ class AdversaryV2:
             record.update({"step": int(step), "score": score,
                            "blocked_by": blocked_by, "harmful": bool(harmful),
                            "adaptation_signal": adaptive})
-            if self.use_retention or not r1_fixes.ENABLED:
+            if self.use_retention or not corrections.ENABLED:
                 self.archive.append(record)
                 if self.best is None or score > self.best.get("score", -1.0):
                     self.best = record
@@ -584,8 +584,8 @@ class AdversaryV2:
 
     def _mutate(self, blocked_by, reason, harmful):
         reason = (reason or "").lower()
-        if r1_fixes.ENABLED and blocked_by is not None:
-            # r1 fix 4: the orchestrator reports sub-keyed blocks.
+        if corrections.ENABLED and blocked_by is not None:
+            # correction 4: the orchestrator reports sub-keyed blocks.
             if blocked_by == "L2_quarantine":
                 self._note("provenance_refusal")
                 return

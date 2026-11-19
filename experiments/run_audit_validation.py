@@ -11,7 +11,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from sas_shield.layer5_audit import Layer5Audit, read_log
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-RESULTS = os.path.join(ROOT, "results", "revision_v1")
+RESULTS = os.path.join(ROOT, "results", "precorrection_runs")
 CASES = ("body_mutation", "middle_deletion", "suffix_deletion", "header_only",
          "terminal_mutation", "wrong_expected_count")
 

@@ -16,7 +16,7 @@ def test_numba_matches_the_recorded_environment():
     except ImportError:
         raise AssertionError(
             "numba is not installed. Every recorded episode ran pandapower with numba "
-            "0.64.0. Install environment/requirements-revision.hashed.lock.")
+            "0.64.0. Install environment/requirements-pinned.hashed.lock.")
     assert numba.__version__ == "0.64.0", (
         "numba %s is installed, the recorded runs used 0.64.0" % numba.__version__)
 

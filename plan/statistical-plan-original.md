@@ -1,8 +1,8 @@
-# Frozen statistical plan (TCPS)
+# Frozen statistical plan
 
 **Status:** FROZEN. Written and committed before any re-run of the experiment.
 **Date frozen:** 2026-09-20
-**Applies to:** every inferential statement in the TCPS manuscript and its supplement.
+**Applies to:** every inferential statement in the manuscript and its supplement.
 
 Nothing in this file may be changed after the first re-run. If a decision recorded here
 turns out to be wrong, the departure is recorded in `experiment-log.md` and reported in
@@ -152,7 +152,7 @@ is on the lower confidence bound. A point estimate above 0.05 whose interval cov
 
 ## 9. Adversary version
 
-All adversarial results in the TCPS paper are produced by the **v2** adversary
+All adversarial results in the paper are produced by the **v2** adversary
 specified in `TCPS/notes/adversary-v2-spec.md`. The v1 adversary is retained in the
 repository, is run once on the same grid for the v1/v2 comparison table, and every
 claim about it in the manuscript describes what its code does rather than what its

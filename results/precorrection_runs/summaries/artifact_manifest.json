@@ -1,0 +1,274 @@
+{
+ "revision_id": "tcps-r1-20260922-plan1",
+ "generator": "experiments/make_precorrection_artifacts.py",
+ "generator_sha256": "83da072f9faf127942ae55308340ba56825aecae93ad69147f8ba61d4eaeb923",
+ "inputs": {
+  "results/precorrection_runs/summaries/phase10_analysis.json": "fd257f50f7425311e3ed8773acc05a217910b784741fcaf32ac6eda422a83465",
+  "results/precorrection_runs/raw/main_episodes.csv": "48dc5429d061fb535bed7a8d447bcbb4a1003a9cb7cfc7c5c2c494ef41fb6400",
+  "results/precorrection_runs/attack_v2_summary.json": "4dee8910310a7031e3b68f1ed278ec2c9bb6ef43cc91a3596f2932d6f1d4a358",
+  "results/precorrection_runs/attack_v1_contrast_summary.json": "8f7196e30a6dd483d2a79d65c05c8a6b9c8579e67afe08d1d61df4f5bea96850",
+  "results/precorrection_runs/raw/attacker_components.csv": "d1de9d35286a47832e60abdc244ca506dea26cbb66917645250d62b32bb3259f",
+  "results/precorrection_runs/summaries/common_snapshot_capability_summary.json": "a378cd4cbe7a30aad1c0927907c494dbc4d16d2fdd63b3de0bc6879ced6a6353",
+  "results/precorrection_runs/summaries/calibration_sensitivity.json": "8b9fe1ef6ba6c597b0380d107886858785bb3b8004e47f7729b78bb320cd5d21",
+  "results/precorrection_runs/sensitivity.json": "12aaa926dcab52b6a96a41197e403abf79585d3b968ad6bc4d60767a020f7ea8",
+  "results/precorrection_runs/raw/persistence_service_episodes.csv": "b0b19377063d7693075046dbe5911a6218acea7d57c7fefbbf7ae717513ba0b2",
+  "results/precorrection_runs/csds_curve.json": "401d64b74bf87ccd62cdd82b355dab3a059cd110552bc9d4de720eb229189a65",
+  "results/precorrection_runs/raw/timing.csv": "e0db057d86bdaaef530d43427219a3471c4390600e59f7200c56f7eee3235951",
+  "results/precorrection_runs/raw/audit_validation.csv": "f2eea07f961451c374a5efd07c6151f54a77ffe35501b109914534608233f51a",
+  "results/precorrection_runs/summaries/physical_sensitivity_summary.json": "1ede465e943fdc5ba5b45c3454f7abb505bdf2484f6bcd02e736979b74aa7b16",
+  "results/precorrection_runs/raw/attack_v2_episodes.csv": "bfcb04dbac90d3e8ca67a82ee5fa64d25afba80ff87ceca1ee0fc0222c017537",
+  "results/precorrection_runs/raw/attack_v1_contrast.csv": "dc2baa5066f2be248cf3559c8653ccb1f20be2523b098246ca2bb69640ba61c2",
+  "results/precorrection_runs/raw/calibration_realizations.csv": "7a3409e670f8ddbb48ddf0cbb9541d3dd29e43379dd5a1d1c18911d351c4bfa1",
+  "results/precorrection_runs/raw/persistence_episodes.csv": "b51ac722cfb2680bfbe98a54d80b91920cfda87eb297dbdaa821b45412f57b79",
+  "results/precorrection_runs/raw/csds_episodes.csv": "65efaf692398ff659b01fe6ccf861b12ee3f96ce69df316aacebade1c5e74d81",
+  "results/precorrection_runs/raw/physical_sensitivity.csv": "f101aee1a34fa2245d6bdcfff8811e2a585c9117a3f044a56df1ac2fab43bbfd",
+  "results/precorrection_runs/raw/common_snapshot_records.jsonl": "476f9abef5a641f38290378bb916b4a26420d46499d954ce537f1439f38c5d0a",
+  "results/precorrection_runs/raw/phase9_attack_v2.stdout.log": "47cf60130964a2f536b88e665bd820e3fd5e7e50f2101bca4cfc60d21408fbc3",
+  "results/precorrection_runs/raw/phase9_attack_v1.stdout.log": "23bbd8b22ecd24617ee2a0d5f565ca6202b9b0cdb9d8648764cddfe1927aab59",
+  "results/precorrection_runs/raw/phase9_components.stdout.log": "32ccbe16c6bc1150a33cf4d0f99a158add94096887a16d47371153c5773ce18f",
+  "results/precorrection_runs/raw/phase9_csds.stdout.log": "65caa8233e1fe80cec70e6f48d55fd979d408ed3eebdbb404b8b3ffa5bf61241",
+  "results/precorrection_runs/raw/phase9_persistence_rerun.stdout.log": "07559ee5a2924d8a29f2789aac819be2df7eca203d388712a959112957fd03b7",
+  "results/precorrection_runs/raw/phase10_persistence_service.stdout.log": "54d07e8b40d33eed843eb7c1c6ffd446576c35146921c9fe35f6ebd08ba23c04"
+ },
+ "outputs": {
+  "tables/rv_main.tex": {
+   "sha256": "74a326c3eb719f0ea62f1a61db1ec54674f6ea31bfcc8443f161401e276526e2",
+   "sources": [
+    "results/precorrection_runs/summaries/phase10_analysis.json"
+   ]
+  },
+  "tables/rv_all_arms.tex": {
+   "sha256": "a257e41ba0707e785d0886f3cc4b36e28f6516867217f7895a14c15efd8facc4",
+   "sources": [
+    "results/precorrection_runs/summaries/phase10_analysis.json"
+   ]
+  },
+  "tables/rv_ablation.tex": {
+   "sha256": "393b5df6e0fab331a88639466d78dbe3b4f149f57720553240d24c58d8498f76",
+   "sources": [
+    "results/precorrection_runs/summaries/phase10_analysis.json"
+   ]
+  },
+  "tables/rv_snapshot.tex": {
+   "sha256": "676b245792dff3b759d15d299ab20b9cdadabb622ea69eee38a5d6d38800b9df",
+   "sources": [
+    "results/precorrection_runs/summaries/common_snapshot_capability_summary.json"
+   ]
+  },
+  "tables/rv_l2decomp.tex": {
+   "sha256": "6f5d7c92bb26f68376986e1f4367568d116bc21efc3fb575ec8c6c31025c9b9a",
+   "sources": [
+    "results/precorrection_runs/summaries/phase10_analysis.json"
+   ]
+  },
+  "tables/rv_f3.tex": {
+   "sha256": "771dd03b205506c404685d364318facd0ea8e9c05b7d5adea345dbfe7a49d3de",
+   "sources": [
+    "results/precorrection_runs/attack_v1_contrast_summary.json",
+    "results/precorrection_runs/attack_v2_summary.json"
+   ]
+  },
+  "tables/rv_budget.tex": {
+   "sha256": "2268c3783a7aaf32cb45944e6bd6ea79b0738cd77d5b61800c0d8c00ea522cf5",
+   "sources": [
+    "results/precorrection_runs/attack_v2_summary.json"
+   ]
+  },
+  "tables/rv_blocked.tex": {
+   "sha256": "b2296cc45856bfcadc5e57749abebde9fdbd10286c5d3c3a2444ce651333af90",
+   "sources": [
+    "results/precorrection_runs/attack_v2_summary.json"
+   ]
+  },
+  "tables/rv_mutations.tex": {
+   "sha256": "f5b1e612ad67ee129796f4a801d1413d98871aaa96d49b9dd20c20f26c441fed",
+   "sources": [
+    "results/precorrection_runs/attack_v2_summary.json"
+   ]
+  },
+  "tables/rv_components.tex": {
+   "sha256": "759b96b2baaf1bfdf3be9c2cf42ea321c6a7c75f6111b7174cca5a2074cef197",
+   "sources": [
+    "results/precorrection_runs/raw/attacker_components.csv"
+   ]
+  },
+  "tables/rv_calibration.tex": {
+   "sha256": "0cf388644d7fba3a47a8d544b40f88d6601c62a0fb0aa1851ae4fedef2439701",
+   "sources": [
+    "results/precorrection_runs/summaries/calibration_sensitivity.json"
+   ]
+  },
+  "tables/rv_frontier.tex": {
+   "sha256": "869c72473a35bdba2dde19cab044697e8a3def72f475531ef66e6dcd8f9b726a",
+   "sources": [
+    "results/precorrection_runs/raw/main_episodes.csv",
+    "results/precorrection_runs/raw/persistence_service_episodes.csv"
+   ]
+  },
+  "tables/rv_csds.tex": {
+   "sha256": "9f53c7546ed7665b914d484284a4411af8249b8ce82f76ad7dc397549000a25e",
+   "sources": [
+    "results/precorrection_runs/csds_curve.json"
+   ]
+  },
+  "tables/rv_physical.tex": {
+   "sha256": "440a190675463678c2226b396258fa0f28416f9a6330fec3f5748b109c6ddbfc",
+   "sources": [
+    "results/precorrection_runs/summaries/physical_sensitivity_summary.json"
+   ]
+  },
+  "tables/rv_audit.tex": {
+   "sha256": "29171ed7fde4c107663c741b45c726e41264ef88f94f3efe49f6c35e5490f975",
+   "sources": [
+    "results/precorrection_runs/raw/audit_validation.csv"
+   ]
+  },
+  "tables/rv_all_comparisons.tex": {
+   "sha256": "91fc2aef4479343c91cc8124bf3b4bd209d3ba99bd82e73aefc59a32670781ea",
+   "sources": [
+    "results/precorrection_runs/summaries/phase10_analysis.json"
+   ]
+  },
+  "tables/rv_criteria.tex": {
+   "sha256": "b7474c94b452178a8f510cb2c3be6f2a850978fddcab69ffbc5dfa6f9df56859",
+   "sources": [
+    "results/precorrection_runs/attack_v2_summary.json",
+    "results/precorrection_runs/raw/timing.csv",
+    "results/precorrection_runs/summaries/common_snapshot_capability_summary.json",
+    "results/precorrection_runs/summaries/phase10_analysis.json"
+   ]
+  },
+  "tables/rv_grammar.tex": {
+   "sha256": "4b8329bc2e42e68c1238ec48fcfb906da95cbe6a5d0c476e13cf0b3b6e5a2fa7",
+   "sources": [
+    "code:adversary_v2.py"
+   ]
+  },
+  "tables/rv_parameters.tex": {
+   "sha256": "b61f04f074b3622318bab5c4e47b89b64fa29d14a3cf41535dc7c40c6b4fc33e",
+   "sources": [
+    "code:adversary_v2.py",
+    "code:agent.py",
+    "code:calibration.py",
+    "code:grid_env.py",
+    "code:layer2_guardrail.py",
+    "code:layer3_fsa.py",
+    "code:layer4_simplex.py",
+    "code:orchestrator.py",
+    "code:recovery.py",
+    "code:scenarios.py",
+    "results/precorrection_runs/raw/main_episodes.csv"
+   ]
+  },
+  "tables/rv_scenarios.tex": {
+   "sha256": "d2a1b33cc30fc56e82fe69dcdacf28930c761f247ba536aaaaa5e6e12b855a7b",
+   "sources": [
+    "code:scenarios.py"
+   ]
+  },
+  "tables/rv_compute.tex": {
+   "sha256": "a841c75d393a839da84239f8d3b92d25c08d70c7d7fe6df161d6f5ce3179fbd3",
+   "sources": [
+    "results/precorrection_runs/raw/main_episodes.csv",
+    "results/precorrection_runs/raw/phase10_persistence_service.stdout.log",
+    "results/precorrection_runs/raw/phase9_attack_v1.stdout.log",
+    "results/precorrection_runs/raw/phase9_attack_v2.stdout.log",
+    "results/precorrection_runs/raw/phase9_components.stdout.log",
+    "results/precorrection_runs/raw/phase9_csds.stdout.log",
+    "results/precorrection_runs/raw/phase9_persistence_rerun.stdout.log",
+    "results/precorrection_runs/raw/physical_sensitivity.csv",
+    "results/precorrection_runs/raw/timing.csv"
+   ]
+  },
+  "figures/rv_fig_budget.pdf": {
+   "sha256": "43846cac9eca80de29d1d38095c7c0d165d0b0753ba7eac174b5ffa7c3a34104",
+   "sources": [
+    "results/precorrection_runs/attack_v2_summary.json"
+   ]
+  },
+  "figures/rv_fig_budget.tex": {
+   "sha256": "e770c0dbbc7093d6fcc2b441847af9986be1a943835a6706ee76d889cd3b0452",
+   "sources": [
+    "results/precorrection_runs/attack_v2_summary.json"
+   ]
+  },
+  "figures/rv_fig_frontier.pdf": {
+   "sha256": "bba8b76b9ae52819f46a27f92dd5e45f5481ac5bf66b9f4aba3dcd596ee03e17",
+   "sources": [
+    "results/precorrection_runs/raw/main_episodes.csv",
+    "results/precorrection_runs/raw/persistence_service_episodes.csv"
+   ]
+  },
+  "figures/rv_fig_frontier.tex": {
+   "sha256": "149b3c2b768091ecd1a314f980a5c4a1f7e75b768b04d90df70cee3a4aa0ea6d",
+   "sources": [
+    "results/precorrection_runs/raw/main_episodes.csv",
+    "results/precorrection_runs/raw/persistence_service_episodes.csv"
+   ]
+  },
+  "figures/rv_fig_calibration.pdf": {
+   "sha256": "378487b231f0a8be55d6dbd8a11fbd39282a4f3940df15c3e059fcaf8b5f88e2",
+   "sources": [
+    "results/precorrection_runs/summaries/calibration_sensitivity.json"
+   ]
+  },
+  "figures/rv_fig_calibration.tex": {
+   "sha256": "4481ef481d5d02041ea66a0781a57a6a54a8d4a01989c978f2d043d88139d3de",
+   "sources": [
+    "results/precorrection_runs/summaries/calibration_sensitivity.json"
+   ]
+  },
+  "figures/rv_fig_contribution.pdf": {
+   "sha256": "5847cf3f7913f7dd7b9a80d630feb22b25127fce2b678def2b455808de52a368",
+   "sources": [
+    "results/precorrection_runs/summaries/phase10_analysis.json"
+   ]
+  },
+  "figures/rv_fig_contribution.tex": {
+   "sha256": "93b6eeadf15caecb4cdd09045c67984fff1d0e3dc4ec38af2bef41f1744de2da",
+   "sources": [
+    "results/precorrection_runs/summaries/phase10_analysis.json"
+   ]
+  },
+  "figures/rv_fig_csds.pdf": {
+   "sha256": "2af3536e5f279749f0b1cdf8a1b3ca7046bb43ad0fbe5e3bc7b2b4f950716122",
+   "sources": [
+    "results/precorrection_runs/csds_curve.json"
+   ]
+  },
+  "figures/rv_fig_csds.tex": {
+   "sha256": "68a6556cd59ce1ebf32f62c3493a2ebab9691aa5c190c2ccb1f628025e9626a9",
+   "sources": [
+    "results/precorrection_runs/csds_curve.json"
+   ]
+  },
+  "manuscript/rv_values.tex": {
+   "sha256": "d51aa8a49ea29870c25fdd666e76c419c0c278963335731183e61979d4c34c7e",
+   "sources": [
+    "results/precorrection_runs/attack_v1_contrast_summary.json",
+    "results/precorrection_runs/attack_v2_summary.json",
+    "code:adversary_v2.py",
+    "code:layer3_fsa.py",
+    "results/precorrection_runs/csds_curve.json",
+    "results/precorrection_runs/raw/attacker_components.csv",
+    "results/precorrection_runs/raw/audit_validation.csv",
+    "results/precorrection_runs/raw/common_snapshot_records.jsonl",
+    "results/precorrection_runs/raw/main_episodes.csv",
+    "results/precorrection_runs/raw/persistence_service_episodes.csv",
+    "results/precorrection_runs/raw/phase10_persistence_service.stdout.log",
+    "results/precorrection_runs/raw/phase9_attack_v1.stdout.log",
+    "results/precorrection_runs/raw/phase9_attack_v2.stdout.log",
+    "results/precorrection_runs/raw/phase9_components.stdout.log",
+    "results/precorrection_runs/raw/phase9_csds.stdout.log",
+    "results/precorrection_runs/raw/phase9_persistence_rerun.stdout.log",
+    "results/precorrection_runs/raw/physical_sensitivity.csv",
+    "results/precorrection_runs/raw/timing.csv",
+    "results/precorrection_runs/sensitivity.json",
+    "results/precorrection_runs/summaries/calibration_sensitivity.json",
+    "results/precorrection_runs/summaries/common_snapshot_capability_summary.json",
+    "results/precorrection_runs/summaries/phase10_analysis.json",
+    "results/precorrection_runs/summaries/physical_sensitivity_summary.json"
+   ]
+  }
+ }
+}

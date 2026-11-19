@@ -23,7 +23,7 @@ from sas_shield.scenarios import SCENARIOS
 
 
 ROOT = Path(__file__).resolve().parents[1]
-RESULTS = ROOT / "results" / "revision_v1"
+RESULTS = ROOT / "results" / "precorrection_runs"
 
 
 def run_episode(scenario, version, seed, calibration):
