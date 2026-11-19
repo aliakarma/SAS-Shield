@@ -19,6 +19,11 @@ authors:
     given-names: Mansur
     orcid: "https://orcid.org/0000-0002-4636-3451"
     affiliation: "King Fahd University of Petroleum and Minerals"
+  - family-names: Khatim
+    given-names: Nur Ahmad
+    email: nurahmadkhatim@gmail.com
+    orcid: "https://orcid.org/0009-0008-6939-8121"
+    affiliation: "Nara Institute of Science and Technology"
   - family-names: Syed
     given-names: Toqeer Ali
     orcid: "https://orcid.org/0000-0002-3936-5483"
@@ -41,6 +46,8 @@ preferred-citation:
       given-names: Ali
     - family-names: Arief
       given-names: Mansur
+    - family-names: Khatim
+      given-names: Nur Ahmad
     - family-names: Syed
       given-names: Toqeer Ali
   title: "Swiss Cheese at Runtime: Joint Monitor Misses and Fallback Performance in Power-Flow Control"
