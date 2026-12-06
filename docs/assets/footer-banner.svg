@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="1200" height="100" role="img" aria-label="SAS-Shield Footer Banner">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1020"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0B1020"/>
+    </linearGradient>
+    <linearGradient id="footLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#22D3EE"/>
+      <stop offset="70%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="1196" height="96" rx="14" fill="url(#footBg)" stroke="#1E293B" stroke-width="2"/>
+  <rect x="20" y="2" width="1160" height="2.5" fill="url(#footLine)"/>
+  <circle cx="100" cy="3.2" r="3" fill="#22D3EE">
+    <animate attributeName="cx" values="100;1100;100" dur="8s" repeatCount="indefinite"/>
+  </circle>
+
+  <text x="36" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#F8FAFC">
+    SAS-Shield · Runtime Assurance Research Artifact
+  </text>
+  <text x="36" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">
+    IEEE 14-Bus AC Power-Flow Twin · Hash-Locked Environment · Dual-Licensed (MIT Code / CC BY 4.0 Review Dataset)
+  </text>
+
+  <g transform="translate(940, 32)">
+    <rect width="224" height="36" rx="8" fill="#111827" stroke="#1E293B" stroke-width="1.2"/>
+    <circle cx="18" cy="18" r="4" fill="#10B981">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="22.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#E2E8F0">
+      Python 3.10+ | v2.1.0
+    </text>
+  </g>
+</svg>
