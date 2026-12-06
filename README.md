@@ -484,7 +484,7 @@ If you use the SAS-Shield simulation study or replication package ([sas_shield/]
 @unpublished{akarma2026swisscheese,
   author = {Akarma, Ali and Arief, Mansur and Khatim, Nur Ahmad and Syed, Toqeer Ali},
   title  = {Swiss Cheese at Runtime: Joint Monitor Misses and Fallback Performance in Power-Flow Control},
-  note   = {Manuscript submitted to Reliability Engineering \& System Safety},
+  note   = {Manuscript submitted to Results in Engineering},
   year   = {2026}
 }
 ```
