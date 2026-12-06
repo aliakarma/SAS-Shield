@@ -489,19 +489,6 @@ If you use the SAS-Shield simulation study or replication package ([sas_shield/]
 }
 ```
 
-If you use the separate systematic review dataset ([data/](data/), [docs/](docs/)):
-
-```bibtex
-@article{akarma2026verification,
-  author  = {Akarma, Ali},
-  title   = {Verification, Safety, and Governance of Agentic {AI} Systems in
-             Safety-Critical Infrastructure},
-  journal = {Autonomous Agents and Multi-Agent Systems},
-  year    = {2026},
-  note    = {Under review}
-}
-```
-
 <div align="center">
   <img src="docs/assets/footer-banner.svg" alt="SAS-Shield Footer Banner" width="100%" />
 </div>
